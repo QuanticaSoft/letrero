@@ -13,3 +13,7 @@ fp-info-cache
 *.lck
 *.kicad.net
 *.drc.json
+herramientas/
+*.freerouting.log
+# El DSN se regenera en cada build; lo que se guarda es el ruteo (.ses) y su firma
+*.dsn

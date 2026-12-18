@@ -2,12 +2,12 @@
   (version "D")
   (design
     (source "build.py")
-    (date "12/17/2026 11:04 PM")
+    (date "12/18/2026 04:03 PM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
-      (name "/buses1/")
-      (tstamps "/c365a6be-935f-5d9d-a533-32ddc58f6ec5/")
+      (name "/")
+      (tstamps "/")
       (title_block
         (title)
         (company)
@@ -43,8 +43,8 @@
           (value ""))))
     (sheet
       (number 2)
-      (name "/cadenas1/")
-      (tstamps "/59d5dc70-79a0-5a28-ba13-94021a7edc1b/")
+      (name "/buck1/")
+      (tstamps "/7bb0b0e3-ca69-5b85-b301-950f385a42ae/")
       (title_block
         (title)
         (company)
@@ -80,8 +80,8 @@
           (value ""))))
     (sheet
       (number 3)
-      (name "/entrada1/")
-      (tstamps "/18c3a4a2-03be-56f8-9b45-ca00eff4e271/")
+      (name "/modem1/")
+      (tstamps "/bd9c041e-4548-5143-a59c-2cd4a3570f84/")
       (title_block
         (title)
         (company)
@@ -117,43 +117,6 @@
           (value ""))))
     (sheet
       (number 4)
-      (name "/buck2/")
-      (tstamps "/01b14797-1447-5d84-96d0-fcd5555b6427/")
-      (title_block
-        (title)
-        (company)
-        (rev)
-        (date)
-        (source "build.py")
-        (comment
-          (number "1")
-          (value ""))
-        (comment
-          (number "2")
-          (value ""))
-        (comment
-          (number "3")
-          (value ""))
-        (comment
-          (number "4")
-          (value ""))
-        (comment
-          (number "5")
-          (value ""))
-        (comment
-          (number "6")
-          (value ""))
-        (comment
-          (number "7")
-          (value ""))
-        (comment
-          (number "8")
-          (value ""))
-        (comment
-          (number "9")
-          (value ""))))
-    (sheet
-      (number 5)
       (name "/antirrobo_y_salidas1/")
       (tstamps "/18c01912-a8c6-5eec-97ec-08a0487e0a02/")
       (title_block
@@ -190,9 +153,46 @@
           (number "9")
           (value ""))))
     (sheet
+      (number 5)
+      (name "/buses1/")
+      (tstamps "/c365a6be-935f-5d9d-a533-32ddc58f6ec5/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "build.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
       (number 6)
-      (name "/buck1/")
-      (tstamps "/7bb0b0e3-ca69-5b85-b301-950f385a42ae/")
+      (name "/mcu1/")
+      (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/")
       (title_block
         (title)
         (company)
@@ -265,80 +265,6 @@
           (value ""))))
     (sheet
       (number 8)
-      (name "/modem1/")
-      (tstamps "/bd9c041e-4548-5143-a59c-2cd4a3570f84/")
-      (title_block
-        (title)
-        (company)
-        (rev)
-        (date)
-        (source "build.py")
-        (comment
-          (number "1")
-          (value ""))
-        (comment
-          (number "2")
-          (value ""))
-        (comment
-          (number "3")
-          (value ""))
-        (comment
-          (number "4")
-          (value ""))
-        (comment
-          (number "5")
-          (value ""))
-        (comment
-          (number "6")
-          (value ""))
-        (comment
-          (number "7")
-          (value ""))
-        (comment
-          (number "8")
-          (value ""))
-        (comment
-          (number "9")
-          (value ""))))
-    (sheet
-      (number 9)
-      (name "/")
-      (tstamps "/")
-      (title_block
-        (title)
-        (company)
-        (rev)
-        (date)
-        (source "build.py")
-        (comment
-          (number "1")
-          (value ""))
-        (comment
-          (number "2")
-          (value ""))
-        (comment
-          (number "3")
-          (value ""))
-        (comment
-          (number "4")
-          (value ""))
-        (comment
-          (number "5")
-          (value ""))
-        (comment
-          (number "6")
-          (value ""))
-        (comment
-          (number "7")
-          (value ""))
-        (comment
-          (number "8")
-          (value ""))
-        (comment
-          (number "9")
-          (value ""))))
-    (sheet
-      (number 10)
       (name "/sensores1/")
       (tstamps "/cd9d1113-da86-5a4b-a017-c2bd3fe767b4/")
       (title_block
@@ -375,9 +301,83 @@
           (number "9")
           (value ""))))
     (sheet
+      (number 9)
+      (name "/cadenas1/")
+      (tstamps "/59d5dc70-79a0-5a28-ba13-94021a7edc1b/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "build.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
+      (number 10)
+      (name "/buck2/")
+      (tstamps "/01b14797-1447-5d84-96d0-fcd5555b6427/")
+      (title_block
+        (title)
+        (company)
+        (rev)
+        (date)
+        (source "build.py")
+        (comment
+          (number "1")
+          (value ""))
+        (comment
+          (number "2")
+          (value ""))
+        (comment
+          (number "3")
+          (value ""))
+        (comment
+          (number "4")
+          (value ""))
+        (comment
+          (number "5")
+          (value ""))
+        (comment
+          (number "6")
+          (value ""))
+        (comment
+          (number "7")
+          (value ""))
+        (comment
+          (number "8")
+          (value ""))
+        (comment
+          (number "9")
+          (value ""))))
+    (sheet
       (number 11)
-      (name "/mcu1/")
-      (tstamps "/f0f0c750-503c-5678-9e62-e0dad76cd8d9/")
+      (name "/entrada1/")
+      (tstamps "/18c3a4a2-03be-56f8-9b45-ca00eff4e271/")
       (title_block
         (title)
         (company)
@@ -427,7 +427,7 @@
         (field
           (name "SKiDL Tag") "#FLG01")
         (field
-          (name "SKiDL Line") "circuitos/base.py:157"))
+          (name "SKiDL Line") "circuitos/base.py:203"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -451,7 +451,7 @@
         (field
           (name "SKiDL Tag") "#FLG02")
         (field
-          (name "SKiDL Line") "circuitos/base.py:157"))
+          (name "SKiDL Line") "circuitos/base.py:203"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -475,7 +475,7 @@
         (field
           (name "SKiDL Tag") "#FLG03")
         (field
-          (name "SKiDL Line") "circuitos/base.py:157"))
+          (name "SKiDL Line") "circuitos/base.py:203"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -499,7 +499,7 @@
         (field
           (name "SKiDL Tag") "#FLG04")
         (field
-          (name "SKiDL Line") "circuitos/base.py:157"))
+          (name "SKiDL Line") "circuitos/base.py:203"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -523,7 +523,7 @@
         (field
           (name "SKiDL Tag") "#FLG05")
         (field
-          (name "SKiDL Line") "circuitos/base.py:157"))
+          (name "SKiDL Line") "circuitos/base.py:203"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -547,7 +547,7 @@
         (field
           (name "SKiDL Tag") "#FLG06")
         (field
-          (name "SKiDL Line") "circuitos/base.py:157"))
+          (name "SKiDL Line") "circuitos/base.py:203"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -563,13 +563,15 @@
       (footprint "Capacitor_SMD:CP_Elec_8x10")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "RVT100UF50V67RV0040")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2836439")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "D1")
         (field
           (name "Description") "Polarized capacitor")
         (field
@@ -579,7 +581,7 @@
         (field
           (name "SKiDL Tag") "C1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C_Polarized"))
@@ -595,13 +597,15 @@
       (footprint "Capacitor_SMD:C_1210_3225Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL32B106KBJNFNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C18739")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -611,7 +615,7 @@
         (field
           (name "SKiDL Tag") "C10")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -627,13 +631,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -643,7 +649,7 @@
         (field
           (name "SKiDL Tag") "C11")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -659,13 +665,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL10A105KB8NNNC")
         (field
           (name "LCSC") "C15849")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -675,7 +683,7 @@
         (field
           (name "SKiDL Tag") "C12")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -691,13 +699,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -707,7 +717,7 @@
         (field
           (name "SKiDL Tag") "C13")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -723,13 +733,15 @@
       (footprint "Capacitor_SMD:C_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL31A226KAHNNNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C12891")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -739,7 +751,7 @@
         (field
           (name "SKiDL Tag") "C14")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -755,13 +767,15 @@
       (footprint "Capacitor_SMD:C_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL31A226KAHNNNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C12891")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -771,7 +785,7 @@
         (field
           (name "SKiDL Tag") "C15")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -787,13 +801,15 @@
       (footprint "Capacitor_SMD:C_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL31A226KAHNNNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C12891")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U1")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -803,7 +819,7 @@
         (field
           (name "SKiDL Tag") "C16")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -819,13 +835,15 @@
       (footprint "Capacitor_SMD:C_0805_2012Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL21A106KAYNNNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C15850")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U1")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -835,7 +853,7 @@
         (field
           (name "SKiDL Tag") "C17")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -851,13 +869,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U1")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -867,7 +887,7 @@
         (field
           (name "SKiDL Tag") "C18")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -883,13 +903,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL10A105KB8NNNC")
         (field
           (name "LCSC") "C15849")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U1")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -899,7 +921,7 @@
         (field
           (name "SKiDL Tag") "C19")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -915,13 +937,15 @@
       (footprint "Capacitor_SMD:C_1210_3225Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL32B106KBJNFNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C18739")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -931,7 +955,7 @@
         (field
           (name "SKiDL Tag") "C2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -947,13 +971,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -963,7 +989,7 @@
         (field
           (name "SKiDL Tag") "C20")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -979,13 +1005,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -995,7 +1023,7 @@
         (field
           (name "SKiDL Tag") "C21")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1011,13 +1039,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1027,7 +1057,7 @@
         (field
           (name "SKiDL Tag") "C22")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1043,13 +1073,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1059,7 +1091,7 @@
         (field
           (name "SKiDL Tag") "C23")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1075,13 +1107,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1091,7 +1125,7 @@
         (field
           (name "SKiDL Tag") "C24")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1107,13 +1141,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL10A105KB8NNNC")
         (field
           (name "LCSC") "C15849")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1123,7 +1159,7 @@
         (field
           (name "SKiDL Tag") "C25")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1139,13 +1175,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U13")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1155,7 +1193,7 @@
         (field
           (name "SKiDL Tag") "C26")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1171,13 +1209,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U13")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1187,7 +1227,7 @@
         (field
           (name "SKiDL Tag") "C27")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1203,13 +1243,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J4")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1219,7 +1261,7 @@
         (field
           (name "SKiDL Tag") "C28")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1243,6 +1285,8 @@
         (field
           (name "Nota") "ajuste de la red π de antena")
         (field
+          (name "Grupo PCB") "J5")
+        (field
           (name "Description") "Unpolarized capacitor")
         (field
           (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
@@ -1251,7 +1295,7 @@
         (field
           (name "SKiDL Tag") "C29")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1269,13 +1313,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1285,7 +1331,7 @@
         (field
           (name "SKiDL Tag") "C3")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1309,6 +1355,8 @@
         (field
           (name "Nota") "ajuste de la red π de antena")
         (field
+          (name "Grupo PCB") "J5")
+        (field
           (name "Description") "Unpolarized capacitor")
         (field
           (name "Footprint") "Capacitor_SMD:C_0603_1608Metric")
@@ -1317,7 +1365,7 @@
         (field
           (name "SKiDL Tag") "C30")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1335,13 +1383,15 @@
       (footprint "Capacitor_SMD:C_0805_2012Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL21A106KAYNNNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C15850")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U3")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1351,7 +1401,7 @@
         (field
           (name "SKiDL Tag") "C31")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1367,13 +1417,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U3")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1383,7 +1435,7 @@
         (field
           (name "SKiDL Tag") "C32")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1399,13 +1451,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U4")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1415,7 +1469,7 @@
         (field
           (name "SKiDL Tag") "C33")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1431,13 +1485,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U5")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1447,7 +1503,7 @@
         (field
           (name "SKiDL Tag") "C34")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1463,13 +1519,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U6")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1479,7 +1537,7 @@
         (field
           (name "SKiDL Tag") "C35")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1495,13 +1553,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U7")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1511,7 +1571,7 @@
         (field
           (name "SKiDL Tag") "C36")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1527,13 +1587,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U7")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1543,7 +1605,7 @@
         (field
           (name "SKiDL Tag") "C37")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1559,13 +1621,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U8")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1575,7 +1639,7 @@
         (field
           (name "SKiDL Tag") "C38")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1591,13 +1655,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U9")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1607,7 +1673,7 @@
         (field
           (name "SKiDL Tag") "C39")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1623,13 +1689,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL10A105KB8NNNC")
         (field
           (name "LCSC") "C15849")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1639,7 +1707,7 @@
         (field
           (name "SKiDL Tag") "C4")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1655,13 +1723,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J22")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1671,7 +1741,7 @@
         (field
           (name "SKiDL Tag") "C40")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1687,13 +1757,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J22")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1703,7 +1775,7 @@
         (field
           (name "SKiDL Tag") "C41")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1719,13 +1791,15 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1735,7 +1809,7 @@
         (field
           (name "SKiDL Tag") "C5")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1747,30 +1821,32 @@
     (comp
       (ref "C6")
       (value "330uF/6.3V")
-      (description "Unpolarized capacitor")
-      (footprint "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D")
+      (description "Polarized capacitor")
+      (footprint "Capacitor_SMD:CP_Elec_6.3x5.9")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "6SVPC330M")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C139569")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
         (field
-          (name "Description") "Unpolarized capacitor")
+          (name "Grupo PCB") "U14")
         (field
-          (name "Footprint") "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D")
+          (name "Description") "Polarized capacitor")
+        (field
+          (name "Footprint") "Capacitor_SMD:CP_Elec_6.3x5.9")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "C6")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
-        (part "C"))
+        (part "C_Polarized"))
       (sheetpath
         (names "/buck1/")
         (tstamps "/7bb0b0e3-ca69-5b85-b301-950f385a42ae/"))
@@ -1783,13 +1859,15 @@
       (footprint "Capacitor_SMD:C_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL31A226KAHNNNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C12891")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1799,7 +1877,7 @@
         (field
           (name "SKiDL Tag") "C7")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1815,13 +1893,15 @@
       (footprint "Capacitor_SMD:C_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL31A226KAHNNNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C12891")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1831,7 +1911,7 @@
         (field
           (name "SKiDL Tag") "C8")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1847,13 +1927,15 @@
       (footprint "Capacitor_SMD:C_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CL31A226KAHNNNE")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C12891")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Unpolarized capacitor")
         (field
@@ -1863,7 +1945,7 @@
         (field
           (name "SKiDL Tag") "C9")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -1883,7 +1965,7 @@
         (field
           (name "LCSC") "C8678")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Schottky diode")
         (field
@@ -1893,7 +1975,7 @@
         (field
           (name "SKiDL Tag") "D1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Device")
         (part "D_Schottky"))
@@ -1923,7 +2005,7 @@
         (field
           (name "SKiDL Tag") "D2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Diode")
         (part "SMAJ30A"))
@@ -1939,13 +2021,15 @@
       (footprint "LED_SMD:LED_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "19-217/GHC-YR1S2/6T")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2986059")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U1")
         (field
           (name "Description") "Light emitting diode")
         (field
@@ -1955,7 +2039,7 @@
         (field
           (name "SKiDL Tag") "D4")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -1971,13 +2055,15 @@
       (footprint "LED_SMD:LED_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "19-217/BHC-ZL1M2RY/6T")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2986058")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Light emitting diode")
         (field
@@ -1987,7 +2073,7 @@
         (field
           (name "SKiDL Tag") "D5")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "LED"))
@@ -2007,7 +2093,7 @@
         (field
           (name "LCSC") "C8678")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Schottky diode")
         (field
@@ -2017,7 +2103,7 @@
         (field
           (name "SKiDL Tag") "D6")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Device")
         (part "D_Schottky"))
@@ -2037,7 +2123,7 @@
         (field
           (name "LCSC") "C8678")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Schottky diode")
         (field
@@ -2047,7 +2133,7 @@
         (field
           (name "SKiDL Tag") "D7")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Device")
         (part "D_Schottky"))
@@ -2060,26 +2146,28 @@
       (ref "F1")
       (value "2A")
       (description "Fuse")
-      (footprint "Fuse:Fuse_1812_4532Metric")
+      (footprint "Fuse:Fuse_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "JFC1206-1200FS")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C136345")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
-          (name "Nota") "fusible rápido 1812")
+          (name "Nota") "fusible rápido 63 V")
+        (field
+          (name "Grupo PCB") "D1")
         (field
           (name "Description") "Fuse")
         (field
-          (name "Footprint") "Fuse:Fuse_1812_4532Metric")
+          (name "Footprint") "Fuse:Fuse_1206_3216Metric")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "F1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "Fuse"))
@@ -2092,26 +2180,28 @@
       (ref "F2")
       (value "1.5A")
       (description "Fuse")
-      (footprint "Fuse:Fuse_1812_4532Metric")
+      (footprint "Fuse:Fuse_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "046801.5NRHF")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C151143")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota") "protege las salidas de 24 V")
         (field
+          (name "Grupo PCB") "D1")
+        (field
           (name "Description") "Fuse")
         (field
-          (name "Footprint") "Fuse:Fuse_1812_4532Metric")
+          (name "Footprint") "Fuse:Fuse_1206_3216Metric")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "F2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "Fuse"))
@@ -2131,7 +2221,7 @@
         (field
           (name "LCSC"))
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "-")
         (field
           (name "Description") "Mounting Hole without connection")
         (field
@@ -2141,7 +2231,7 @@
         (field
           (name "SKiDL Tag") "H1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
@@ -2161,7 +2251,7 @@
         (field
           (name "LCSC"))
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "-")
         (field
           (name "Description") "Mounting Hole without connection")
         (field
@@ -2171,7 +2261,7 @@
         (field
           (name "SKiDL Tag") "H2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
@@ -2191,7 +2281,7 @@
         (field
           (name "LCSC"))
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "-")
         (field
           (name "Description") "Mounting Hole without connection")
         (field
@@ -2201,7 +2291,7 @@
         (field
           (name "SKiDL Tag") "H3")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
@@ -2221,7 +2311,7 @@
         (field
           (name "LCSC"))
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "-")
         (field
           (name "Description") "Mounting Hole without connection")
         (field
@@ -2231,7 +2321,7 @@
         (field
           (name "SKiDL Tag") "H4")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Mechanical")
         (part "MountingHole"))
@@ -2247,11 +2337,11 @@
       (footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal")
       (fields
         (field
-          (name "MPN") "MKDS 3/2-5,08")
+          (name "MPN") "DB128L-5.08-2P-GN-S")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C395868")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2261,7 +2351,7 @@
         (field
           (name "SKiDL Tag") "J1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x02"))
@@ -2277,11 +2367,11 @@
       (footprint "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal")
       (fields
         (field
-          (name "MPN") "SM04B-SRSS-TB")
+          (name "MPN") "SM04B-SRSS-TB(LF)(SN)")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C160404")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2291,7 +2381,7 @@
         (field
           (name "SKiDL Tag") "J10")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x04"))
@@ -2307,11 +2397,11 @@
       (footprint "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Caja IDC 2x5 2.54 mm")
+          (name "MPN") "DC3-2.54-10PAS")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2977596")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2321,7 +2411,7 @@
         (field
           (name "SKiDL Tag") "J11")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x05_Odd_Even"))
@@ -2337,11 +2427,11 @@
       (footprint "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Caja IDC 2x5 2.54 mm")
+          (name "MPN") "DC3-2.54-10PAS")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2977596")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2351,7 +2441,7 @@
         (field
           (name "SKiDL Tag") "J12")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x05_Odd_Even"))
@@ -2367,11 +2457,11 @@
       (footprint "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Caja IDC 2x5 2.54 mm")
+          (name "MPN") "DC3-2.54-10PAS")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2977596")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2381,7 +2471,7 @@
         (field
           (name "SKiDL Tag") "J13")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x05_Odd_Even"))
@@ -2397,11 +2487,11 @@
       (footprint "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Caja IDC 2x5 2.54 mm")
+          (name "MPN") "DC3-2.54-10PAS")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2977596")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2411,7 +2501,7 @@
         (field
           (name "SKiDL Tag") "J14")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x05_Odd_Even"))
@@ -2427,11 +2517,11 @@
       (footprint "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Caja IDC 2x5 2.54 mm")
+          (name "MPN") "DC3-2.54-10PAS")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2977596")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2441,7 +2531,7 @@
         (field
           (name "SKiDL Tag") "J15")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x05_Odd_Even"))
@@ -2457,11 +2547,11 @@
       (footprint "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Caja IDC 2x5 2.54 mm")
+          (name "MPN") "DC3-2.54-10PAS")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2977596")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2471,7 +2561,7 @@
         (field
           (name "SKiDL Tag") "J16")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x05_Odd_Even"))
@@ -2489,9 +2579,9 @@
         (field
           (name "MPN") "TYPE-C-31-M-12")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C165948")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "USB 2.0-only 16P Type-C Receptacle connector")
         (field
@@ -2501,7 +2591,7 @@
         (field
           (name "SKiDL Tag") "J2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector")
         (part "USB_C_Receptacle_USB2.0_16P"))
@@ -2517,11 +2607,11 @@
       (footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal")
       (fields
         (field
-          (name "MPN") "MKDS 1,5/3-5,08")
+          (name "MPN") "DB128L-5.08-3P-GN-S")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C395869")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2531,7 +2621,7 @@
         (field
           (name "SKiDL Tag") "J20")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x03"))
@@ -2547,11 +2637,11 @@
       (footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal")
       (fields
         (field
-          (name "MPN") "MKDS 1,5/3-5,08")
+          (name "MPN") "DB128L-5.08-3P-GN-S")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C395869")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2561,7 +2651,7 @@
         (field
           (name "SKiDL Tag") "J21")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x03"))
@@ -2577,11 +2667,11 @@
       (footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal")
       (fields
         (field
-          (name "MPN") "MKDS 1,5/3-5,08")
+          (name "MPN") "DB128L-5.08-3P-GN-S")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C395869")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2591,7 +2681,7 @@
         (field
           (name "SKiDL Tag") "J22")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x03"))
@@ -2607,11 +2697,11 @@
       (footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-4-5.08_1x04_P5.08mm_Horizontal")
       (fields
         (field
-          (name "MPN") "MKDS 3/4-5,08")
+          (name "MPN") "DB128L-5.08-4P-GN-S")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2827883")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2621,7 +2711,7 @@
         (field
           (name "SKiDL Tag") "J23")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x04"))
@@ -2637,11 +2727,11 @@
       (footprint "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Tira 2x5 2.54 mm")
+          (name "MPN") "PZ254V-12-10P")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C492422")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, double row, 02x05, odd/even pin numbering scheme (row 1 odd numbers, row 2 even numbers), script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2651,7 +2741,7 @@
         (field
           (name "SKiDL Tag") "J24")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_02x05_Odd_Even"))
@@ -2667,11 +2757,11 @@
       (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Tira 1x4 2.54 mm")
+          (name "MPN") "PZ254V-11-04P")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2691448")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2681,7 +2771,7 @@
         (field
           (name "SKiDL Tag") "J3")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x04"))
@@ -2697,11 +2787,11 @@
       (footprint "Connector_Card:nanoSIM_GCT_SIM8060-6-0-14-00")
       (fields
         (field
-          (name "MPN") "SIM8060-6-0-14-00")
+          (name "MPN") "SIM8060-6-0-14-00-A")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C6296715")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "SIM Card")
         (field
@@ -2711,7 +2801,7 @@
         (field
           (name "SKiDL Tag") "J4")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector")
         (part "SIM_Card"))
@@ -2729,9 +2819,9 @@
         (field
           (name "MPN") "U.FL-R-SMT-1(10)")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C88373")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
         (field
@@ -2741,7 +2831,7 @@
         (field
           (name "SKiDL Tag") "J5")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector")
         (part "Conn_Coaxial"))
@@ -2757,11 +2847,11 @@
       (footprint "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Tira 1x4 2.54 mm")
+          (name "MPN") "PZ254V-11-04P")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2691448")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2771,7 +2861,7 @@
         (field
           (name "SKiDL Tag") "J6")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x04"))
@@ -2789,9 +2879,9 @@
         (field
           (name "MPN") "U.FL-R-SMT-1(10)")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C88373")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "coaxial connector (BNC, SMA, SMB, SMC, Cinch/RCA, LEMO, ...)")
         (field
@@ -2801,7 +2891,7 @@
         (field
           (name "SKiDL Tag") "J7")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector")
         (part "Conn_Coaxial"))
@@ -2817,11 +2907,11 @@
       (footprint "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal")
       (fields
         (field
-          (name "MPN") "MKDS 1,5/3-5,08")
+          (name "MPN") "DB128L-5.08-3P-GN-S")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C395869")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2831,7 +2921,7 @@
         (field
           (name "SKiDL Tag") "J8")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x03"))
@@ -2847,11 +2937,11 @@
       (footprint "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal")
       (fields
         (field
-          (name "MPN") "SM04B-SRSS-TB")
+          (name "MPN") "SM04B-SRSS-TB(LF)(SN)")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C160404")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2861,7 +2951,7 @@
         (field
           (name "SKiDL Tag") "J9")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x04"))
@@ -2877,11 +2967,11 @@
       (footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Tira 1x2 2.54 mm + jumper")
+          (name "MPN") "PZ254V-11-02P")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C492401")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2891,7 +2981,7 @@
         (field
           (name "SKiDL Tag") "JP1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x02"))
@@ -2907,11 +2997,11 @@
       (footprint "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical")
       (fields
         (field
-          (name "MPN") "Tira 1x2 2.54 mm + jumper")
+          (name "MPN") "PZ254V-11-02P")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C492401")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -2921,7 +3011,7 @@
         (field
           (name "SKiDL Tag") "JP2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x02"))
@@ -2937,13 +3027,15 @@
       (footprint "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "SRP7028A-100M")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2687402")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Inductor")
         (field
@@ -2953,7 +3045,7 @@
         (field
           (name "SKiDL Tag") "L1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "L"))
@@ -2969,13 +3061,15 @@
       (footprint "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "SRP7028A-100M")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2687402")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Inductor")
         (field
@@ -2985,7 +3079,7 @@
         (field
           (name "SKiDL Tag") "L2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "L"))
@@ -3001,13 +3095,15 @@
       (footprint "Inductor_SMD:L_0402_1005Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "LQG15HS27NJ02D")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C12669")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U3")
         (field
           (name "Description") "Inductor")
         (field
@@ -3017,7 +3113,7 @@
         (field
           (name "SKiDL Tag") "L3")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "L"))
@@ -3037,7 +3133,7 @@
         (field
           (name "LCSC") "C8545")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
         (field
@@ -3047,7 +3143,7 @@
         (field
           (name "SKiDL Tag") "Q1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Transistor_FET")
         (part "2N7002"))
@@ -3067,7 +3163,7 @@
         (field
           (name "LCSC") "C8545")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
         (field
@@ -3077,7 +3173,7 @@
         (field
           (name "SKiDL Tag") "Q2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Transistor_FET")
         (part "2N7002"))
@@ -3097,7 +3193,7 @@
         (field
           (name "LCSC") "C8545")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "0.115A Id, 60V Vds, N-Channel MOSFET, SOT-23")
         (field
@@ -3107,7 +3203,7 @@
         (field
           (name "SKiDL Tag") "Q3")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Transistor_FET")
         (part "2N7002"))
@@ -3118,16 +3214,16 @@
       (tstamps "3486ec09-111e-550d-bc3d-63dd40a61d95"))
     (comp
       (ref "Q4")
-      (value "N-MOSFET 60 V 3 A")
+      (value "AO3422")
       (description "N-MOSFET transistor, gate/source/drain")
       (footprint "Package_TO_SOT_SMD:SOT-23")
       (fields
         (field
-          (name "MPN") "N-MOSFET ≥60 V ≥3 A SOT-23")
+          (name "MPN") "AO3422(XBLW)")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C22451428")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "N-MOSFET transistor, gate/source/drain")
         (field
@@ -3137,7 +3233,7 @@
         (field
           (name "SKiDL Tag") "Q4")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Transistor_FET")
         (part "Q_NMOS_GSD"))
@@ -3148,16 +3244,16 @@
       (tstamps "08d49fe3-52da-5dd8-be3c-46fd9cf60fc8"))
     (comp
       (ref "Q5")
-      (value "N-MOSFET 60 V 3 A")
+      (value "AO3422")
       (description "N-MOSFET transistor, gate/source/drain")
       (footprint "Package_TO_SOT_SMD:SOT-23")
       (fields
         (field
-          (name "MPN") "N-MOSFET ≥60 V ≥3 A SOT-23")
+          (name "MPN") "AO3422(XBLW)")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C22451428")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "N-MOSFET transistor, gate/source/drain")
         (field
@@ -3167,7 +3263,7 @@
         (field
           (name "SKiDL Tag") "Q5")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Transistor_FET")
         (part "Q_NMOS_GSD"))
@@ -3183,13 +3279,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1003T5E")
         (field
           (name "LCSC") "C25803")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Resistor")
         (field
@@ -3199,7 +3297,7 @@
         (field
           (name "SKiDL Tag") "R1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3215,13 +3313,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Resistor")
         (field
@@ -3231,7 +3331,7 @@
         (field
           (name "SKiDL Tag") "R10")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3247,13 +3347,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Resistor")
         (field
@@ -3263,7 +3365,7 @@
         (field
           (name "SKiDL Tag") "R11")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3279,13 +3381,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Resistor")
         (field
@@ -3295,7 +3399,7 @@
         (field
           (name "SKiDL Tag") "R12")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3311,13 +3415,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Resistor")
         (field
@@ -3327,7 +3433,7 @@
         (field
           (name "SKiDL Tag") "R13")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3343,13 +3449,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Resistor")
         (field
@@ -3359,7 +3467,7 @@
         (field
           (name "SKiDL Tag") "R14")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3375,13 +3483,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Resistor")
         (field
@@ -3391,7 +3501,7 @@
         (field
           (name "SKiDL Tag") "R15")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3407,13 +3517,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Resistor")
         (field
@@ -3423,7 +3535,7 @@
         (field
           (name "SKiDL Tag") "R16")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3439,13 +3551,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U10")
         (field
           (name "Description") "Resistor")
         (field
@@ -3455,7 +3569,7 @@
         (field
           (name "SKiDL Tag") "R17")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3471,13 +3585,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Resistor")
         (field
@@ -3487,7 +3603,7 @@
         (field
           (name "SKiDL Tag") "R18")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3503,13 +3619,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Resistor")
         (field
@@ -3519,7 +3637,7 @@
         (field
           (name "SKiDL Tag") "R19")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3535,13 +3653,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "RTT033572FTP")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C103569")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U14")
         (field
           (name "Description") "Resistor")
         (field
@@ -3551,7 +3671,7 @@
         (field
           (name "SKiDL Tag") "R2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3567,13 +3687,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Resistor")
         (field
@@ -3583,7 +3705,7 @@
         (field
           (name "SKiDL Tag") "R20")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3599,13 +3721,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Resistor")
         (field
@@ -3615,7 +3739,7 @@
         (field
           (name "SKiDL Tag") "R21")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3631,13 +3755,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Resistor")
         (field
@@ -3647,7 +3773,7 @@
         (field
           (name "SKiDL Tag") "R22")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3663,13 +3789,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Resistor")
         (field
@@ -3679,7 +3807,7 @@
         (field
           (name "SKiDL Tag") "R23")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3695,13 +3823,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Resistor")
         (field
@@ -3711,7 +3841,7 @@
         (field
           (name "SKiDL Tag") "R24")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3727,13 +3857,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U11")
         (field
           (name "Description") "Resistor")
         (field
@@ -3743,7 +3875,7 @@
         (field
           (name "SKiDL Tag") "R25")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3759,13 +3891,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -3775,7 +3909,7 @@
         (field
           (name "SKiDL Tag") "R26")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3791,13 +3925,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -3807,7 +3943,7 @@
         (field
           (name "SKiDL Tag") "R27")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3823,13 +3959,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -3839,7 +3977,7 @@
         (field
           (name "SKiDL Tag") "R28")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3855,13 +3993,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -3871,7 +4011,7 @@
         (field
           (name "SKiDL Tag") "R29")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3887,13 +4027,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1003T5E")
         (field
           (name "LCSC") "C25803")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Resistor")
         (field
@@ -3903,7 +4045,7 @@
         (field
           (name "SKiDL Tag") "R3")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3919,13 +4061,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -3935,7 +4079,7 @@
         (field
           (name "SKiDL Tag") "R30")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3951,13 +4095,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -3967,7 +4113,7 @@
         (field
           (name "SKiDL Tag") "R31")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -3983,13 +4129,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -3999,7 +4147,7 @@
         (field
           (name "SKiDL Tag") "R32")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4015,13 +4163,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF330JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23140")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -4031,7 +4181,7 @@
         (field
           (name "SKiDL Tag") "R33")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4047,13 +4197,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U12")
         (field
           (name "Description") "Resistor")
         (field
@@ -4063,7 +4215,7 @@
         (field
           (name "SKiDL Tag") "R34")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4079,13 +4231,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J11")
         (field
           (name "Description") "Resistor")
         (field
@@ -4095,7 +4249,7 @@
         (field
           (name "SKiDL Tag") "R35")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4111,13 +4265,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J12")
         (field
           (name "Description") "Resistor")
         (field
@@ -4127,7 +4283,7 @@
         (field
           (name "SKiDL Tag") "R36")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4143,13 +4299,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J13")
         (field
           (name "Description") "Resistor")
         (field
@@ -4159,7 +4317,7 @@
         (field
           (name "SKiDL Tag") "R37")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4175,13 +4333,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J14")
         (field
           (name "Description") "Resistor")
         (field
@@ -4191,7 +4351,7 @@
         (field
           (name "SKiDL Tag") "R38")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4207,13 +4367,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J15")
         (field
           (name "Description") "Resistor")
         (field
@@ -4223,7 +4385,7 @@
         (field
           (name "SKiDL Tag") "R39")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4239,13 +4401,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "FRC0603F4322TS")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C2930102")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U15")
         (field
           (name "Description") "Resistor")
         (field
@@ -4255,7 +4419,7 @@
         (field
           (name "SKiDL Tag") "R4")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4271,13 +4435,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J16")
         (field
           (name "Description") "Resistor")
         (field
@@ -4287,7 +4453,7 @@
         (field
           (name "SKiDL Tag") "R40")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4303,13 +4469,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1001T5E")
         (field
           (name "LCSC") "C21190")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Resistor")
         (field
@@ -4319,7 +4487,7 @@
         (field
           (name "SKiDL Tag") "R41")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4335,13 +4503,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1003T5E")
         (field
           (name "LCSC") "C25803")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Resistor")
         (field
@@ -4351,7 +4521,7 @@
         (field
           (name "SKiDL Tag") "R42")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4367,13 +4537,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1001T5E")
         (field
           (name "LCSC") "C21190")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Resistor")
         (field
@@ -4383,7 +4555,7 @@
         (field
           (name "SKiDL Tag") "R43")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4399,13 +4571,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1003T5E")
         (field
           (name "LCSC") "C25803")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Resistor")
         (field
@@ -4415,7 +4589,7 @@
         (field
           (name "SKiDL Tag") "R44")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4431,13 +4605,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF220JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23345")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J4")
         (field
           (name "Description") "Resistor")
         (field
@@ -4447,7 +4623,7 @@
         (field
           (name "SKiDL Tag") "R45")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4463,13 +4639,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF220JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23345")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J4")
         (field
           (name "Description") "Resistor")
         (field
@@ -4479,7 +4657,7 @@
         (field
           (name "SKiDL Tag") "R46")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4495,13 +4673,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF220JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23345")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J4")
         (field
           (name "Description") "Resistor")
         (field
@@ -4511,7 +4691,7 @@
         (field
           (name "SKiDL Tag") "R47")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4527,13 +4707,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF0000T5E")
         (field
           (name "LCSC") "C21189")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J5")
         (field
           (name "Description") "Resistor")
         (field
@@ -4543,7 +4725,7 @@
         (field
           (name "SKiDL Tag") "R48")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4559,13 +4741,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1001T5E")
         (field
           (name "LCSC") "C21190")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U2")
         (field
           (name "Description") "Resistor")
         (field
@@ -4575,7 +4759,7 @@
         (field
           (name "SKiDL Tag") "R49")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4591,13 +4775,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U1")
         (field
           (name "Description") "Resistor")
         (field
@@ -4607,7 +4793,7 @@
         (field
           (name "SKiDL Tag") "R5")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4623,13 +4809,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF100JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C22859")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota") "limita la corriente si el coaxial se cortocircuita")
+        (field
+          (name "Grupo PCB") "U3")
         (field
           (name "Description") "Resistor")
         (field
@@ -4639,7 +4827,7 @@
         (field
           (name "SKiDL Tag") "R50")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4655,13 +4843,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF4701T5E")
         (field
           (name "LCSC") "C23162")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U4")
         (field
           (name "Description") "Resistor")
         (field
@@ -4671,7 +4861,7 @@
         (field
           (name "SKiDL Tag") "R51")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4687,13 +4877,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF4701T5E")
         (field
           (name "LCSC") "C23162")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U4")
         (field
           (name "Description") "Resistor")
         (field
@@ -4703,7 +4895,7 @@
         (field
           (name "SKiDL Tag") "R52")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4719,13 +4911,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U4")
         (field
           (name "Description") "Resistor")
         (field
@@ -4735,7 +4929,7 @@
         (field
           (name "SKiDL Tag") "R53")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4751,13 +4945,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U5")
         (field
           (name "Description") "Resistor")
         (field
@@ -4767,7 +4963,7 @@
         (field
           (name "SKiDL Tag") "R54")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4783,13 +4979,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U7")
         (field
           (name "Description") "Resistor")
         (field
@@ -4799,7 +4997,7 @@
         (field
           (name "SKiDL Tag") "R55")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4815,13 +5013,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF100JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C22859")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota") "filtro del shunt (INA226, 8.2)")
+        (field
+          (name "Grupo PCB") "U7")
         (field
           (name "Description") "Resistor")
         (field
@@ -4831,7 +5031,7 @@
         (field
           (name "SKiDL Tag") "R56")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4847,13 +5047,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF100JT5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C22859")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota") "filtro del shunt (INA226, 8.2)")
+        (field
+          (name "Grupo PCB") "U7")
         (field
           (name "Description") "Resistor")
         (field
@@ -4863,7 +5065,7 @@
         (field
           (name "SKiDL Tag") "R57")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4879,13 +5081,15 @@
       (footprint "Resistor_SMD:R_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "1206W4F1200T5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C17909")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "JP1")
         (field
           (name "Description") "Resistor")
         (field
@@ -4895,7 +5099,7 @@
         (field
           (name "SKiDL Tag") "R58")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4911,13 +5115,15 @@
       (footprint "Resistor_SMD:R_1206_3216Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "1206W4F1200T5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C17909")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "JP2")
         (field
           (name "Description") "Resistor")
         (field
@@ -4927,7 +5133,7 @@
         (field
           (name "SKiDL Tag") "R59")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4943,13 +5149,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U1")
         (field
           (name "Description") "Resistor")
         (field
@@ -4959,7 +5167,7 @@
         (field
           (name "SKiDL Tag") "R6")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -4975,13 +5183,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1001T5E")
         (field
           (name "LCSC") "C21190")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J22")
         (field
           (name "Description") "Resistor")
         (field
@@ -4991,7 +5201,7 @@
         (field
           (name "SKiDL Tag") "R60")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5007,13 +5217,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J22")
         (field
           (name "Description") "Resistor")
         (field
@@ -5023,7 +5235,7 @@
         (field
           (name "SKiDL Tag") "R61")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5039,13 +5251,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1001T5E")
         (field
           (name "LCSC") "C21190")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J22")
         (field
           (name "Description") "Resistor")
         (field
@@ -5055,7 +5269,7 @@
         (field
           (name "SKiDL Tag") "R62")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5071,13 +5285,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1002T5E")
         (field
           (name "LCSC") "C25804")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J22")
         (field
           (name "Description") "Resistor")
         (field
@@ -5087,7 +5303,7 @@
         (field
           (name "SKiDL Tag") "R63")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5103,13 +5319,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1000T5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C22775")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J23")
         (field
           (name "Description") "Resistor")
         (field
@@ -5119,7 +5337,7 @@
         (field
           (name "SKiDL Tag") "R64")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5135,13 +5353,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1003T5E")
         (field
           (name "LCSC") "C25803")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J23")
         (field
           (name "Description") "Resistor")
         (field
@@ -5151,7 +5371,7 @@
         (field
           (name "SKiDL Tag") "R65")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5167,13 +5387,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1000T5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C22775")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J23")
         (field
           (name "Description") "Resistor")
         (field
@@ -5183,7 +5405,7 @@
         (field
           (name "SKiDL Tag") "R66")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5199,13 +5421,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1003T5E")
         (field
           (name "LCSC") "C25803")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J23")
         (field
           (name "Description") "Resistor")
         (field
@@ -5215,7 +5439,7 @@
         (field
           (name "SKiDL Tag") "R67")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5231,13 +5455,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF1001T5E")
         (field
           (name "LCSC") "C21190")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "U1")
         (field
           (name "Description") "Resistor")
         (field
@@ -5247,7 +5473,7 @@
         (field
           (name "SKiDL Tag") "R7")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5263,13 +5489,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF5101T5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23186")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J2")
         (field
           (name "Description") "Resistor")
         (field
@@ -5279,7 +5507,7 @@
         (field
           (name "SKiDL Tag") "R8")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5295,13 +5523,15 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF5101T5E")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C23186")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
+        (field
+          (name "Grupo PCB") "J2")
         (field
           (name "Description") "Resistor")
         (field
@@ -5311,7 +5541,7 @@
         (field
           (name "SKiDL Tag") "R9")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -5322,26 +5552,26 @@
       (tstamps "b82f2977-3ed0-5c40-b0f7-68baf8fe2c52"))
     (comp
       (ref "SW1")
-      (value "TL3342")
+      (value "TS-1187A")
       (description "Push button switch, generic, two pins")
-      (footprint "Button_Switch_SMD:SW_SPST_TL3342")
+      (footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
       (fields
         (field
-          (name "MPN") "TL3342F160QG")
+          (name "MPN") "TS-1187A-B-A-B")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C318884")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Push button switch, generic, two pins")
         (field
-          (name "Footprint") "Button_Switch_SMD:SW_SPST_TL3342")
+          (name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "SW1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -5352,26 +5582,26 @@
       (tstamps "ffb7a373-bf26-5ee1-b6ce-1b6280bd9587"))
     (comp
       (ref "SW2")
-      (value "TL3342")
+      (value "TS-1187A")
       (description "Push button switch, generic, two pins")
-      (footprint "Button_Switch_SMD:SW_SPST_TL3342")
+      (footprint "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
       (fields
         (field
-          (name "MPN") "TL3342F160QG")
+          (name "MPN") "TS-1187A-B-A-B")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C318884")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Push button switch, generic, two pins")
         (field
-          (name "Footprint") "Button_Switch_SMD:SW_SPST_TL3342")
+          (name "Footprint") "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A")
         (field
           (name "Datasheet"))
         (field
           (name "SKiDL Tag") "SW2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Switch")
         (part "SW_Push"))
@@ -5401,7 +5631,7 @@
         (field
           (name "SKiDL Tag") "U1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "RF_Module")
         (part "ESP32-S3-WROOM-1"))
@@ -5431,7 +5661,7 @@
         (field
           (name "SKiDL Tag") "U10")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Logic_LevelTranslator")
         (part "SN74LVC245APW"))
@@ -5461,7 +5691,7 @@
         (field
           (name "SKiDL Tag") "U11")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Logic_LevelTranslator")
         (part "SN74LVC245APW"))
@@ -5491,7 +5721,7 @@
         (field
           (name "SKiDL Tag") "U12")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Logic_LevelTranslator")
         (part "SN74LVC245APW"))
@@ -5521,7 +5751,7 @@
         (field
           (name "SKiDL Tag") "U13")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Logic_LevelTranslator")
         (part "SN74AVC4T245PW"))
@@ -5551,7 +5781,7 @@
         (field
           (name "SKiDL Tag") "U14")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Regulator_Switching")
         (part "LMR33630ADDA"))
@@ -5581,7 +5811,7 @@
         (field
           (name "SKiDL Tag") "U15")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Regulator_Switching")
         (part "LMR33630ADDA"))
@@ -5601,7 +5831,7 @@
         (field
           (name "LCSC") "C7519")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Very low capacitance ESD protection diode, 2 data-line, SOT-23-6")
         (field
@@ -5611,7 +5841,7 @@
         (field
           (name "SKiDL Tag") "U16")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Power_Protection")
         (part "USBLC6-2SC6"))
@@ -5641,7 +5871,7 @@
         (field
           (name "SKiDL Tag") "U2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "/Users/mark/Desktop/WorkSpace/letrero/fase3-electronica/salida/kicad/letrero.kicad_sym")
         (part "A7670SA"))
@@ -5671,7 +5901,7 @@
         (field
           (name "SKiDL Tag") "U3")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "RF_GPS")
         (part "MAX-M10S"))
@@ -5701,7 +5931,7 @@
         (field
           (name "SKiDL Tag") "U4")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Interface_Expansion")
         (part "TCA9535PWR"))
@@ -5731,7 +5961,7 @@
         (field
           (name "SKiDL Tag") "U5")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Sensor_Motion")
         (part "LIS3DH"))
@@ -5761,7 +5991,7 @@
         (field
           (name "SKiDL Tag") "U6")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Sensor_Humidity")
         (part "SHT4x"))
@@ -5791,7 +6021,7 @@
         (field
           (name "SKiDL Tag") "U7")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Sensor_Energy")
         (part "INA226"))
@@ -5821,7 +6051,7 @@
         (field
           (name "SKiDL Tag") "U8")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Interface_UART")
         (part "SP3485EN"))
@@ -5851,7 +6081,7 @@
         (field
           (name "SKiDL Tag") "U9")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Interface_CAN_LIN")
         (part "SN65HVD230"))
@@ -8262,22 +8492,6 @@
       (name "N$20")
       (class "Default")
       (node
-        (ref "C29")
-        (pin "1")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R48")
-        (pin "1")
-        (pintype "PASSIVE"))
-      (node
-        (ref "U2")
-        (pin "60")
-        (pintype "BIDIRECTIONAL")))
-    (net
-      (code 105)
-      (name "N$21")
-      (class "Default")
-      (node
         (ref "Q3")
         (pin "1")
         (pintype "INPUT"))
@@ -8286,8 +8500,8 @@
         (pin "52")
         (pintype "OUTPUT")))
     (net
-      (code 106)
-      (name "N$22")
+      (code 105)
+      (name "N$21")
       (class "Default")
       (node
         (ref "D5")
@@ -8298,8 +8512,8 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 107)
-      (name "N$23")
+      (code 106)
+      (name "N$22")
       (class "Default")
       (node
         (ref "D5")
@@ -8310,8 +8524,8 @@
         (pin "3")
         (pintype "PASSIVE")))
     (net
-      (code 108)
-      (name "N$24")
+      (code 107)
+      (name "N$23")
       (class "Default")
       (node
         (ref "J6")
@@ -8322,8 +8536,8 @@
         (pin "24")
         (pintype "INPUT")))
     (net
-      (code 109)
-      (name "N$25")
+      (code 108)
+      (name "N$24")
       (class "Default")
       (node
         (ref "J6")
@@ -8334,8 +8548,8 @@
         (pin "28")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 110)
-      (name "N$26")
+      (code 109)
+      (name "N$25")
       (class "Default")
       (node
         (ref "J6")
@@ -8346,8 +8560,8 @@
         (pin "27")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 111)
-      (name "N$27")
+      (code 110)
+      (name "N$26")
       (class "Default")
       (node
         (ref "R50")
@@ -8358,8 +8572,8 @@
         (pin "14")
         (pintype "POWER-OUT")))
     (net
-      (code 112)
-      (name "N$28")
+      (code 111)
+      (name "N$27")
       (class "Default")
       (node
         (ref "R54")
@@ -8370,8 +8584,8 @@
         (pin "7")
         (pintype "OUTPUT")))
     (net
-      (code 113)
-      (name "N$29")
+      (code 112)
+      (name "N$28")
       (class "Default")
       (node
         (ref "Q4")
@@ -8383,6 +8597,22 @@
         (pintype "PASSIVE"))
       (node
         (ref "R65")
+        (pin "1")
+        (pintype "PASSIVE")))
+    (net
+      (code 113)
+      (name "N$29")
+      (class "Default")
+      (node
+        (ref "Q5")
+        (pin "1")
+        (pintype "INPUT"))
+      (node
+        (ref "R66")
+        (pin "2")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R67")
         (pin "1")
         (pintype "PASSIVE")))
     (net
@@ -8399,22 +8629,6 @@
         (pintype "PASSIVE")))
     (net
       (code 115)
-      (name "N$30")
-      (class "Default")
-      (node
-        (ref "Q5")
-        (pin "1")
-        (pintype "INPUT"))
-      (node
-        (ref "R66")
-        (pin "2")
-        (pintype "PASSIVE"))
-      (node
-        (ref "R67")
-        (pin "1")
-        (pintype "PASSIVE")))
-    (net
-      (code 116)
       (name "N$4")
       (class "Default")
       (node
@@ -8426,7 +8640,7 @@
         (pin "37")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 117)
+      (code 116)
       (name "N$5")
       (class "Default")
       (node
@@ -8438,7 +8652,7 @@
         (pin "36")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 118)
+      (code 117)
       (name "N$6")
       (class "Default")
       (node
@@ -8450,7 +8664,7 @@
         (pin "1")
         (pintype "INPUT")))
     (net
-      (code 119)
+      (code 118)
       (name "N$7")
       (class "Default")
       (node
@@ -8466,7 +8680,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 120)
+      (code 119)
       (name "N$8")
       (class "Default")
       (node
@@ -8478,7 +8692,7 @@
         (pin "16")
         (pintype "INPUT")))
     (net
-      (code 121)
+      (code 120)
       (name "N$9")
       (class "Default")
       (node
@@ -8494,7 +8708,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 122)
+      (code 121)
       (name "OE")
       (class "Default")
       (node
@@ -8530,7 +8744,7 @@
         (pin "9")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 123)
+      (code 122)
       (name "OE1_B")
       (class "Default")
       (node
@@ -8542,7 +8756,7 @@
         (pin "16")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 124)
+      (code 123)
       (name "OE1_SAL")
       (class "Default")
       (node
@@ -8554,7 +8768,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 125)
+      (code 124)
       (name "OE2_B")
       (class "Default")
       (node
@@ -8566,7 +8780,7 @@
         (pin "15")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 126)
+      (code 125)
       (name "OE2_SAL")
       (class "Default")
       (node
@@ -8578,7 +8792,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 127)
+      (code 126)
       (name "OE3_B")
       (class "Default")
       (node
@@ -8590,7 +8804,7 @@
         (pin "14")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 128)
+      (code 127)
       (name "OE3_SAL")
       (class "Default")
       (node
@@ -8602,7 +8816,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 129)
+      (code 128)
       (name "OE4_B")
       (class "Default")
       (node
@@ -8614,7 +8828,7 @@
         (pin "13")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 130)
+      (code 129)
       (name "OE4_SAL")
       (class "Default")
       (node
@@ -8626,7 +8840,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 131)
+      (code 130)
       (name "OE5_B")
       (class "Default")
       (node
@@ -8638,7 +8852,7 @@
         (pin "12")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 132)
+      (code 131)
       (name "OE5_SAL")
       (class "Default")
       (node
@@ -8650,7 +8864,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 133)
+      (code 132)
       (name "OE6_B")
       (class "Default")
       (node
@@ -8662,7 +8876,7 @@
         (pin "11")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 134)
+      (code 133)
       (name "OE6_SAL")
       (class "Default")
       (node
@@ -8674,7 +8888,7 @@
         (pin "2")
         (pintype "PASSIVE")))
     (net
-      (code 135)
+      (code 134)
       (name "PUERTA_CAJON")
       (class "Default")
       (node
@@ -8694,7 +8908,7 @@
         (pin "11")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 136)
+      (code 135)
       (name "PUERTA_CAJ_EXT")
       (class "Default")
       (node
@@ -8706,7 +8920,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 137)
+      (code 136)
       (name "PUERTA_GABINETE")
       (class "Default")
       (node
@@ -8726,7 +8940,7 @@
         (pin "10")
         (pintype "BIDIRECTIONAL")))
     (net
-      (code 138)
+      (code 137)
       (name "PUERTA_GAB_EXT")
       (class "Default")
       (node
@@ -8738,7 +8952,7 @@
         (pin "1")
         (pintype "PASSIVE")))
     (net
-      (code 139)
+      (code 138)
       (name "RF_GNSS")
       (class "Default")
       (node
@@ -8754,7 +8968,7 @@
         (pin "11")
         (pintype "INPUT")))
     (net
-      (code 140)
+      (code 139)
       (name "RF_LTE")
       (class "Default")
       (node
@@ -8769,6 +8983,22 @@
         (ref "R48")
         (pin "2")
         (pintype "PASSIVE")))
+    (net
+      (code 140)
+      (name "RF_LTE_MOD")
+      (class "Default")
+      (node
+        (ref "C29")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "R48")
+        (pin "1")
+        (pintype "PASSIVE"))
+      (node
+        (ref "U2")
+        (pin "60")
+        (pintype "BIDIRECTIONAL")))
     (net
       (code 141)
       (name "RS485_A")

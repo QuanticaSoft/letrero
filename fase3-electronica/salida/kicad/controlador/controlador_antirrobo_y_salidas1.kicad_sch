@@ -1303,14 +1303,20 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "MPN" "Tira 2x5 2.54 mm"
+    (property "MPN" "PZ254V-12-10P"
       (at 39.37 41.91 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C492422"
       (at 39.37 43.18 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 39.37 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1676,14 +1682,20 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "MPN" "MKDS 3/4-5,08"
+    (property "MPN" "DB128L-5.08-4P-GN-S"
       (at 77.47 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C2827883"
       (at 77.47 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 77.47 41.91 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1837,14 +1849,20 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "MPN" "MKDS 1,5/3-5,08"
+    (property "MPN" "DB128L-5.08-3P-GN-S"
       (at 105.41 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C395869"
       (at 105.41 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 105.41 41.91 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1956,7 +1974,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "N-MOSFET 60 V 3 A"
+    (property "Value" "AO3422"
       (at 123.19 47.57 0)
       (effects
         (font
@@ -1979,14 +1997,20 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "MPN" "N-MOSFET ≥60 V ≥3 A SOT-23"
+    (property "MPN" "AO3422(XBLW)"
       (at 123.19 49.53 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C22451428"
       (at 123.19 50.800000000000004 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 123.19 52.07 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2010,7 +2034,7 @@
       (width 0)
       (type default))
     (uuid 29a79cb5-d666-5fcc-8da0-b7eb56f97146))
-  (label "N$29"
+  (label "N$28"
     (at 115.57 44.45 180)
     (fields_autoplaced yes)
     (effects
@@ -2097,7 +2121,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "N-MOSFET 60 V 3 A"
+    (property "Value" "AO3422"
       (at 142.24 47.57 0)
       (effects
         (font
@@ -2120,14 +2144,20 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "MPN" "N-MOSFET ≥60 V ≥3 A SOT-23"
+    (property "MPN" "AO3422(XBLW)"
       (at 142.24 49.53 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C22451428"
       (at 142.24 50.800000000000004 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 142.24 52.07 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2151,7 +2181,7 @@
       (width 0)
       (type default))
     (uuid e64edabe-8c36-53d1-99a4-d26ac8468d1a))
-  (label "N$30"
+  (label "N$29"
     (at 134.62 44.45 180)
     (fields_autoplaced yes)
     (effects
@@ -2261,14 +2291,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C14663"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 153.67 55.879999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C14663"
       (at 153.67 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 153.67 58.419999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J22"
+      (at 153.67 59.69 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2385,14 +2427,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C14663"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 162.56 53.339999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C14663"
       (at 162.56 54.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 162.56 55.879999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J22"
+      (at 162.56 57.15 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2521,7 +2575,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "Estado LCSC" "verificado"
       (at 184.15 39.37 0)
       (effects
         (font
@@ -2619,7 +2673,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "Estado LCSC" "verificado"
       (at 215.9 39.37 0)
       (effects
         (font
@@ -2705,14 +2759,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C21190"
+    (property "MPN" "0603WAF1001T5E"
       (at 234.95 54.61 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C21190"
       (at 234.95 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 234.95 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J22"
+      (at 234.95 58.42 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2797,14 +2863,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25804"
+    (property "MPN" "0603WAF1002T5E"
       (at 241.3 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25804"
       (at 241.3 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 241.3 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J22"
+      (at 241.3 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2921,14 +2999,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C21190"
+    (property "MPN" "0603WAF1001T5E"
       (at 248.92 54.61 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C21190"
       (at 248.92 55.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 248.92 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J22"
+      (at 248.92 58.42 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3013,14 +3103,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25804"
+    (property "MPN" "0603WAF1002T5E"
       (at 256.54 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25804"
       (at 256.54 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 256.54 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J22"
+      (at 256.54 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3137,8 +3239,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF1000T5E"
       (at 262.89 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22775"
+      (at 262.89 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 262.89 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J23"
+      (at 262.89 50.8 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3177,7 +3297,7 @@
       (width 0)
       (type default))
     (uuid 750be708-d99f-569d-9cf3-df6ca58aff91))
-  (label "N$29"
+  (label "N$28"
     (at 262.89 48.26 270)
     (fields_autoplaced yes)
     (effects
@@ -3223,14 +3343,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25803"
+    (property "MPN" "0603WAF1003T5E"
       (at 270.51 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25803"
       (at 270.51 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 270.51 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J23"
+      (at 270.51 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3252,7 +3384,7 @@
       (width 0)
       (type default))
     (uuid b7f86bc4-dbb9-5a37-9ee4-fba9995193c7))
-  (label "N$29"
+  (label "N$28"
     (at 270.51 33.02 90)
     (fields_autoplaced yes)
     (effects
@@ -3346,8 +3478,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF1000T5E"
       (at 24.13 95.25 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C22775"
+      (at 24.13 96.52 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 24.13 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J23"
+      (at 24.13 99.06 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3386,7 +3536,7 @@
       (width 0)
       (type default))
     (uuid 5b9d5bbc-d839-55b6-87fd-c01090856ab6))
-  (label "N$30"
+  (label "N$29"
     (at 24.13 96.52 270)
     (fields_autoplaced yes)
     (effects
@@ -3432,14 +3582,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25803"
+    (property "MPN" "0603WAF1003T5E"
       (at 30.48 96.52 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25803"
       (at 30.48 97.78999999999999 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 30.48 99.06 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "J23"
+      (at 30.48 100.33 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3461,7 +3623,7 @@
       (width 0)
       (type default))
     (uuid 6be7af4b-023b-586a-a802-a2ddd46c6875))
-  (label "N$30"
+  (label "N$29"
     (at 30.48 85.09 90)
     (fields_autoplaced yes)
     (effects

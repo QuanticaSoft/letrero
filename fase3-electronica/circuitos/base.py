@@ -1,11 +1,12 @@
 """Entorno de KiCad para SKiDL y catálogo de piezas con su código LCSC.
 
 Estado del código LCSC:
-- "verificado": consultado en lcsc.com / jlcpcb.com durante el diseño (dic. 2026).
-- "confirmar": pieza de catálogo básico de JLCPCB muy usada; confirmar el código al pedir.
-- "elegir": genérico (valor y encapsulado); se elige al cargar la BOM en JLCPCB.
+- "verificado": código, MPN, encapsulado y tensión revisados en el buscador de JLCPCB (18/12/2026).
+  El stock cambia: se vuelve a mirar al pedir.
+- "comprar aparte": pieza sin stock en JLCPCB; se compra a otro distribuidor y se suelda a mano.
 """
 import os
+from contextlib import contextmanager
 from pathlib import Path
 
 AQUI = Path(__file__).resolve().parent
@@ -41,19 +42,21 @@ def configurar_entorno() -> None:
 
 # clave: (biblioteca, símbolo, huella, valor, MPN, LCSC, estado)
 PIEZAS = {
-    "TLC5927": ("letrero", "TLC5927", "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm", "TLC5927IDBQR", "TLC5927IDBQR",
-                "C181418", "verificado"),
+    # TLC5926 y no TLC5927: misma hoja (SLVS677C), mismo pinout y fórmula de corriente; el TLC5927IDBQR no
+    # tiene stock (7 u. en LCSC) y el TLC5926IDBQR sí. Solo se pierde la detección de LED en corto.
+    "TLC592x": ("letrero", "TLC592x", "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm", "TLC5926IDBQR", "TLC5926IDBQR",
+                "C181595", "verificado"),
     "LMR33630": ("Regulator_Switching", "LMR33630ADDA", "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias",
                  "LMR33630ADDAR", "LMR33630ADDAR", "C841384", "verificado"),
     "AMS1117": ("Regulator_Linear", "AMS1117-3.3", "Package_TO_SOT_SMD:SOT-223-3_TabPin2", "AMS1117-3.3",
-                "AMS1117-3.3", "C6186", "confirmar"),
+                "AMS1117-3.3", "C6186", "verificado"),
     "LVC245": ("Logic_LevelTranslator", "SN74LVC245APW", "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm", "SN74LVC245APWR",
                "SN74LVC245APWR", "C7848", "verificado"),
-    "LED": ("Device", "LED", "LED_THT:LED_Oval_W5.2mm_H3.8mm", "C5SMF-AJS-CU0V0342", "C5SMF-AJS-CU0V0342", "",
-            "elegir"),
-    "SMAJ30A": ("Diode", "SMAJ30A", "Diode_SMD:D_SMA", "SMAJ30A", "SMAJ30A", "", "elegir"),
+    "LED": ("Device", "LED", "LED_THT:LED_Oval_W5.2mm_H3.8mm", "C5SMF-AJS-CU0V0342", "C5SMF-AJS-CU0V0342",
+            "C20506534", "comprar aparte"),
+    "SMAJ30A": ("Diode", "SMAJ30A", "Diode_SMD:D_SMA", "SMAJ30A", "SMAJ30A", "C113965", "verificado"),
     "SMBJ30A": ("Diode", "SMAJ30A", "Diode_SMD:D_SMB", "SMBJ30A", "SMBJ30A", "C353368", "verificado"),
-    "SS34": ("Device", "D_Schottky", "Diode_SMD:D_SMA", "SS34", "SS34", "C8678", "confirmar"),
+    "SS34": ("Device", "D_Schottky", "Diode_SMD:D_SMA", "SS34", "SS34", "C8678", "verificado"),
     "ESP32S3": ("RF_Module", "ESP32-S3-WROOM-1", "RF_Module:ESP32-S3-WROOM-1", "ESP32-S3-WROOM-1-N16R8",
                 "ESP32-S3-WROOM-1-N16R8", "C2913202", "verificado"),
     "A7670SA": ("letrero", "A7670SA", "letrero:SIMCom_A7670_LGA-88_24x24mm", "A7670SA-LASC", "A7670SA-LASC",
@@ -76,35 +79,36 @@ PIEZAS = {
     "SN65HVD230": ("Interface_CAN_LIN", "SN65HVD230", "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm", "SN65HVD230DR",
                    "SN65HVD230DR", "C12084", "verificado"),
     "USBLC6": ("Power_Protection", "USBLC6-2SC6", "Package_TO_SOT_SMD:SOT-23-6", "USBLC6-2SC6", "USBLC6-2SC6",
-               "C7519", "confirmar"),
-    "2N7002": ("Transistor_FET", "2N7002", "Package_TO_SOT_SMD:SOT-23", "2N7002", "2N7002", "C8545", "confirmar"),
-    "NMOS60V": ("Transistor_FET", "Q_NMOS_GSD", "Package_TO_SOT_SMD:SOT-23", "N-MOSFET 60 V 3 A",
-                "N-MOSFET ≥60 V ≥3 A SOT-23", "", "elegir"),
+               "C7519", "verificado"),
+    "2N7002": ("Transistor_FET", "2N7002", "Package_TO_SOT_SMD:SOT-23", "2N7002", "2N7002", "C8545", "verificado"),
+    "NMOS60V": ("Transistor_FET", "Q_NMOS_GSD", "Package_TO_SOT_SMD:SOT-23", "AO3422", "AO3422(XBLW)",
+                "C22451428", "verificado"),
     "USBC": ("Connector", "USB_C_Receptacle_USB2.0_16P", "Connector_USB:USB_C_Receptacle_HRO_TYPE-C-31-M-12",
-             "TYPE-C-31-M-12", "TYPE-C-31-M-12", "", "elegir"),
+             "TYPE-C-31-M-12", "TYPE-C-31-M-12", "C165948", "verificado"),
     "SIM": ("Connector", "SIM_Card", "Connector_Card:nanoSIM_GCT_SIM8060-6-0-14-00", "SIM8060-6-0-14-00",
-            "SIM8060-6-0-14-00", "", "elegir"),
+            "SIM8060-6-0-14-00-A", "C6296715", "verificado"),
     "UFL": ("Connector", "Conn_Coaxial", "Connector_Coaxial:U.FL_Hirose_U.FL-R-SMT-1_Vertical", "U.FL-R-SMT-1",
-            "U.FL-R-SMT-1(10)", "", "elegir"),
+            "U.FL-R-SMT-1(10)", "C88373", "verificado"),
     "IDC2x5": ("Connector_Generic", "Conn_02x05_Odd_Even", "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical",
-               "IDC 2x5", "Caja IDC 2x5 2.54 mm", "", "elegir"),
+               "IDC 2x5", "DC3-2.54-10PAS", "C2977596", "verificado"),
     "BORNERA2": ("Connector_Generic", "Conn_01x02", "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
-                 "Bornera 2p 5.08", "MKDS 3/2-5,08", "", "elegir"),
+                 "Bornera 2p 5.08", "DB128L-5.08-2P-GN-S", "C395868", "verificado"),
     "BORNERA3": ("Connector_Generic", "Conn_01x03", "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal",
-                 "Bornera 3p 5.08", "MKDS 1,5/3-5,08", "", "elegir"),
+                 "Bornera 3p 5.08", "DB128L-5.08-3P-GN-S", "C395869", "verificado"),
     "BORNERA4": ("Connector_Generic", "Conn_01x04", "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-4-5.08_1x04_P5.08mm_Horizontal",
-                 "Bornera 4p 5.08", "MKDS 3/4-5,08", "", "elegir"),
+                 "Bornera 4p 5.08", "DB128L-5.08-4P-GN-S", "C2827883", "verificado"),
     "JST4": ("Connector_Generic", "Conn_01x04", "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal",
-             "JST-SH 4p", "SM04B-SRSS-TB", "", "elegir"),
+             "JST-SH 4p", "SM04B-SRSS-TB(LF)(SN)", "C160404", "verificado"),
     "PIN1x4": ("Connector_Generic", "Conn_01x04", "Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical",
-               "Tira 1x4", "Tira 1x4 2.54 mm", "", "elegir"),
+               "Tira 1x4", "PZ254V-11-04P", "C2691448", "verificado"),
     "PIN1x2": ("Connector_Generic", "Conn_01x02", "Connector_PinHeader_2.54mm:PinHeader_1x02_P2.54mm_Vertical",
-               "Puente 1x2", "Tira 1x2 2.54 mm + jumper", "", "elegir"),
+               "Puente 1x2", "PZ254V-11-02P", "C492401", "verificado"),
     "PIN2x5": ("Connector_Generic", "Conn_02x05_Odd_Even", "Connector_PinHeader_2.54mm:PinHeader_2x05_P2.54mm_Vertical",
-               "Tira 2x5", "Tira 2x5 2.54 mm", "", "elegir"),
-    "PULSADOR": ("Switch", "SW_Push", "Button_Switch_SMD:SW_SPST_TL3342", "TL3342", "TL3342F160QG", "", "elegir"),
-    "AGUJERO_M4": ("Mechanical", "MountingHole", "MountingHole:MountingHole_4.3mm_M4", "M4", "", "", "elegir"),
-    "AGUJERO_M3": ("Mechanical", "MountingHole", "MountingHole:MountingHole_3.2mm_M3", "M3", "", "", "elegir"),
+               "Tira 2x5", "PZ254V-12-10P", "C492422", "verificado"),
+    "PULSADOR": ("Switch", "SW_Push", "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A", "TS-1187A", "TS-1187A-B-A-B",
+                 "C318884", "verificado"),
+    "AGUJERO_M4": ("Mechanical", "MountingHole", "MountingHole:MountingHole_4.3mm_M4", "M4", "", "", "-"),
+    "AGUJERO_M3": ("Mechanical", "MountingHole", "MountingHole:MountingHole_3.2mm_M3", "M3", "", "", "-"),
 }
 
 # Pasivos: (símbolo, huella por defecto)
@@ -112,14 +116,41 @@ PASIVOS = {
     "R": ("Device", "R", "Resistor_SMD:R_0603_1608Metric"),
     "C": ("Device", "C", "Capacitor_SMD:C_0603_1608Metric"),
     "CP": ("Device", "C_Polarized", "Capacitor_SMD:CP_Elec_8x10"),
+    "CP_POLIMERO": ("Device", "C_Polarized", "Capacitor_SMD:CP_Elec_6.3x5.9"),
     "L": ("Device", "L", "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm"),
-    "F": ("Device", "Fuse", "Fuse:Fuse_1812_4532Metric"),
+    "F": ("Device", "Fuse", "Fuse:Fuse_1206_3216Metric"),
     "LED_SMD": ("Device", "LED", "LED_SMD:LED_0603_1608Metric"),
 }
-# Pasivos del catálogo básico de JLCPCB (0603 salvo que se indique)
-LCSC_PASIVOS = {
-    ("R", "10k"): "C25804", ("R", "1k"): "C21190", ("R", "100k"): "C25803", ("R", "4.7k"): "C23162",
-    ("R", "0"): "C21189", ("C", "100nF"): "C14663", ("C", "1uF"): "C15849",
+# Pasivos elegidos en el buscador de JLCPCB (18/12/2026): (valor, huella) -> (LCSC, MPN). Las MLCC llevan
+# tensión de sobra (25-50 V) porque las X5R pierden capacidad con la tensión aplicada.
+R0603, C0603, C0805, C1206 = "R_0603_1608Metric", "C_0603_1608Metric", "C_0805_2012Metric", "C_1206_3216Metric"
+CATALOGO_PASIVOS = {
+    ("0", R0603): ("C21189", "0603WAF0000T5E"), ("10", R0603): ("C22859", "0603WAF100JT5E"),
+    ("22", R0603): ("C23345", "0603WAF220JT5E"), ("33", R0603): ("C23140", "0603WAF330JT5E"),
+    ("100", R0603): ("C22775", "0603WAF1000T5E"), ("931", R0603): ("C103878", "RTT039310FTP"),
+    ("1k", R0603): ("C21190", "0603WAF1001T5E"), ("1000", R0603): ("C21190", "0603WAF1001T5E"),
+    ("4.7k", R0603): ("C23162", "0603WAF4701T5E"), ("5.1k", R0603): ("C23186", "0603WAF5101T5E"),
+    ("10k", R0603): ("C25804", "0603WAF1002T5E"), ("20k", R0603): ("C4184", "0603WAF2002T5E"),
+    ("35.7k", R0603): ("C103569", "RTT033572FTP"), ("43.2k", R0603): ("C2930102", "FRC0603F4322TS"),
+    ("100k", R0603): ("C25803", "0603WAF1003T5E"), ("120", "R_1206_3216Metric"): ("C17909", "1206W4F1200T5E"),
+    ("100nF", C0603): ("C14663", "CC0603KRX7R9BB104"), ("100nF/50V", C0603): ("C14663", "CC0603KRX7R9BB104"),
+    ("1uF", C0603): ("C15849", "CL10A105KB8NNNC"),
+    ("10uF", C0805): ("C15850", "CL21A106KAYNNNE"), ("10uF/16V", C0805): ("C15850", "CL21A106KAYNNNE"),
+    ("22uF/10V", C0805): ("C45783", "CL21A226MAQNNNE"),
+    ("22uF", C1206): ("C12891", "CL31A226KAHNNNE"), ("22uF/10V", C1206): ("C12891", "CL31A226KAHNNNE"),
+    ("22uF/16V", C1206): ("C12891", "CL31A226KAHNNNE"),
+    ("10uF/50V", "C_1210_3225Metric"): ("C18739", "CL32B106KBJNFNE"),
+    ("100uF/50V", "CP_Elec_8x10"): ("C2836439", "RVT100UF50V67RV0040"),
+    ("47uF/35V", "CP_Elec_6.3x7.7"): ("C47023116", "RVT35V47M6X8"),
+    ("330uF/6.3V", "CP_Elec_6.3x5.9"): ("C139569", "6SVPC330M"),
+    ("15uH", "L_Bourns_SRP7028A_7.3x6.6mm"): ("C1847948", "SRP7028A-150M"),
+    ("10uH", "L_Bourns_SRP7028A_7.3x6.6mm"): ("C2687402", "SRP7028A-100M"),
+    ("27nH", "L_0402_1005Metric"): ("C12669", "LQG15HS27NJ02D"),
+    ("3A", "Fuse_1206_3216Metric"): ("C354897", "1206T3A63V"),
+    ("2A", "Fuse_1206_3216Metric"): ("C136345", "JFC1206-1200FS"),
+    ("1.5A", "Fuse_1206_3216Metric"): ("C151143", "046801.5NRHF"),
+    ("verde", "LED_0603_1608Metric"): ("C2986059", "19-217/GHC-YR1S2/6T"),
+    ("azul", "LED_0603_1608Metric"): ("C2986058", "19-217/BHC-ZL1M2RY/6T"),
 }
 
 
@@ -134,13 +165,28 @@ def pieza(clave: str, dnp: bool = False, **campos):
     return p
 
 
+_GRUPOS: list[str] = []
+
+
+@contextmanager
+def junto_a(ref: str):
+    """Los pasivos creados dentro del bloque se colocan en la PCB al lado de `ref`."""
+    _GRUPOS.append(ref)
+    try:
+        yield
+    finally:
+        _GRUPOS.pop()
+
+
 def pasivo(tipo: str, valor: str, huella: str | None = None, dnp: bool = False, nota: str = "", grupo: str = ""):
     from skidl import Part
 
     lib, simbolo, huella_defecto = PASIVOS[tipo]
-    p = Part(lib, simbolo, footprint=huella or huella_defecto, value=valor)
-    lcsc = LCSC_PASIVOS.get((tipo, valor), "") if huella is None else ""
-    p.fields.update({"MPN": "", "LCSC": lcsc, "Estado LCSC": "confirmar" if lcsc else "elegir", "Nota": nota})
+    huella = huella or huella_defecto
+    p = Part(lib, simbolo, footprint=huella, value=valor)
+    lcsc, mpn = CATALOGO_PASIVOS.get((valor, huella.split(":")[1]), ("", ""))
+    p.fields.update({"MPN": mpn, "LCSC": lcsc, "Estado LCSC": "verificado" if lcsc else "elegir", "Nota": nota})
+    grupo = grupo or (_GRUPOS[-1] if _GRUPOS else "")
     if grupo:
         p.fields["Grupo PCB"] = grupo  # pieza junto a la que se coloca en la PCB
     p.dnp = dnp

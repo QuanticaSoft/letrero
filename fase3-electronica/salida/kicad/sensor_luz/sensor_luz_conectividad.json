@@ -55,5 +55,19 @@
    "3": "SDA",
    "4": "SCL"
   }
+ },
+ "H1": {
+  "huella": "MountingHole:MountingHole_3.2mm_M3",
+  "valor": "M3",
+  "dnp": false,
+  "grupo": "",
+  "pads": {}
+ },
+ "H2": {
+  "huella": "MountingHole:MountingHole_3.2mm_M3",
+  "valor": "M3",
+  "dnp": false,
+  "grupo": "",
+  "pads": {}
  }
 }

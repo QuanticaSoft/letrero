@@ -35,6 +35,16 @@ def ancho_pista_mm(corriente_a: float) -> float:
     return area_mil2 / espesor_mil * 0.0254
 
 
+def ancho_microstrip_mm(z_ohm: float) -> float:
+    """IPC-2141: Z0 = 87 / sqrt(εr + 1.41) · ln(5.98 h / (0.8 w + t)), despejado para w."""
+    k = math.exp(z_ohm * math.sqrt(p.ER_PREPREG + 1.41) / 87)
+    return (5.98 * p.PREPREG_MM / k - p.COBRE_EXTERNO_MM) / 0.8
+
+
+def z_microstrip_ohm(ancho_mm: float) -> float:
+    return 87 / math.sqrt(p.ER_PREPREG + 1.41) * math.log(5.98 * p.PREPREG_MM / (0.8 * ancho_mm + p.COBRE_EXTERNO_MM))
+
+
 def calcular() -> dict:
     led = calcular_led()["variantes"]
     v_min = p.V_BUS_DISENO[0] + 2  # la batería no baja de 20 V: lo corta el BMS
@@ -67,6 +77,9 @@ def calcular() -> dict:
         "i_control_pico_a": i_control_pico,
         "v_shunt_max_v": p.SHUNT["r_ohm"] * p.SHUNT["i_max_a"],
         "i_max_bateria_a": max(c["i_total_a"] for c in columnas.values()) + i_control_pico,
+        "ancho_rf_mm": p.PCB_ANCHOS_CONTROLADOR["RF_LTE"],
+        "z_rf_ohm": z_microstrip_ohm(p.PCB_ANCHOS_CONTROLADOR["RF_LTE"]),
+        "ancho_3v8_necesario_mm": ancho_pista_mm(p.MODEM_I_PICO_A),
     }
 
 
@@ -106,5 +119,10 @@ def verificar(r: dict) -> list[Verificacion]:
         mayor_o_igual("Rango del shunt frente a la corriente máxima de la batería", p.SHUNT["i_max_a"],
                       r["i_max_bateria_a"], "A", "pantalla de 4 LED toda encendida + controlador"),
         menor_o_igual("Tensión máxima del bus frente al VIN máx. del LMR33630", p.V_BUS_DISENO[1], p.BUCK["vin_max"], "V"),
+        Verificacion("Impedancia de las pistas de antena (microstrip sobre GND, IPC-2141)", r["z_rf_ohm"], p.Z_RF_OHM,
+                     "Ω", abs(r["z_rf_ohm"] / p.Z_RF_OHM - 1) <= 0.1,
+                     f"{r['ancho_rf_mm']} mm sobre {p.PREPREG_MM} mm de prepreg; ±10 %"),
+        menor_o_igual("Ancho de pista del riel de 3.8 V del módem (IPC-2221)", r["ancho_3v8_necesario_mm"],
+                      p.PCB_ANCHOS_CONTROLADOR["+3V8"], "mm", f"{p.MODEM_I_PICO_A} A de pico, ΔT {p.DT_PISTA_C} °C"),
     ]
     return checks

@@ -6,7 +6,7 @@ Letrero de mensaje variable (VMS) con energía solar, montado en un remolque (ch
 |---|---|---|
 | 1 | Chata: estructura, mástil, giro, estabilizadores, cajón | ✅ Planos rev. B |
 | 2 | Pantalla LED ámbar P20: legibilidad, módulos, gabinete, mensajes | ✅ Planos rev. B |
-| 3 | Electrónica: módulo LED, controlador ESP32-S3 + 4G, sensores, KiCad | ✅ Esquemáticos, BOM, PCB del módulo colocada |
+| 3 | Electrónica: módulo LED, controlador ESP32-S3 + 4G, sensores, KiCad | ✅ Esquemáticos, BOM con LCSC, PCB del módulo, del controlador y del sensor (autorruteadas, por revisar) |
 | 4 | Energía (solar y baterías) | Pendiente |
 | 5 | Software | Pendiente |
 | 6 | Integración y pruebas | Pendiente |
@@ -76,14 +76,20 @@ brew install --cask kicad              # KiCad 10 (una vez)
 cd fase3-electronica
 ../.venv/bin/python build.py           # cálculos, memoria, KiCad (netlist, esquemático, ERC, BOM, PCB, DRC), láminas
 ../.venv/bin/python build.py --sin-kicad
+../.venv/bin/python build.py --rutear     # además rutea las PCB con Freerouting (15-60 min por placa)
 ../.venv/bin/python -m pytest
 ```
 
 Si KiCad no está en `/Applications`, se puede indicar con `KICAD_APP=/ruta/KiCad.app`.
 
+Freerouting solo hace falta con `--rutear`. Hay que bajar el binario `freerouting-cli` de macOS arm64 desde
+[las versiones de Freerouting](https://github.com/freerouting/freerouting/releases) (v2.6.0) y comparar su SHA-256 con el
+publicado. Va en `herramientas/freerouting/freerouting-cli`, que git ignora, o en otra ruta indicada con `FREEROUTING=...`.
+Sin `--rutear`, el build reimporta el último ruteo guardado (`<placa>.ses`) mientras la colocación no cambie.
+
 ### Salidas (`fase3-electronica/salida/`)
-- `kicad/modulo`, `kicad/controlador`, `kicad/sensor_luz`: esquemático (`.kicad_sch`), netlist y conectividad. El módulo trae además `modulo.kicad_pcb` con el contorno, los agujeros y todas las piezas colocadas; falta rutear.
-- `kicad/letrero.kicad_sym`: símbolos propios (TLC5927, A7670SA y OPT3001).
+- `kicad/modulo`, `kicad/controlador`, `kicad/sensor_luz`: esquemático (`.kicad_sch`), netlist y conectividad. Cada una trae además su `.kicad_pcb` (4 capas en el módulo y el controlador, 2 en el sensor), el ruteo de Freerouting (`.ses` y su firma `.ses.sha256`) y el `.kicad_pro` con las reglas.
+- `kicad/letrero.kicad_sym` y `kicad/letrero.pretty`: símbolos propios (TLC592x, A7670SA y OPT3001) y la huella del A7670SA.
 - `bom/BOM_*.csv`: listas de materiales en el formato de JLCPCB, con código LCSC y estado (`verificado`, `confirmar` o `elegir`). El módulo tiene dos BOM: `2LED` para el prototipo y `4LED` para el diseño completo.
 - `planos/PLANOS_FASE3_ELECTRONICA.pdf`: láminas E-01 (bloques) y E-02 (cableado).
 - `docs/fase3/memoria-calculo.md`: resultados y verificaciones.

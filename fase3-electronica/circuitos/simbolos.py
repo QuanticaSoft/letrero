@@ -1,7 +1,7 @@
 """Biblioteca de símbolos propia (letrero.kicad_sym) para las piezas que KiCad 10 no trae.
 
 Los pines salen de las hojas de datos:
-- TLC5927 DBQ (SSOP-24): TI SLVS677C, sección 6.
+- TLC592x DBQ (SSOP-24): TI SLVS677C, sección 6 (TLC5926 y TLC5927 comparten pinout).
 - A7670SA (LGA-88): SIMCom A7670 Series Hardware Design V1.00, tabla 3. Solo los pines usados y las masas.
 - OPT3001 DNP (USON-6): TI SBOS681C, sección 6.
 """
@@ -13,7 +13,7 @@ GND_A7670 = [2, 17, 18, 29, 39, 45, 46, 54, 58, 59, 61, 62, 63, 64, 65] + list(r
 
 # (nombre, número, tipo eléctrico, lado)
 SIMBOLOS = {
-    "TLC5927": {
+    "TLC592x": {
         "ref": "U", "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
         "hoja": "https://www.ti.com/lit/ds/symlink/tlc5927.pdf",
         "pines": [("VDD", 24, "power_in", "I"), ("SDI", 2, "input", "I"), ("CLK", 3, "input", "I"),

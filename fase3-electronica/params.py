@@ -41,7 +41,7 @@ VARIANTES = {
 VARIANTE_PROTOTIPO = "2 LED"
 LEDS_POR_CADENA = 2
 
-# --- Driver TLC5927 (TI SLVS677C) -----------------------------------------------
+# --- Driver TLC5926 (TI SLVS677C, igual al TLC5927 sin detección de cortos) -----------------------------------------------
 # IOUT = 1.26 V x VG / Rext x 15 x 3^(CM-1); al encender todos los bits de config. = 1: CM=1, VG=127/128
 TLC_VREF = 1.26
 TLC_VG_DEFECTO = 127 / 128
@@ -69,13 +69,14 @@ BUCK = {
     "rizado_rel": 0.3, "eficiencia": 0.90, "t_on_min_s": 68e-9,
 }
 RFB_SUPERIOR = 100e3
-V_LOGICA = 3.3  # un LDO por grupo de drivers desde su riel de 6 V: TLC5927 (VDD 3-5.5 V) y 74LVC245
+V_LOGICA = 3.3  # un LDO por grupo de drivers desde su riel de 6 V: TLC5926 (VDD 3-5.5 V) y 74LVC245
 I_BUFFER_MA = 10
 LDO_MODULO = {"mpn": "AMS1117-3.3", "rthja": 90.0}  # SOT-223 sobre cobre; °C/W
-ESPESOR_COBRE_OZ = 2
+ESPESOR_COBRE_OZ = 1  # capas externas de la PCB de 4 capas estándar de JLCPCB (internas de 0.5 oz)
 I_FUSIBLE_MODULO_A = 3.0  # fusible SMD de entrada del módulo
 BORNERA_I_MAX_A = 15.0  # bornera de 5.08 mm; confirmar con el modelo comprado
-ANCHO_PISTA_BUS_MAX_MM = 12.0  # espacio para el puente de 24 V entre las dos borneras
+# Franja libre entre dos filas de LED: 20 mm - 2 x (3.0 + 0.9) del racimo, menos 0.3 mm de separación a cada lado
+ANCHO_PISTA_BUS_MAX_MM = 11.0
 DT_PISTA_C = 20
 AWG_COLUMNA = 14  # bus de 24 V de cada columna (de la caja de distribución al módulo inferior)
 L_CABLE_COLUMNA_M = 2.5  # ida; la vuelta por GND con la misma sección
@@ -169,6 +170,41 @@ POSICIONES_RACIMO = {
 IDC_ENTRADA_XY = (0, -60)
 IDC_SALIDA_XY = (0, 60)
 BORNERAS_XY = ((-70, 0), (70, 0))
+
+# Ruteo (Freerouting) y reglas de fabricación: 4 capas JLCPCB, F.Cu LED y señales, In1 GND, In2 +6V_A,
+# B.Cu piezas y señales. El +6V_B no cabe en un plano (sus LED se intercalan con los de A en cada píxel):
+# va en pistas anchas y luego en un relleno de F.Cu.
+PCB_CAPAS = 4
+PCB_REGLAS = {"separacion": 0.2, "pista": 0.25, "via": (0.6, 0.3), "margen_plano": 0.5, "taladro_min": 0.2,
+              "separacion_min": 0.1,  # mínimo absoluto de JLCPCB; solo lo usan huellas de paso fino (LIS3DH)
+              "pista_min": 0.1}  # Freerouting angosta algunas pistas al llegar a un pad; JLCPCB fabrica 0.09 mm en 4 capas
+PCB_PLANOS = {"GND": "In1_Cu", "+6V_A": "In2_Cu"}
+PCB_RELLENOS = [("+6V_B", "F_Cu"), ("GND", "B_Cu")]
+ANCHO_BUS_24V_MM = 10.0
+# Ancho en mm por red para el autorruteador; el resto usa PCB_REGLAS["pista"]
+PCB_ANCHOS = {"+24V_F": 1.0, "+6V_A": 1.0, "+6V_B": 1.0, "GND": 0.6, "SW_A": 1.5, "SW_B": 1.5,
+              "VCC_A": 0.4, "VCC_B": 0.4, "+3V3_A": 0.4, "+3V3_B": 0.4}
+FREEROUTING_PASADAS = 100
+# PCB ya revisadas a mano en KiCad ("modulo", "controlador", "sensor_luz"): el build no las regenera, solo corre el DRC.
+# Cambiar el circuito de una placa congelada obliga a actualizarla en KiCad (Actualizar PCB desde el esquemático).
+PCB_CONGELADAS: set[str] = set()
+
+# Tarjeta controladora, 4 capas JLC04161H-7628: prepreg de 0.2104 mm (εr 4.4) entre F.Cu y el plano GND
+PREPREG_MM = 0.2104
+ER_PREPREG = 4.4
+COBRE_EXTERNO_MM = 0.035
+Z_RF_OHM = 50.0
+# Placa del sensor de luz: 2 capas, OPT3001 al centro de la cara F mirando a la ventana, 2 agujeros M3
+SENSOR_MM = (30, 20)
+PCB_PLANOS_CONTROLADOR = {"GND": "In1_Cu", "+3V3": "In2_Cu"}
+PCB_RELLENOS_CONTROLADOR = [("GND", "F_Cu"), ("GND", "B_Cu")]
+# Corrientes: batería y 24 V hasta 2 A (fusible F1), sirena/baliza 1.5 A (F2), módem 2 A en ráfagas (A7670, 3.8 V)
+PCB_ANCHOS_CONTROLADOR = {"+BAT": 1.0, "+BAT_F": 1.0, "+24V": 1.0, "+24V_SAL": 1.0, "CARGA_2": 0.8, "CARGA_3": 0.8,
+                          "+3V8": 1.5, "SW_3V8": 1.0, "SW_3V3": 1.0, "SHUNT+": 0.4, "SHUNT-": 0.4,
+                          # 50 Ω (ver calc/potencia.py); el ruteo de estas tres se revisa a mano en KiCad
+                          "RF_LTE": 0.35, "RF_LTE_MOD": 0.35, "RF_GNSS": 0.35,
+                          # I2C angosto: sale de pads de 0.3 mm (SHT40 con zona de exclusión, TSSOP de 0.5 mm)
+                          "SDA": 0.15, "SCL": 0.15}
 
 # --- Tarjeta controladora -------------------------------------------------------
 CONTROLADOR_MM = (160, 100)

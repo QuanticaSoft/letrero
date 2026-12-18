@@ -1097,8 +1097,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CL32B106KBJNFNE"
       (at 72.39 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C18739"
+      (at 72.39 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 72.39 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 72.39 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1246,8 +1264,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 81.28 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 81.28 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 81.28 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 81.28 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1395,14 +1431,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C15849"
+    (property "MPN" "CL10A105KB8NNNC"
       (at 90.17 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C15849"
       (at 90.17 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 90.17 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 90.17 52.07 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1518,14 +1566,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C14663"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 99.06 49.53 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C14663"
       (at 99.06 50.800000000000004 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 99.06 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 99.06 53.34 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1609,8 +1669,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CL31A226KAHNNNE"
       (at 109.22 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C12891"
+      (at 109.22 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 109.22 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 109.22 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1758,8 +1836,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CL31A226KAHNNNE"
       (at 118.11 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C12891"
+      (at 118.11 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 118.11 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 118.11 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1907,8 +2003,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "SRP7028A-100M"
       (at 124.46 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C2687402"
+      (at 124.46 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 124.46 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 124.46 50.8 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2024,14 +2138,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25803"
+    (property "MPN" "0603WAF1003T5E"
       (at 132.08 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25803"
       (at 132.08 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 132.08 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 132.08 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2147,8 +2273,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "FRC0603F4322TS"
       (at 138.43 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C2930102"
+      (at 138.43 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 138.43 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U15"
+      (at 138.43 50.8 0)
       (effects
         (font
           (size 1.27 1.27))

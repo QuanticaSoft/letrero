@@ -1,8 +1,9 @@
-"""Genera todo lo de la Fase 3: cálculos, memoria, esquemáticos KiCad, BOM, PCB del módulo y láminas.
+"""Genera todo lo de la Fase 3: cálculos, memoria, esquemáticos KiCad, BOM, las 3 PCB y láminas.
 
-Uso:  ../.venv/bin/python build.py [--sin-kicad]
+Uso:  ../.venv/bin/python build.py [--sin-kicad] [--rutear]
 KiCad 10 debe estar instalado (o KICAD_APP debe apuntar a KiCad.app); con --sin-kicad solo se hacen
-los cálculos, la memoria y las láminas.
+los cálculos, la memoria y las láminas. --rutear corre Freerouting en las PCB (15-60 min por placa);
+sin él se reimporta el último ruteo guardado si la colocación no cambió (ver pcb/ruteo.py).
 """
 import sys
 from datetime import date
@@ -24,9 +25,12 @@ def _fmt(v) -> str:
     return f"{v:.4g}" if isinstance(v, float) else str(v)
 
 
-def generar_kicad() -> dict:
+PCBS = (("módulo", "pcb"), ("controlador", "pcb_controlador"), ("sensor de luz", "pcb_sensor"))
+
+
+def generar_kicad(rutear: bool = False) -> dict:
     from circuitos.generar import erc, generar
-    from pcb import modulo_pcb
+    from pcb import controlador_pcb, modulo_pcb, sensor_pcb
 
     salida = {}
     for placa, variantes in TARJETAS:
@@ -36,10 +40,13 @@ def generar_kicad() -> dict:
         salida[placa] = r
         print(f"KiCad {placa}: {r['piezas']} piezas, {r['redes']} redes, ERC {r.get('erc')}, "
               f"diferencias esquemático-netlist {len(r.get('diferencias_esquematico', []))}")
-    salida["pcb"] = modulo_pcb.generar()
-    d = salida["pcb"]
-    print(f"PCB del módulo: DRC {d['drc']['violaciones']}, {d['drc']['sin_rutear']} conexiones sin rutear, "
-          f"solapes {len(d['solapes'])}, fuera del borde {len(d['fuera'])}")
+    salida["pcb"] = modulo_pcb.generar(rutear)
+    salida["pcb_controlador"] = controlador_pcb.generar(rutear)
+    salida["pcb_sensor"] = sensor_pcb.generar(rutear)
+    for nombre, clave in PCBS:
+        d = salida[clave]
+        print(f"PCB {nombre}: {d['ruteo']}, DRC {d['drc']['violaciones']}, {d['drc']['sin_rutear']} conexiones "
+              f"sin rutear, solapes {len(d['solapes'])}, fuera del borde {len(d['fuera'])}")
     return salida
 
 
@@ -53,9 +60,10 @@ def _fallas_kicad(k: dict) -> list[str]:
             fallas.append(f"{placa}: ERC {r['erc']}")
         if r.get("diferencias_esquematico"):
             fallas.append(f"{placa}: el esquemático no coincide con la netlist")
-    d = k["pcb"]
-    if d["drc"]["violaciones"] or d["solapes"] or d["fuera"] or d["sin_colocar"]:
-        fallas.append(f"PCB del módulo: {d['drc']['violaciones']} {d['solapes']} {d['fuera']} {d['sin_colocar']}")
+    for nombre, clave in PCBS:
+        d = k[clave]
+        if d["drc"]["violaciones"] or d["solapes"] or d["fuera"] or d["sin_colocar"]:
+            fallas.append(f"PCB {nombre}: {d['drc']['violaciones']} {d['solapes']} {d['fuera']} {d['sin_colocar']}")
     return fallas
 
 
@@ -83,15 +91,15 @@ def escribir_memoria(resultados, kicad: dict | None) -> int:
     ]
     filas = [
         ("Cadenas de 2 LED por píxel", "cadenas_por_pixel", "{}"),
-        ("TLC5927 por módulo", "drivers", "{}"),
+        ("TLC5926 por módulo", "drivers", "{}"),
         ("Buck de 6 V por módulo", "bucks", "{}"),
         ("Rext (Ω)", "rext_ohm", "{}"),
         ("Corriente por cadena (mA)", "corriente_ma", "{:.1f}"),
         ("Luminancia garantizada (cd/m², Iv mín.)", "luminancia_min", "{:.0f}"),
         ("Luminancia típica (cd/m²)", "luminancia_tip", "{:.0f}"),
         ("Tensión sobre el driver (V)", "vo_driver_v", "{:.2f}"),
-        ("Potencia por TLC5927 (W)", "p_driver_w", "{:.2f}"),
-        (f"Tj del TLC5927 a {p.T_GABINETE_MAX} °C (°C)", "tj_driver_c", "{:.0f}"),
+        ("Potencia por TLC5926 (W)", "p_driver_w", "{:.2f}"),
+        (f"Tj del TLC5926 a {p.T_GABINETE_MAX} °C (°C)", "tj_driver_c", "{:.0f}"),
         ("Tj con la RθJA de 1 capa (°C)", "tj_driver_1capa_c", "{:.0f}"),
         ("Tj del LDO (°C)", "tj_ldo_c", "{:.0f}"),
         ("Corriente de cada buck (A)", "i_buck_a", "{:.2f}"),
@@ -139,9 +147,12 @@ def escribir_memoria(resultados, kicad: dict | None) -> int:
             r = kicad[placa]
             lineas.append(f"| {placa} | {r['piezas']} | {r['redes']} | {r.get('erc') or 'sin errores'} | "
                           f"{'sí' if not r.get('diferencias_esquematico') else 'NO'} |")
-        d = kicad["pcb"]
-        lineas += ["", f"PCB del módulo: DRC {d['drc']['violaciones'] or 'sin errores'}, "
-                       f"{d['drc']['sin_rutear']} conexiones por rutear (el ruteo es manual).", ""]
+        lineas += ["", "| PCB | Ruteo | DRC | Conexiones sin rutear |", "|---|---|---|---|"]
+        for nombre, clave in PCBS:
+            d = kicad[clave]
+            lineas.append(f"| {nombre} | {d['ruteo']} (Freerouting, revisar a mano) | "
+                          f"{d['drc']['violaciones'] or 'sin errores'} | {d['drc']['sin_rutear']} |")
+        lineas.append("")
     lineas += ["## Verificaciones", "", "| Grupo | Verificación | Valor | Límite | Unidad | Cumple | Nota |",
                "|---|---|---|---|---|---|---|"]
     fallas = 0
@@ -158,7 +169,7 @@ def escribir_memoria(resultados, kicad: dict | None) -> int:
 
 def main() -> int:
     resultados = ejecutar()
-    kicad = None if "--sin-kicad" in sys.argv else generar_kicad()
+    kicad = None if "--sin-kicad" in sys.argv else generar_kicad("--rutear" in sys.argv)
     fallas = escribir_memoria(resultados, kicad)
     print(f"Memoria: {MEMORIA.relative_to(AQUI.parent)}")
     carpeta = SALIDA / "planos"

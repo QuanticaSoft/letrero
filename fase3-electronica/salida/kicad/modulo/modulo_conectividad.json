@@ -20,7 +20,7 @@
   }
  },
  "F1": {
-  "huella": "Fuse:Fuse_1812_4532Metric",
+  "huella": "Fuse:Fuse_1206_3216Metric",
   "valor": "3A",
   "dnp": false,
   "grupo": "J1",
@@ -40,7 +40,7 @@
   }
  },
  "C1": {
-  "huella": "Capacitor_SMD:CP_Elec_8x10",
+  "huella": "Capacitor_SMD:CP_Elec_6.3x7.7",
   "valor": "47uF/35V",
   "dnp": false,
   "grupo": "J1",
@@ -154,7 +154,7 @@
  },
  "L1": {
   "huella": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
-  "valor": "15uH/4.5A",
+  "valor": "15uH",
   "dnp": false,
   "grupo": "U1",
   "pads": {
@@ -312,7 +312,7 @@
  },
  "L2": {
   "huella": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
-  "valor": "15uH/4.5A",
+  "valor": "15uH",
   "dnp": true,
   "grupo": "U2",
   "pads": {
@@ -403,7 +403,7 @@
  },
  "U108": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -775,7 +775,7 @@
  },
  "U107": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -1147,7 +1147,7 @@
  },
  "U106": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -1519,7 +1519,7 @@
  },
  "U105": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -1891,7 +1891,7 @@
  },
  "U104": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -2263,7 +2263,7 @@
  },
  "U103": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -2635,7 +2635,7 @@
  },
  "U102": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -3007,7 +3007,7 @@
  },
  "U101": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -3379,7 +3379,7 @@
  },
  "U208": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": true,
   "grupo": "",
   "pads": {
@@ -3751,7 +3751,7 @@
  },
  "U207": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": true,
   "grupo": "",
   "pads": {
@@ -4123,7 +4123,7 @@
  },
  "U206": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": true,
   "grupo": "",
   "pads": {
@@ -4495,7 +4495,7 @@
  },
  "U205": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": true,
   "grupo": "",
   "pads": {
@@ -4867,7 +4867,7 @@
  },
  "U204": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": true,
   "grupo": "",
   "pads": {
@@ -5239,7 +5239,7 @@
  },
  "U203": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": true,
   "grupo": "",
   "pads": {
@@ -5611,7 +5611,7 @@
  },
  "U202": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": true,
   "grupo": "",
   "pads": {
@@ -5983,7 +5983,7 @@
  },
  "U201": {
   "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
-  "valor": "TLC5927IDBQR",
+  "valor": "TLC5926IDBQR",
   "dnp": true,
   "grupo": "",
   "pads": {

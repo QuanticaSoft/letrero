@@ -1068,20 +1068,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C14663"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 72.39 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C14663"
       (at 72.39 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 72.39 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 72.39 50.8 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1198,20 +1204,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF330JT5E"
       (at 80.01 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+    (property "LCSC" "C23140"
       (at 80.01 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 80.01 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+      (at 80.01 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 80.01 52.06999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1296,20 +1314,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF330JT5E"
       (at 87.63 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+    (property "LCSC" "C23140"
       (at 87.63 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 87.63 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+      (at 87.63 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 87.63 52.06999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1394,20 +1424,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF330JT5E"
       (at 93.98 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+    (property "LCSC" "C23140"
       (at 93.98 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 93.98 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+      (at 93.98 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 93.98 52.06999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1492,20 +1534,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF330JT5E"
       (at 101.6 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+    (property "LCSC" "C23140"
       (at 101.6 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 101.6 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+      (at 101.6 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 101.6 52.06999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1590,20 +1644,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF330JT5E"
       (at 109.22 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+    (property "LCSC" "C23140"
       (at 109.22 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 109.22 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+      (at 109.22 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 109.22 52.06999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1688,20 +1754,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF330JT5E"
       (at 115.57 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+    (property "LCSC" "C23140"
       (at 115.57 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 115.57 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+      (at 115.57 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 115.57 52.06999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1786,20 +1864,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF330JT5E"
       (at 123.19 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+    (property "LCSC" "C23140"
       (at 123.19 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 123.19 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+      (at 123.19 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 123.19 52.06999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1884,20 +1974,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF330JT5E"
       (at 129.54 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+    (property "LCSC" "C23140"
       (at 129.54 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 129.54 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "amortigua reflexiones en pistas y cable plano"
+      (at 129.54 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 129.54 52.06999999999999 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1982,20 +2084,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25804"
+    (property "MPN" "0603WAF1002T5E"
       (at 137.16 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25804"
       (at 137.16 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 137.16 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 137.16 50.8 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2112,20 +2220,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25804"
+    (property "MPN" "0603WAF1002T5E"
       (at 144.78 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25804"
       (at 144.78 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 144.78 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 144.78 50.8 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2242,20 +2356,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25804"
+    (property "MPN" "0603WAF1002T5E"
       (at 151.13 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25804"
       (at 151.13 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 151.13 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 151.13 50.8 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2372,20 +2492,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C25804"
+    (property "MPN" "0603WAF1002T5E"
       (at 158.75 45.72 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C25804"
       (at 158.75 46.99 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U5"
+    (property "Estado LCSC" "verificado"
       (at 158.75 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U5"
+      (at 158.75 49.53 0)
       (effects
         (font
           (size 1.27 1.27))

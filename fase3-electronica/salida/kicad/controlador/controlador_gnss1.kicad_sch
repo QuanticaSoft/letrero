@@ -1351,7 +1351,7 @@
       (width 0)
       (type default))
     (uuid c23faa95-89b6-55af-8a96-10763444921d))
-  (label "N$27"
+  (label "N$26"
     (at 55.88 33.02 90)
     (fields_autoplaced yes)
     (effects
@@ -1409,8 +1409,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CL21A106KAYNNNE"
       (at 86.36 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C15850"
+      (at 86.36 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 86.36 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U3"
+      (at 86.36 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1558,14 +1576,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C14663"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 95.25 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C14663"
       (at 95.25 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 95.25 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U3"
+      (at 95.25 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1719,8 +1749,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C88373"
       (at 116.84 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 116.84 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1836,8 +1872,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "LQG15HS27NJ02D"
       (at 123.19 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C12669"
+      (at 123.19 50.800000000000004 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 123.19 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U3"
+      (at 123.19 53.34 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1921,14 +1975,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "0603WAF100JT5E"
       (at 130.81 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "limita la corriente si el coaxial se cortocircuita"
+    (property "LCSC" "C22859"
       (at 130.81 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 130.81 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "limita la corriente si el coaxial se cortocircuita"
+      (at 130.81 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U3"
+      (at 130.81 49.529999999999994 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1950,7 +2022,7 @@
       (width 0)
       (type default))
     (uuid a8fac93d-e3fd-504e-aeda-2746093a7351))
-  (label "N$27"
+  (label "N$26"
     (at 130.81 33.02 90)
     (fields_autoplaced yes)
     (effects

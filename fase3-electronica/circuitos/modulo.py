@@ -1,7 +1,7 @@
 """Tarjeta del módulo LED de 320 x 160 mm (16 x 8 px), dibujada para 4 LED por píxel.
 
 Dos grupos idénticos, A y B: cada uno con su buck de 24 → 6 V, su LDO de 3.3 V y 8
-TLC5927 (uno por fila). La variante de 2 LED monta solo el grupo A y cierra la cadena
+TLC5926 (uno por fila). La variante de 2 LED monta solo el grupo A y cierra la cadena
 de datos con el puente R301; la de 4 LED monta todo y usa R302.
 
 Cadena de datos: entra por la IDC inferior, recorre A fila 7 → A fila 0, luego
@@ -49,7 +49,7 @@ def buck_6v(grupo, v24, gnd, v6, pg, dnp):
     cvcc[1, 2] += vcc, gnd
     cboot = pasivo("C", "100nF", dnp=dnp, grupo=u.ref)
     cboot[1, 2] += boot, sw
-    bobina = pasivo("L", "15uH/4.5A", dnp=dnp, nota="Isat ≥ 4 A; p. ej. Bourns SRP7028A-150M", grupo=u.ref)
+    bobina = pasivo("L", "15uH", dnp=dnp, nota="Isat 4 A ≥ 3.14 A del cálculo", grupo=u.ref)
     bobina[1, 2] += sw, v6
     rtop, rbot = pasivo("R", "100k", dnp=dnp, grupo=u.ref), pasivo("R", "20k", dnp=dnp, grupo=u.ref)
     rtop[1, 2] += v6, fb
@@ -74,7 +74,7 @@ def ldo_33(grupo, v6, gnd, v33, dnp):
 
 @subcircuit
 def fila(grupo, numero, v6, v33, gnd, sdi, sdo, clk, lat, oe, dnp, variante):
-    u = pieza("TLC5927", dnp=dnp)
+    u = pieza("TLC592x", dnp=dnp)
     u.ref = ref_driver(grupo, numero)
     u["VDD"] += v33
     u["GND"] += gnd
@@ -141,14 +141,14 @@ def circuito(variante: str) -> dict:
         j = pieza("BORNERA2")
         j.ref = f"J{i}"
         j[1, 2] += v24, gnd
-    f = pasivo("F", "3A", nota="fusible rápido 1812, 32 V", grupo="J1")
+    f = pasivo("F", "3A", nota="fusible rápido 63 V", grupo="J1")
     f.ref = "F1"
     f[1, 2] += v24, v24f
     tvs = pieza("SMAJ30A")
     tvs.ref = "D1"
     tvs.fields["Grupo PCB"] = "J1"
     tvs[1, 2] += v24f, gnd  # pad 1 de D_SMA = cátodo
-    bulk = pasivo("CP", "47uF/35V", grupo="J1")
+    bulk = pasivo("CP", "47uF/35V", "Capacitor_SMD:CP_Elec_6.3x7.7", grupo="J1")
     bulk[1, 2] += v24f, gnd
 
     for nombre, (s, j) in (("entrada", (ent, "J3")), ("salida", (sal, "J4"))):

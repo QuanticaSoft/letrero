@@ -10,10 +10,10 @@
   }
  },
  "F1": {
-  "huella": "Fuse:Fuse_1812_4532Metric",
+  "huella": "Fuse:Fuse_1206_3216Metric",
   "valor": "2A",
   "dnp": false,
-  "grupo": "",
+  "grupo": "D1",
   "pads": {
    "1": "+BAT",
    "2": "+BAT_F"
@@ -43,17 +43,17 @@
   "huella": "Capacitor_SMD:CP_Elec_8x10",
   "valor": "100uF/50V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "D1",
   "pads": {
    "1": "+24V",
    "2": "GND"
   }
  },
  "F2": {
-  "huella": "Fuse:Fuse_1812_4532Metric",
+  "huella": "Fuse:Fuse_1206_3216Metric",
   "valor": "1.5A",
   "dnp": false,
-  "grupo": "",
+  "grupo": "D1",
   "pads": {
    "1": "+24V",
    "2": "+24V_SAL"
@@ -80,7 +80,7 @@
   "huella": "Capacitor_SMD:C_1210_3225Metric",
   "valor": "10uF/50V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "+24V",
    "2": "GND"
@@ -90,7 +90,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF/50V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "+24V",
    "2": "GND"
@@ -100,7 +100,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "1uF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "VCC_3V8",
    "2": "GND"
@@ -110,7 +110,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "BOOT_3V8",
    "2": "SW_3V8"
@@ -120,7 +120,7 @@
   "huella": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
   "valor": "10uH",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "SW_3V8",
    "2": "+3V8"
@@ -130,7 +130,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "100k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "+3V8",
    "2": "FB_3V8"
@@ -140,17 +140,17 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "35.7k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "FB_3V8",
    "2": "GND"
   }
  },
  "C6": {
-  "huella": "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D",
+  "huella": "Capacitor_SMD:CP_Elec_6.3x5.9",
   "valor": "330uF/6.3V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "+3V8",
    "2": "GND"
@@ -160,7 +160,7 @@
   "huella": "Capacitor_SMD:C_1206_3216Metric",
   "valor": "22uF/10V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "+3V8",
    "2": "GND"
@@ -170,7 +170,7 @@
   "huella": "Capacitor_SMD:C_1206_3216Metric",
   "valor": "22uF/10V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "+3V8",
    "2": "GND"
@@ -180,7 +180,7 @@
   "huella": "Capacitor_SMD:C_1206_3216Metric",
   "valor": "22uF/10V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U14",
   "pads": {
    "1": "+3V8",
    "2": "GND"
@@ -207,7 +207,7 @@
   "huella": "Capacitor_SMD:C_1210_3225Metric",
   "valor": "10uF/50V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "+24V",
    "2": "GND"
@@ -217,7 +217,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF/50V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "+24V",
    "2": "GND"
@@ -227,7 +227,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "1uF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "VCC_3V3",
    "2": "GND"
@@ -237,7 +237,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "BOOT_3V3",
    "2": "SW_3V3"
@@ -247,7 +247,7 @@
   "huella": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
   "valor": "10uH",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "SW_3V3",
    "2": "+3V3"
@@ -257,7 +257,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "100k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "+3V3",
    "2": "FB_3V3"
@@ -267,7 +267,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "43.2k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "FB_3V3",
    "2": "GND"
@@ -277,7 +277,7 @@
   "huella": "Capacitor_SMD:C_1206_3216Metric",
   "valor": "22uF/10V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -287,7 +287,7 @@
   "huella": "Capacitor_SMD:C_1206_3216Metric",
   "valor": "22uF/10V",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U15",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -346,7 +346,7 @@
   "huella": "Capacitor_SMD:C_1206_3216Metric",
   "valor": "22uF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U1",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -356,7 +356,7 @@
   "huella": "Capacitor_SMD:C_0805_2012Metric",
   "valor": "10uF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U1",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -366,7 +366,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U1",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -376,7 +376,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U1",
   "pads": {
    "1": "+3V3",
    "2": "EN"
@@ -386,7 +386,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "1uF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U1",
   "pads": {
    "1": "EN",
    "2": "GND"
@@ -396,15 +396,15 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U1",
   "pads": {
    "1": "+3V3",
    "2": "BOOT"
   }
  },
  "SW1": {
-  "huella": "Button_Switch_SMD:SW_SPST_TL3342",
-  "valor": "TL3342",
+  "huella": "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A",
+  "valor": "TS-1187A",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -413,8 +413,8 @@
   }
  },
  "SW2": {
-  "huella": "Button_Switch_SMD:SW_SPST_TL3342",
-  "valor": "TL3342",
+  "huella": "Button_Switch_SMD:SW_Push_1P1T_XKB_TS-1187A",
+  "valor": "TS-1187A",
   "dnp": false,
   "grupo": "",
   "pads": {
@@ -426,7 +426,7 @@
   "huella": "LED_SMD:LED_0603_1608Metric",
   "valor": "verde",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U1",
   "pads": {
    "1": "GND",
    "2": "N$1"
@@ -436,7 +436,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "1k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U1",
   "pads": {
    "1": "LED_ESTADO",
    "2": "N$1"
@@ -471,7 +471,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "5.1k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J2",
   "pads": {
    "1": "N$2",
    "2": "GND"
@@ -481,7 +481,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "5.1k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J2",
   "pads": {
    "1": "N$3",
    "2": "GND"
@@ -545,7 +545,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -555,7 +555,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "DAT1_B",
    "2": "DAT1_SAL"
@@ -565,7 +565,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "DAT2_B",
    "2": "DAT2_SAL"
@@ -575,7 +575,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "DAT3_B",
    "2": "DAT3_SAL"
@@ -585,7 +585,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "DAT4_B",
    "2": "DAT4_SAL"
@@ -595,7 +595,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "DAT5_B",
    "2": "DAT5_SAL"
@@ -605,7 +605,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "DAT6_B",
    "2": "DAT6_SAL"
@@ -615,7 +615,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "CLK1_B",
    "2": "CLK1_SAL"
@@ -625,7 +625,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U10",
   "pads": {
    "1": "CLK2_B",
    "2": "CLK2_SAL"
@@ -663,7 +663,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -673,7 +673,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "CLK3_B",
    "2": "CLK3_SAL"
@@ -683,7 +683,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "CLK4_B",
    "2": "CLK4_SAL"
@@ -693,7 +693,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "CLK5_B",
    "2": "CLK5_SAL"
@@ -703,7 +703,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "CLK6_B",
    "2": "CLK6_SAL"
@@ -713,7 +713,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "LAT1_B",
    "2": "LAT1_SAL"
@@ -723,7 +723,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "LAT2_B",
    "2": "LAT2_SAL"
@@ -733,7 +733,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "LAT3_B",
    "2": "LAT3_SAL"
@@ -743,7 +743,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U11",
   "pads": {
    "1": "LAT4_B",
    "2": "LAT4_SAL"
@@ -781,7 +781,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -791,7 +791,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "LAT5_B",
    "2": "LAT5_SAL"
@@ -801,7 +801,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "LAT6_B",
    "2": "LAT6_SAL"
@@ -811,7 +811,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "OE1_B",
    "2": "OE1_SAL"
@@ -821,7 +821,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "OE2_B",
    "2": "OE2_SAL"
@@ -831,7 +831,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "OE3_B",
    "2": "OE3_SAL"
@@ -841,7 +841,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "OE4_B",
    "2": "OE4_SAL"
@@ -851,7 +851,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "OE5_B",
    "2": "OE5_SAL"
@@ -861,7 +861,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "33",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "OE6_B",
    "2": "OE6_SAL"
@@ -871,7 +871,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U12",
   "pads": {
    "1": "+3V3",
    "2": "OE"
@@ -899,7 +899,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J11",
   "pads": {
    "1": "+3V3",
    "2": "FALLA1"
@@ -927,7 +927,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J12",
   "pads": {
    "1": "+3V3",
    "2": "FALLA2"
@@ -955,7 +955,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J13",
   "pads": {
    "1": "+3V3",
    "2": "FALLA3"
@@ -983,7 +983,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J14",
   "pads": {
    "1": "+3V3",
    "2": "FALLA4"
@@ -1011,7 +1011,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J15",
   "pads": {
    "1": "+3V3",
    "2": "FALLA5"
@@ -1039,7 +1039,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J16",
   "pads": {
    "1": "+3V3",
    "2": "FALLA6"
@@ -1060,9 +1060,9 @@
    "3": "N$13",
    "8": "",
    "6": "",
-   "24": "N$24",
-   "27": "N$26",
-   "28": "N$25",
+   "24": "N$23",
+   "27": "N$25",
+   "28": "N$24",
    "2": "GND",
    "17": "GND",
    "18": "GND",
@@ -1102,21 +1102,21 @@
    "7": "",
    "4": "",
    "66": "N$11",
-   "52": "N$21",
+   "52": "N$20",
    "15": "+1V8_MODEM",
    "30": "SIM_VDD",
    "31": "N$14",
    "32": "N$16",
    "33": "N$18",
    "34": "",
-   "60": "N$20"
+   "60": "RF_LTE_MOD"
   }
  },
  "C23": {
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
    "1": "+3V8",
    "2": "GND"
@@ -1126,7 +1126,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
    "1": "+3V8",
    "2": "GND"
@@ -1136,7 +1136,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "1uF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
    "1": "+1V8_MODEM",
    "2": "GND"
@@ -1157,7 +1157,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "1k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
    "1": "MODEM_PWRKEY",
    "2": "N$7"
@@ -1167,7 +1167,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "100k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
    "1": "N$7",
    "2": "GND"
@@ -1188,7 +1188,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "1k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
    "1": "MODEM_RESET",
    "2": "N$9"
@@ -1198,7 +1198,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "100k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
    "1": "N$9",
    "2": "GND"
@@ -1232,7 +1232,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U13",
   "pads": {
    "1": "+1V8_MODEM",
    "2": "GND"
@@ -1242,7 +1242,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U13",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1266,7 +1266,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J4",
   "pads": {
    "1": "SIM_VDD",
    "2": "GND"
@@ -1276,7 +1276,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "22",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J4",
   "pads": {
    "1": "N$14",
    "2": "N$15"
@@ -1286,7 +1286,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "22",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J4",
   "pads": {
    "1": "N$16",
    "2": "N$17"
@@ -1296,7 +1296,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "22",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J4",
   "pads": {
    "1": "N$18",
    "2": "N$19"
@@ -1316,9 +1316,9 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "0",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J5",
   "pads": {
-   "1": "N$20",
+   "1": "RF_LTE_MOD",
    "2": "RF_LTE"
   }
  },
@@ -1326,9 +1326,9 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "DNP",
   "dnp": true,
-  "grupo": "",
+  "grupo": "J5",
   "pads": {
-   "1": "N$20",
+   "1": "RF_LTE_MOD",
    "2": "GND"
   }
  },
@@ -1336,7 +1336,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "DNP",
   "dnp": true,
-  "grupo": "",
+  "grupo": "J5",
   "pads": {
    "1": "RF_LTE",
    "2": "GND"
@@ -1348,29 +1348,29 @@
   "dnp": false,
   "grupo": "",
   "pads": {
-   "1": "N$21",
+   "1": "N$20",
    "2": "GND",
-   "3": "N$23"
+   "3": "N$22"
   }
  },
  "D5": {
   "huella": "LED_SMD:LED_0603_1608Metric",
   "valor": "azul",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
-   "1": "N$23",
-   "2": "N$22"
+   "1": "N$22",
+   "2": "N$21"
   }
  },
  "R49": {
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "1k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U2",
   "pads": {
    "1": "+3V3",
-   "2": "N$22"
+   "2": "N$21"
   }
  },
  "J6": {
@@ -1379,9 +1379,9 @@
   "dnp": false,
   "grupo": "",
   "pads": {
-   "1": "N$24",
-   "2": "N$25",
-   "3": "N$26",
+   "1": "N$23",
+   "2": "N$24",
+   "3": "N$25",
    "4": "GND"
   }
  },
@@ -1404,7 +1404,7 @@
    "11": "RF_GNSS",
    "12": "GND",
    "13": "",
-   "14": "N$27",
+   "14": "N$26",
    "15": "",
    "16": "",
    "17": "",
@@ -1415,7 +1415,7 @@
   "huella": "Capacitor_SMD:C_0805_2012Metric",
   "valor": "10uF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U3",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1425,7 +1425,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U3",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1445,9 +1445,9 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U3",
   "pads": {
-   "1": "N$27",
+   "1": "N$26",
    "2": "BIAS_GNSS"
   }
  },
@@ -1455,7 +1455,7 @@
   "huella": "Inductor_SMD:L_0402_1005Metric",
   "valor": "27nH",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U3",
   "pads": {
    "1": "BIAS_GNSS",
    "2": "RF_GNSS"
@@ -1465,7 +1465,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "4.7k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U4",
   "pads": {
    "1": "+3V3",
    "2": "SDA"
@@ -1475,7 +1475,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "4.7k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U4",
   "pads": {
    "1": "+3V3",
    "2": "SCL"
@@ -1517,7 +1517,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U4",
   "pads": {
    "1": "+3V3",
    "2": "EXP_INT"
@@ -1527,7 +1527,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U4",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1545,7 +1545,7 @@
    "4": "SCL",
    "5": "GND",
    "6": "SDA",
-   "7": "N$28",
+   "7": "N$27",
    "8": "+3V3",
    "9": "",
    "10": "GND",
@@ -1561,9 +1561,9 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U5",
   "pads": {
-   "1": "N$28",
+   "1": "N$27",
    "2": "GND"
   }
  },
@@ -1571,7 +1571,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U5",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1593,7 +1593,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U6",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1621,7 +1621,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U7",
   "pads": {
    "1": "+3V3",
    "2": "INA_ALERT"
@@ -1631,7 +1631,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U7",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1652,7 +1652,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U7",
   "pads": {
    "1": "SHUNT+",
    "2": "INA_IN+"
@@ -1662,7 +1662,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U7",
   "pads": {
    "1": "SHUNT-",
    "2": "INA_IN-"
@@ -1672,7 +1672,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U7",
   "pads": {
    "1": "INA_IN+",
    "2": "INA_IN-"
@@ -1722,7 +1722,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U8",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1759,7 +1759,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "U9",
   "pads": {
    "1": "+3V3",
    "2": "GND"
@@ -1780,7 +1780,7 @@
   "huella": "Resistor_SMD:R_1206_3216Metric",
   "valor": "120",
   "dnp": false,
-  "grupo": "",
+  "grupo": "JP1",
   "pads": {
    "1": "RS485_A",
    "2": "TERM_JP1"
@@ -1800,7 +1800,7 @@
   "huella": "Resistor_SMD:R_1206_3216Metric",
   "valor": "120",
   "dnp": false,
-  "grupo": "",
+  "grupo": "JP2",
   "pads": {
    "1": "CAN_H",
    "2": "TERM_JP2"
@@ -1831,7 +1831,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "1k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J22",
   "pads": {
    "1": "PUERTA_GAB_EXT",
    "2": "PUERTA_GABINETE"
@@ -1841,7 +1841,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J22",
   "pads": {
    "1": "+3V3",
    "2": "PUERTA_GABINETE"
@@ -1851,7 +1851,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J22",
   "pads": {
    "1": "PUERTA_GABINETE",
    "2": "GND"
@@ -1861,7 +1861,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "1k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J22",
   "pads": {
    "1": "PUERTA_CAJ_EXT",
    "2": "PUERTA_CAJON"
@@ -1871,7 +1871,7 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "10k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J22",
   "pads": {
    "1": "+3V3",
    "2": "PUERTA_CAJON"
@@ -1881,7 +1881,7 @@
   "huella": "Capacitor_SMD:C_0603_1608Metric",
   "valor": "100nF",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J22",
   "pads": {
    "1": "PUERTA_CAJON",
    "2": "GND"
@@ -1901,11 +1901,11 @@
  },
  "Q4": {
   "huella": "Package_TO_SOT_SMD:SOT-23",
-  "valor": "N-MOSFET 60 V 3 A",
+  "valor": "AO3422",
   "dnp": false,
   "grupo": "",
   "pads": {
-   "1": "N$29",
+   "1": "N$28",
    "2": "GND",
    "3": "CARGA_2"
   }
@@ -1924,29 +1924,29 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "100",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J23",
   "pads": {
    "1": "ALARMA",
-   "2": "N$29"
+   "2": "N$28"
   }
  },
  "R65": {
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "100k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J23",
   "pads": {
-   "1": "N$29",
+   "1": "N$28",
    "2": "GND"
   }
  },
  "Q5": {
   "huella": "Package_TO_SOT_SMD:SOT-23",
-  "valor": "N-MOSFET 60 V 3 A",
+  "valor": "AO3422",
   "dnp": false,
   "grupo": "",
   "pads": {
-   "1": "N$30",
+   "1": "N$29",
    "2": "GND",
    "3": "CARGA_3"
   }
@@ -1965,19 +1965,19 @@
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "100",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J23",
   "pads": {
    "1": "AUX",
-   "2": "N$30"
+   "2": "N$29"
   }
  },
  "R67": {
   "huella": "Resistor_SMD:R_0603_1608Metric",
   "valor": "100k",
   "dnp": false,
-  "grupo": "",
+  "grupo": "J23",
   "pads": {
-   "1": "N$30",
+   "1": "N$29",
    "2": "GND"
   }
  },

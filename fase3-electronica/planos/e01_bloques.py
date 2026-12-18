@@ -62,7 +62,7 @@ def lamina(calc: dict):
     caja(l, 233, 165, 50, 26, "ENTRADA 24 V", ["2 borneras en paralelo", "Fusible 3 A, TVS SMAJ30A",
                                                "47 µF"])
     caja(l, 293, 160, 55, 31, "GRUPO A (siempre)", ["Buck LMR33630 → 6.0 V", "LDO 3.3 V lógica",
-                                                     "8 x TLC5927 (una por fila)", "128 cadenas de 2 LED"])
+                                                     "8 x TLC5926 (una por fila)", "128 cadenas de 2 LED"])
     caja(l, 293, 115, 55, 35, "GRUPO B (variante 4 LED)", ["Igual que el grupo A", "No se monta en el",
                                                              "prototipo: R301 cierra", "la cadena de datos"],
          capa="OCULTO")
@@ -74,7 +74,7 @@ def lamina(calc: dict):
         f"Luminancia garantizada: {led['2 LED']['luminancia_min']:.0f} / {led['4 LED']['luminancia_min']:.0f} cd/m² "
         f"(típica {led['2 LED']['luminancia_tip']:.0f} / {led['4 LED']['luminancia_tip']:.0f})",
         f"Potencia del módulo al 100 %: {led['2 LED']['p_modulo_w']:.1f} / {led['4 LED']['p_modulo_w']:.1f} W",
-        f"Tj del TLC5927 a {p.T_GABINETE_MAX} °C de gabinete: {led['2 LED']['tj_driver_c']:.0f} / "
+        f"Tj del TLC5926 a {p.T_GABINETE_MAX} °C de gabinete: {led['2 LED']['tj_driver_c']:.0f} / "
         f"{led['4 LED']['tj_driver_c']:.0f} °C",
     ])
     flecha(l, [(283, 178), (293, 178)], "24 V")

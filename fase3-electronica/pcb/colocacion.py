@@ -2,7 +2,7 @@
 
 Cara frontal: los LED en racimos de 4 alrededor del centro de cada píxel.
 Dorso: todo lo demás, en las 7 franjas libres que quedan entre filas de píxeles.
-El script de KiCad (kicad_modulo.py) empaqueta cada grupo con el tamaño real de su
+El script de KiCad (kicad_placa.py) empaqueta cada grupo con el tamaño real de su
 huella a partir de la X inicial que se da aquí.
 """
 import params as p
@@ -35,7 +35,8 @@ def plan(conectividad: dict) -> dict:
     fijos = leds(conectividad)
     for i, (x, y) in enumerate(p.AGUJEROS_MODULO):
         fijos[f"H{i + 1}"] = {"x": x, "y": y, "rot": 0, "lado": "F"}
-    for ref, (x, y), rot in (("J1", p.BORNERAS_XY[0], 0), ("J2", p.BORNERAS_XY[1], 0),
+    # J2 girada 180°: los dos pads de GND quedan hacia afuera y el bus de 24 V va recto entre los pads 1
+    for ref, (x, y), rot in (("J1", p.BORNERAS_XY[0], 0), ("J2", p.BORNERAS_XY[1], 180),
                              ("J3", p.IDC_ENTRADA_XY, 90), ("J4", p.IDC_SALIDA_XY, 90)):
         fijos[ref] = {"x": x, "y": y, "rot": rot, "lado": "B"}
 

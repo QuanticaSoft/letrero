@@ -1,4 +1,4 @@
-"""Brillo real con el LED elegido, corriente de los TLC5927 y temperatura de los drivers.
+"""Brillo real con el LED elegido, corriente de los TLC5926 (TLC592x, SLVS677C) y temperatura de los drivers.
 
 La intensidad del LED se escala linealmente con la corriente (fig. 2 de la hoja de Cree,
 casi recta hasta 50 mA). La luminancia es la intensidad de un píxel por la transmisión
@@ -89,7 +89,7 @@ def verificar(r: dict) -> list[Verificacion]:
         mayor_o_igual("Luminancia garantizada con 4 LED por píxel (bin mínimo, 25 °C)", v4["luminancia_min"],
                       objetivo, "cd/m²", f"{v4['corriente_ma']:.1f} mA por cadena; objetivo de la Fase 2"),
         menor_o_igual("Tensión de la cadena con Vf máx. en el frío del altiplano", r["v_cadena_frio_v"],
-                      p.V_LED, "V", f"{p.T_AMBIENTE_MIN} °C; 2 LED + VO mín. del TLC5927"),
+                      p.V_LED, "V", f"{p.T_AMBIENTE_MIN} °C; 2 LED + VO mín. del TLC5926"),
     ]
     for nombre, v in r["variantes"].items():
         lo, hi = p.LED_I_RECOMENDADA_MA
@@ -100,7 +100,7 @@ def verificar(r: dict) -> list[Verificacion]:
                           r["i_max_led_caliente_ma"], "mA", "fig. 4 de la hoja de Cree"),
             mayor_o_igual(f"[{nombre}] Tensión sobre el driver (VO mín. 0.6 V)", v["vo_driver_v"],
                           p.TLC_VO_MIN_V, "V", "Vf típico en caliente"),
-            menor_o_igual(f"[{nombre}] Tj del TLC5927 con 16 canales encendidos", v["tj_driver_c"], p.TJ_DISENO_MAX,
+            menor_o_igual(f"[{nombre}] Tj del TLC5926 con 16 canales encendidos", v["tj_driver_c"], p.TJ_DISENO_MAX,
                           "°C", f"{v['p_driver_w']:.2f} W; {p.TLC_RTHJA_PCB:g} °C/W estimado; "
                                 f"con la cifra de 1 capa: {v['tj_driver_1capa_c']:.0f} °C (corta a 150 °C)"),
             menor_o_igual(f"[{nombre}] Tj del LDO de 3.3 V de cada grupo", v["tj_ldo_c"], p.TJ_DISENO_MAX, "°C",

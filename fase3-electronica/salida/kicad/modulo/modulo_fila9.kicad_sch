@@ -354,7 +354,7 @@
               (font
                 (size 1.27 1.27))))))
       (embedded_fonts no))
-    (symbol "letrero:TLC5927"
+    (symbol "letrero:TLC592x"
       (pin_numbers
         (hide yes))
       (pin_names
@@ -367,7 +367,7 @@
         (effects
           (font
             (size 1.27 1.27))))
-      (property "Value" "TLC5927"
+      (property "Value" "TLC592x"
         (at 0 0 90)
         (effects
           (font
@@ -384,13 +384,13 @@
           (font
             (size 1.27 1.27))
           (hide yes)))
-      (property "Description" "TLC5927 (biblioteca del proyecto letrero)"
+      (property "Description" "TLC592x (biblioteca del proyecto letrero)"
         (at 0 0 0)
         (effects
           (font
             (size 1.27 1.27))
           (hide yes)))
-      (symbol "TLC5927_0_1"
+      (symbol "TLC592x_0_1"
         (rectangle
           (start -12.7 21.59)
           (end 12.7 -21.59)
@@ -399,7 +399,7 @@
             (type default))
           (fill
             (type background))))
-      (symbol "TLC5927_1_1"
+      (symbol "TLC592x_1_1"
         (rectangle
           (start -12.7 21.59)
           (end 12.7 -21.59)
@@ -746,7 +746,7 @@
                 (size 1.27 1.27))))))
       (embedded_fonts no)))
   (symbol
-    (lib_id "letrero:TLC5927")
+    (lib_id "letrero:TLC592x")
     (at 46.99 52.07 0)
     (unit 1)
     (exclude_from_sim no)
@@ -760,7 +760,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Value" "TLC5927IDBQR"
+    (property "Value" "TLC5926IDBQR"
       (at 46.99 55.19 0)
       (effects
         (font
@@ -777,19 +777,19 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Description" "TLC5927 (biblioteca del proyecto letrero)"
+    (property "Description" "TLC592x (biblioteca del proyecto letrero)"
       (at 46.99 52.07 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "MPN" "TLC5927IDBQR"
+    (property "MPN" "TLC5926IDBQR"
       (at 46.99 57.15 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C181418"
+    (property "LCSC" "C181595"
       (at 46.99 58.42 0)
       (effects
         (font
@@ -1315,20 +1315,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C14663"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 80.01 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C14663"
       (at 80.01 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U208"
+    (property "Estado LCSC" "verificado"
       (at 80.01 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U208"
+      (at 80.01 50.8 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1451,8 +1457,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 100.33 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 100.33 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1543,8 +1555,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 130.81 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 130.81 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1634,8 +1652,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 160.02 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 160.02 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1726,8 +1750,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 191.77 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 191.77 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1817,8 +1847,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 220.98 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 220.98 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1909,8 +1945,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 251.46 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 251.46 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2000,8 +2042,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 35.56 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 35.56 92.71000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2092,8 +2140,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 66.04 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 66.04 92.71000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2183,8 +2237,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 95.25 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 95.25 92.71000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2275,8 +2335,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 125.73 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 125.73 92.71000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2366,8 +2432,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 156.21 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 156.21 92.71000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2458,8 +2530,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 186.69 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 186.69 92.71000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2549,8 +2627,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 215.9 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 215.9 92.71000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2641,8 +2725,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 246.38 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 246.38 92.71000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2732,8 +2822,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 35.56 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 35.56 105.41000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2824,8 +2920,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 66.04 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 66.04 105.41000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2915,8 +3017,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 95.25 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 95.25 105.41000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3007,8 +3115,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 125.73 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 125.73 105.41000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3098,8 +3212,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 156.21 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 156.21 105.41000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3190,8 +3310,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 186.69 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 186.69 105.41000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3281,8 +3407,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 217.17 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 217.17 105.41000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3373,8 +3505,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 248.92 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 248.92 105.41000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3464,8 +3602,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 36.83 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 36.83 119.38000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3556,8 +3700,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 67.31 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 67.31 119.38000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3647,8 +3797,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 99.06 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 99.06 119.38000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3739,8 +3895,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 130.81 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 130.81 119.38000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3830,8 +3992,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 162.56 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 162.56 119.38000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -3922,8 +4090,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 194.31 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 194.31 119.38000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -4013,8 +4187,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 226.06 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 226.06 119.38000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -4105,8 +4285,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 257.81 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 257.81 119.38000000000001 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -4196,8 +4382,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 36.83 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 36.83 133.35 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -4288,8 +4480,14 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C20506534"
       (at 67.31 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "comprar aparte"
+      (at 67.31 133.35 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -4373,20 +4571,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "RTT039310FTP"
       (at 86.36 142.24 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "1 %; 931 Ω con 2 LED, 1 kΩ con 4 LED"
+    (property "LCSC" "C103878"
       (at 86.36 143.51 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Grupo PCB" "U208"
+    (property "Estado LCSC" "verificado"
       (at 86.36 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "1 %; 931 Ω con 2 LED, 1 kΩ con 4 LED"
+      (at 86.36 146.04999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U208"
+      (at 86.36 147.32 0)
       (effects
         (font
           (size 1.27 1.27))

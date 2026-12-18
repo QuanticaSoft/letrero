@@ -747,8 +747,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "RVT100UF50V67RV0040"
       (at 25.4 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C2836439"
+      (at 25.4 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 25.4 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "D1"
+      (at 25.4 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -908,7 +926,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "Estado LCSC" "verificado"
       (at 41.91 39.37 0)
       (effects
         (font
@@ -1172,7 +1190,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "Fuse:Fuse_1812_4532Metric"
+    (property "Footprint" "Fuse:Fuse_1206_3216Metric"
       (at 83.82 39.37 0)
       (effects
         (font
@@ -1190,14 +1208,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "JFC1206-1200FS"
       (at 83.82 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "fusible rápido 1812"
+    (property "LCSC" "C136345"
       (at 83.82 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 83.82 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "fusible rápido 63 V"
+      (at 83.82 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "D1"
+      (at 83.82 49.529999999999994 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1264,7 +1300,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "Fuse:Fuse_1812_4532Metric"
+    (property "Footprint" "Fuse:Fuse_1206_3216Metric"
       (at 90.17 39.37 0)
       (effects
         (font
@@ -1282,14 +1318,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "046801.5NRHF"
       (at 90.17 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "protege las salidas de 24 V"
+    (property "LCSC" "C151143"
       (at 90.17 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 90.17 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "protege las salidas de 24 V"
+      (at 90.17 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "D1"
+      (at 90.17 49.529999999999994 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1406,14 +1460,20 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "MPN" "MKDS 3/2-5,08"
+    (property "MPN" "DB128L-5.08-2P-GN-S"
       (at 106.68 36.83 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C395868"
       (at 106.68 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 106.68 39.37 0)
       (effects
         (font
           (size 1.27 1.27))

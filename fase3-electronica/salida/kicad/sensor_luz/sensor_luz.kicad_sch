@@ -309,6 +309,52 @@
               (font
                 (size 1.27 1.27))))))
       (embedded_fonts no))
+    (symbol "Mechanical:MountingHole"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "H"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "MountingHole"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Mounting Hole without connection"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "MountingHole_0_1"
+        (circle
+          (center 0 0)
+          (radius 1.27)
+          (stroke
+            (width 1.27)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no))
     (symbol "letrero:OPT3001"
       (pin_numbers
         (hide yes))
@@ -986,14 +1032,20 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "MPN" "SM04B-SRSS-TB"
+    (property "MPN" "SM04B-SRSS-TB(LF)(SN)"
       (at 88.9 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "LCSC" "C160404"
       (at 88.9 40.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 88.9 41.91 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1179,14 +1231,20 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C14663"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 96.52 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C14663"
       (at 96.52 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 96.52 46.989999999999995 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1334,20 +1392,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C21189"
+    (property "MPN" "0603WAF0000T5E"
       (at 105.41 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C21189"
       (at 105.41 45.72 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "elige la dirección I2C"
+    (property "Estado LCSC" "verificado"
       (at 105.41 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "elige la dirección I2C"
+      (at 105.41 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1463,20 +1527,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C21189"
+    (property "MPN" "0603WAF0000T5E"
       (at 111.76 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C21189"
       (at 111.76 45.72 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Nota" "elige la dirección I2C"
+    (property "Estado LCSC" "verificado"
       (at 111.76 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "elige la dirección I2C"
+      (at 111.76 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1709,6 +1779,104 @@
       (project "sensor_luz"
         (path "/820dac23-8f49-5710-a817-4c5d2b33f420"
           (reference "#PWR010")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 132.08 30.48 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 4346372e-b487-58d7-bb7a-35d182fa1b2e)
+    (property "Reference" "H1"
+      (at 132.08 27.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "M3"
+      (at 132.08 33.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+      (at 132.08 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 132.08 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Mounting Hole without connection"
+      (at 132.08 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "-"
+      (at 132.08 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (instances
+      (project "sensor_luz"
+        (path "/820dac23-8f49-5710-a817-4c5d2b33f420"
+          (reference "H1")
+          (unit 1)))))
+  (symbol
+    (lib_id "Mechanical:MountingHole")
+    (at 137.16 30.48 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 0edb43ef-5ede-5ff4-8b77-07bb3d82b998)
+    (property "Reference" "H2"
+      (at 137.16 27.36 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "M3"
+      (at 137.16 33.6 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "MountingHole:MountingHole_3.2mm_M3"
+      (at 137.16 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 137.16 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Mounting Hole without connection"
+      (at 137.16 30.48 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "-"
+      (at 137.16 35.56 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (instances
+      (project "sensor_luz"
+        (path "/820dac23-8f49-5710-a817-4c5d2b33f420"
+          (reference "H2")
           (unit 1)))))
   (sheet_instances
     (path "/"

@@ -11,7 +11,7 @@ import subprocess
 from collections import defaultdict
 from pathlib import Path
 
-from circuitos import base, simbolos
+from circuitos import base, huellas, simbolos
 
 PLACAS = {
     "modulo": "Módulo LED 320 x 160 (16 x 8 px)",
@@ -23,6 +23,7 @@ PLACAS = {
 def _preparar():
     base.configurar_entorno()
     simbolos.escribir(base.LIB_PROPIA)
+    huellas.escribir(base.SALIDA_KICAD / "letrero.pretty")
     import skidl
 
     skidl.set_default_tool(skidl.KICAD)
@@ -112,6 +113,7 @@ def generar(placa: str, variantes: list[str], esquematico: bool = True) -> dict:
     skidl = _preparar()
     carpeta = base.SALIDA_KICAD / placa
     carpeta.mkdir(parents=True, exist_ok=True)
+    huellas.tablas_de_librerias(carpeta)
     resultado = {"placa": placa, "boms": {}}
     for i, variante in enumerate(variantes):
         circuito = _construir(skidl, placa, variante)

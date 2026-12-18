@@ -110,6 +110,135 @@
               (font
                 (size 1.27 1.27))))))
       (embedded_fonts no))
+    (symbol "Device:C_Polarized"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "C_Polarized"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Polarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "C_Polarized_0_1"
+        (rectangle
+          (start -2.286 0.508)
+          (end 2.286 1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 2.286)
+            (xy -0.762 2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 2.794)
+            (xy -1.27 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 2.286 -0.508)
+          (end -2.286 -1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline))))
+      (symbol "C_Polarized_1_1"
+        (rectangle
+          (start -2.286 0.508)
+          (end 2.286 1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 2.286)
+            (xy -0.762 2.286))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 2.794)
+            (xy -1.27 1.778))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start 2.286 -0.508)
+          (end -2.286 -1.016)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
     (symbol "Device:L"
       (pin_numbers
         (hide yes))
@@ -1097,8 +1226,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CL32B106KBJNFNE"
       (at 72.39 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C18739"
+      (at 72.39 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 72.39 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 72.39 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1246,8 +1393,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 81.28 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 81.28 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 81.28 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 81.28 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1395,14 +1560,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C15849"
+    (property "MPN" "CL10A105KB8NNNC"
       (at 90.17 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C15849"
       (at 90.17 49.53 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 90.17 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 90.17 52.07 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1518,14 +1695,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "LCSC" "C14663"
+    (property "MPN" "CC0603KRX7R9BB104"
       (at 99.06 49.53 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
+    (property "LCSC" "C14663"
       (at 99.06 50.800000000000004 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 99.06 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 99.06 53.34 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1572,7 +1761,7 @@
       (justify right bottom))
     (uuid 2a724913-ae91-5523-a967-700cb37bd157))
   (symbol
-    (lib_id "Device:C")
+    (lib_id "Device:C_Polarized")
     (at 109.22 39.37 0)
     (unit 1)
     (exclude_from_sim no)
@@ -1591,7 +1780,7 @@
       (effects
         (font
           (size 1.27 1.27))))
-    (property "Footprint" "Capacitor_Tantalum_SMD:CP_EIA-7343-31_Kemet-D"
+    (property "Footprint" "Capacitor_SMD:CP_Elec_6.3x5.9"
       (at 109.22 39.37 0)
       (effects
         (font
@@ -1603,14 +1792,32 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Description" "Unpolarized capacitor"
+    (property "Description" "Polarized capacitor"
       (at 109.22 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "6SVPC330M"
       (at 109.22 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C139569"
+      (at 109.22 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 109.22 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 109.22 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1758,8 +1965,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CL31A226KAHNNNE"
       (at 118.11 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C12891"
+      (at 118.11 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 118.11 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 118.11 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -1907,8 +2132,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "CL31A226KAHNNNE"
       (at 127 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C12891"
+      (at 127 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 127 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 127 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2020,7 +2263,7 @@
           (unit 1)))))
   (symbol
     (lib_id "Device:C")
-    (at 135.89 39.37 0)
+    (at 137.16 39.37 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -2029,35 +2272,53 @@
     (fields_autoplaced yes)
     (uuid bdf364b3-8061-589b-9999-959ffc8d48a3)
     (property "Reference" "C9"
-      (at 135.89 36.25 0)
+      (at 137.16 36.25 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Value" "22uF/10V"
-      (at 135.89 42.49 0)
+      (at 137.16 42.49 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
-      (at 135.89 39.37 0)
+      (at 137.16 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 135.89 39.37 0)
+      (at 137.16 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Unpolarized capacitor"
-      (at 135.89 39.37 0)
+      (at 137.16 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
-      (at 135.89 44.449999999999996 0)
+    (property "MPN" "CL31A226KAHNNNE"
+      (at 137.16 44.449999999999996 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C12891"
+      (at 137.16 45.72 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 137.16 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 137.16 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2073,15 +2334,15 @@
           (unit 1)))))
   (wire
     (pts
-      (xy 135.89 35.56)
-      (xy 135.89 33.02))
+      (xy 137.16 35.56)
+      (xy 137.16 33.02))
     (stroke
       (width 0)
       (type default))
     (uuid d3ee1144-15be-524d-b67a-068605821cc6))
   (symbol
     (lib_id "power:+3V8")
-    (at 135.89 33.02 0)
+    (at 137.16 33.02 0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
@@ -2090,24 +2351,24 @@
     (fields_autoplaced yes)
     (uuid ea78ad6a-defe-5fc3-88cf-3aaa04ebf6fa)
     (property "Reference" "#PWR030"
-      (at 135.89 31.750000000000004 0)
+      (at 137.16 31.750000000000004 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "+3V8"
-      (at 135.89 29.21 0)
+      (at 137.16 29.21 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 135.89 33.02 0)
+      (at 137.16 33.02 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 135.89 33.02 0)
+      (at 137.16 33.02 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2121,15 +2382,15 @@
           (unit 1)))))
   (wire
     (pts
-      (xy 135.89 43.18)
-      (xy 135.89 45.72))
+      (xy 137.16 43.18)
+      (xy 137.16 45.72))
     (stroke
       (width 0)
       (type default))
     (uuid 992a014d-63f6-59c1-a9f7-73de3471738c))
   (symbol
     (lib_id "power:GND")
-    (at 135.89 45.72 0)
+    (at 137.16 45.72 0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
@@ -2138,24 +2399,24 @@
     (fields_autoplaced yes)
     (uuid 12f2b6fc-e2d1-53ab-aeef-3bac8e845a66)
     (property "Reference" "#PWR031"
-      (at 135.89 44.449999999999996 0)
+      (at 137.16 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "GND"
-      (at 135.89 49.53 0)
+      (at 137.16 49.53 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 135.89 45.72 0)
+      (at 137.16 45.72 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 135.89 45.72 0)
+      (at 137.16 45.72 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2205,8 +2466,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "SRP7028A-100M"
       (at 143.51 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C2687402"
+      (at 143.51 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 143.51 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 143.51 50.8 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2286,7 +2565,7 @@
           (unit 1)))))
   (symbol
     (lib_id "Device:R")
-    (at 149.86 39.37 0)
+    (at 151.13 39.37 0)
     (unit 1)
     (exclude_from_sim no)
     (in_bom yes)
@@ -2295,41 +2574,53 @@
     (fields_autoplaced yes)
     (uuid ca6fbc1a-3d51-5370-bd6a-c8e9a65a0949)
     (property "Reference" "R1"
-      (at 149.86 36.25 0)
+      (at 151.13 36.25 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Value" "100k"
-      (at 149.86 42.49 0)
+      (at 151.13 42.49 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-      (at 149.86 39.37 0)
+      (at 151.13 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" "~"
-      (at 149.86 39.37 0)
+      (at 151.13 39.37 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Description" "Resistor"
-      (at 149.86 39.37 0)
+      (at 151.13 39.37 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "0603WAF1003T5E"
+      (at 151.13 44.449999999999996 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "LCSC" "C25803"
-      (at 149.86 44.449999999999996 0)
+      (at 151.13 45.72 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "confirmar"
-      (at 149.86 45.72 0)
+    (property "Estado LCSC" "verificado"
+      (at 151.13 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 151.13 48.26 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2345,15 +2636,15 @@
           (unit 1)))))
   (wire
     (pts
-      (xy 149.86 35.56)
-      (xy 149.86 33.02))
+      (xy 151.13 35.56)
+      (xy 151.13 33.02))
     (stroke
       (width 0)
       (type default))
     (uuid 563ee7a9-ea45-57b9-8ad1-dec89818a09c))
   (symbol
     (lib_id "power:+3V8")
-    (at 149.86 33.02 0)
+    (at 151.13 33.02 0)
     (unit 1)
     (exclude_from_sim yes)
     (in_bom no)
@@ -2362,24 +2653,24 @@
     (fields_autoplaced yes)
     (uuid 46b984d0-8406-5970-8221-6e3250447e4d)
     (property "Reference" "#PWR033"
-      (at 149.86 31.750000000000004 0)
+      (at 151.13 31.750000000000004 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Value" "+3V8"
-      (at 149.86 29.21 0)
+      (at 151.13 29.21 0)
       (effects
         (font
           (size 1.27 1.27))))
     (property "Footprint" ""
-      (at 149.86 33.02 0)
+      (at 151.13 33.02 0)
       (effects
         (font
           (size 1.27 1.27))
         (hide yes)))
     (property "Datasheet" ""
-      (at 149.86 33.02 0)
+      (at 151.13 33.02 0)
       (effects
         (font
           (size 1.27 1.27))
@@ -2393,14 +2684,14 @@
           (unit 1)))))
   (wire
     (pts
-      (xy 149.86 43.18)
-      (xy 149.86 45.72))
+      (xy 151.13 43.18)
+      (xy 151.13 45.72))
     (stroke
       (width 0)
       (type default))
     (uuid 9972ff1d-bd65-5ccf-aad1-0878d9cc05ff))
   (label "FB_3V8"
-    (at 149.86 45.72 270)
+    (at 151.13 45.72 270)
     (fields_autoplaced yes)
     (effects
       (font
@@ -2445,8 +2736,26 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "MPN" "RTT033572FTP"
       (at 157.48 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C103569"
+      (at 157.48 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 157.48 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U14"
+      (at 157.48 50.8 0)
       (effects
         (font
           (size 1.27 1.27))

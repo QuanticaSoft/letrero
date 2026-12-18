@@ -25,4 +25,7 @@ def circuito(posicion: str = "frontal") -> dict:
     j = pieza("JST4")
     j.ref = "J1"
     j[1, 2, 3, 4] += gnd, v33, sda, scl
+    for i in range(2):
+        h = pieza("AGUJERO_M3")
+        h.ref = f"H{i + 1}"
     return {"gnd": gnd}

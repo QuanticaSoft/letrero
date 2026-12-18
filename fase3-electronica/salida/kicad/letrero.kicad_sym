@@ -1,12 +1,12 @@
 (kicad_symbol_lib (version 20241209) (generator "letrero")
-(symbol "TLC5927" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
+(symbol "TLC592x" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
   (property "Reference" "U" (at -12.7 22.86 0) (effects (font (size 1.27 1.27))))
-  (property "Value" "TLC5927" (at 12.7 22.86 0) (effects (font (size 1.27 1.27))))
+  (property "Value" "TLC592x" (at 12.7 22.86 0) (effects (font (size 1.27 1.27))))
   (property "Footprint" "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm" (at 0 -24.13 0) (effects (font (size 1.27 1.27)) (hide yes)))
   (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlc5927.pdf" (at 0 -26.67 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (property "Description" "TLC5927 (biblioteca del proyecto letrero)" (at 0 -29.21 0) (effects (font (size 1.27 1.27)) (hide yes)))
-  (symbol "TLC5927_0_1" (rectangle (start -12.7 21.59) (end 12.7 -21.59) (stroke (width 0.254) (type default)) (fill (type background))))
-  (symbol "TLC5927_1_1"
+  (property "Description" "TLC592x (biblioteca del proyecto letrero)" (at 0 -29.21 0) (effects (font (size 1.27 1.27)) (hide yes)))
+  (symbol "TLC592x_0_1" (rectangle (start -12.7 21.59) (end 12.7 -21.59) (stroke (width 0.254) (type default)) (fill (type background))))
+  (symbol "TLC592x_1_1"
     (pin power_in line (at -15.24 19.05 0) (length 2.54) (name "VDD" (effects (font (size 1.27 1.27)))) (number "24" (effects (font (size 1.27 1.27)))))
     (pin input line (at -15.24 16.51 0) (length 2.54) (name "SDI" (effects (font (size 1.27 1.27)))) (number "2" (effects (font (size 1.27 1.27)))))
     (pin input line (at -15.24 13.97 0) (length 2.54) (name "CLK" (effects (font (size 1.27 1.27)))) (number "3" (effects (font (size 1.27 1.27)))))

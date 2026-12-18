@@ -1005,7 +1005,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "Estado LCSC" "-"
       (at 64.77 35.56 0)
       (effects
         (font
@@ -1054,7 +1054,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "Estado LCSC" "-"
       (at 69.85 35.56 0)
       (effects
         (font
@@ -1103,7 +1103,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "Estado LCSC" "-"
       (at 74.93 35.56 0)
       (effects
         (font
@@ -1152,7 +1152,7 @@
         (font
           (size 1.27 1.27))
         (hide yes)))
-    (property "Estado LCSC" "elegir"
+    (property "Estado LCSC" "-"
       (at 80.01 35.56 0)
       (effects
         (font

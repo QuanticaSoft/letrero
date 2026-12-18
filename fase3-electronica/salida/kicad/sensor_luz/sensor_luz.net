@@ -2,7 +2,7 @@
   (version "D")
   (design
     (source "build.py")
-    (date "12/17/2026 11:04 PM")
+    (date "12/18/2026 04:03 PM")
     (tool "SKiDL (3.0.0)")
     (sheet
       (number 1)
@@ -57,7 +57,7 @@
         (field
           (name "SKiDL Tag") "#FLG01")
         (field
-          (name "SKiDL Line") "circuitos/base.py:157"))
+          (name "SKiDL Line") "circuitos/base.py:203"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -81,7 +81,7 @@
         (field
           (name "SKiDL Tag") "#FLG02")
         (field
-          (name "SKiDL Line") "circuitos/base.py:157"))
+          (name "SKiDL Line") "circuitos/base.py:203"))
       (libsource
         (lib "power")
         (part "PWR_FLAG"))
@@ -97,11 +97,11 @@
       (footprint "Capacitor_SMD:C_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "CC0603KRX7R9BB104")
         (field
           (name "LCSC") "C14663")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota"))
         (field
@@ -113,7 +113,7 @@
         (field
           (name "SKiDL Tag") "C1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "C"))
@@ -123,17 +123,77 @@
       (component_classes)
       (tstamps "b514d237-c153-5f6d-afe2-53badf97a864"))
     (comp
+      (ref "H1")
+      (value "M3")
+      (description "Mounting Hole without connection")
+      (footprint "MountingHole:MountingHole_3.2mm_M3")
+      (fields
+        (field
+          (name "MPN"))
+        (field
+          (name "LCSC"))
+        (field
+          (name "Estado LCSC") "-")
+        (field
+          (name "Description") "Mounting Hole without connection")
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "H1")
+        (field
+          (name "SKiDL Line") "circuitos/base.py:162"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "4346372e-b487-58d7-bb7a-35d182fa1b2e"))
+    (comp
+      (ref "H2")
+      (value "M3")
+      (description "Mounting Hole without connection")
+      (footprint "MountingHole:MountingHole_3.2mm_M3")
+      (fields
+        (field
+          (name "MPN"))
+        (field
+          (name "LCSC"))
+        (field
+          (name "Estado LCSC") "-")
+        (field
+          (name "Description") "Mounting Hole without connection")
+        (field
+          (name "Footprint") "MountingHole:MountingHole_3.2mm_M3")
+        (field
+          (name "Datasheet"))
+        (field
+          (name "SKiDL Tag") "H2")
+        (field
+          (name "SKiDL Line") "circuitos/base.py:162"))
+      (libsource
+        (lib "Mechanical")
+        (part "MountingHole"))
+      (sheetpath
+        (names "/")
+        (tstamps "/"))
+      (component_classes)
+      (tstamps "0edb43ef-5ede-5ff4-8b77-07bb3d82b998"))
+    (comp
       (ref "J1")
       (value "JST-SH 4p")
       (description "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
       (footprint "Connector_JST:JST_SH_SM04B-SRSS-TB_1x04-1MP_P1.00mm_Horizontal")
       (fields
         (field
-          (name "MPN") "SM04B-SRSS-TB")
+          (name "MPN") "SM04B-SRSS-TB(LF)(SN)")
         (field
-          (name "LCSC"))
+          (name "LCSC") "C160404")
         (field
-          (name "Estado LCSC") "elegir")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Description") "Generic connector, single row, 01x04, script generated (kicad-library-utils/schlib/autogen/connector/)")
         (field
@@ -143,7 +203,7 @@
         (field
           (name "SKiDL Tag") "J1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "Connector_Generic")
         (part "Conn_01x04"))
@@ -159,11 +219,11 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF0000T5E")
         (field
           (name "LCSC") "C21189")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota") "elige la dirección I2C")
         (field
@@ -175,7 +235,7 @@
         (field
           (name "SKiDL Tag") "R1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -191,11 +251,11 @@
       (footprint "Resistor_SMD:R_0603_1608Metric")
       (fields
         (field
-          (name "MPN"))
+          (name "MPN") "0603WAF0000T5E")
         (field
           (name "LCSC") "C21189")
         (field
-          (name "Estado LCSC") "confirmar")
+          (name "Estado LCSC") "verificado")
         (field
           (name "Nota") "elige la dirección I2C")
         (field
@@ -207,7 +267,7 @@
         (field
           (name "SKiDL Tag") "R2")
         (field
-          (name "SKiDL Line") "circuitos/base.py:141"))
+          (name "SKiDL Line") "circuitos/base.py:186"))
       (libsource
         (lib "Device")
         (part "R"))
@@ -239,7 +299,7 @@
         (field
           (name "SKiDL Tag") "U1")
         (field
-          (name "SKiDL Line") "circuitos/base.py:131"))
+          (name "SKiDL Line") "circuitos/base.py:162"))
       (libsource
         (lib "/Users/mark/Desktop/WorkSpace/letrero/fase3-electronica/salida/kicad/letrero.kicad_sym")
         (part "OPT3001"))

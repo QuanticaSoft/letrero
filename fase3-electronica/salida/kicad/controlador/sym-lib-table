@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "letrero")(type "KiCad")(uri "${KIPRJMOD}/../letrero.kicad_sym")(options "")(descr "Símbolos del letrero"))
+)
