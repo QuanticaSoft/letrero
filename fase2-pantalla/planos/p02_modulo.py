@@ -1,13 +1,13 @@
 """P-02: módulo P20 de diseño propio. Mecánica, óptica e interfaz; el esquemático y la PCB son de la Fase 3."""
 import params as p
 from calc.optica_consumo import calcular as calcular_optica
-from planos.comun import PROYECTO, Lamina, Vista
+from planos.comun import PROYECTO, REVISION, Lamina, Vista
 
 ESCALA = 2
 MW, MH = p.MODULO_MM
 LED_SEPARACION = 8  # entre los 2 LED de un píxel, en vertical
 LED_OVALO = (4.2, 5.2)  # huella del LED ovalado de 5 mm visto de frente
-AGUJEROS = [(sx * (MW / 2 - 20), sy * (MH / 2 - 10)) for sx in (-1, 1) for sy in (-1, 1)]
+AGUJEROS = p.AGUJEROS_MODULO
 IDC = (20.3, 8.9)  # conector macho 2x10 de 2.54 mm con caja, medida exterior del 2x5
 BORNERA = (10.2, 8.0)
 
@@ -67,7 +67,7 @@ def _dorso(l: Lamina, ox, oy):
         v.rect_centro(-105 + i * 30, 35 if i % 2 else -35, 10, 6, "OCULTO")
     v.etiqueta((0, -MH / 2 + 22), (60, -MH / 2 - 18), "ENTRADA DE DATOS (IDC 2x5)")
     v.etiqueta((0, MH / 2 - 22), (60, MH / 2 + 15), "SALIDA AL MÓDULO DE ARRIBA (IDC 2x5)")
-    v.etiqueta((70, 0), (MW / 2 + 15, 25), f"+{p.TENSION_LED_V:g} V / GND (entrada y puente)")
+    v.etiqueta((70, 0), (MW / 2 + 15, 25), "+24 V / GND (entrada y puente al módulo de arriba)")
     v.etiqueta((105, 35), (MW / 2 + 15, -25), "8 drivers de corriente constante de 16 canales")
     l.titulo_vista(ox, oy + MH / 2 + 45, "VISTA POSTERIOR")
 
@@ -100,7 +100,7 @@ def _corte(l: Lamina, ox, oy):
 
 
 def lamina() -> Lamina:
-    l = Lamina("P-02", "Módulo LED P20", ESCALA, PROYECTO)
+    l = Lamina("P-02", "Módulo LED P20", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     o = calcular_optica()
     _frente(l, 115 * s, 205 * s)
@@ -110,10 +110,10 @@ def lamina() -> Lamina:
     l.tabla(285, 271, ["Dato", "Valor"], [
         ["Píxeles / LED", f"{p.MODULO_PX[0] * p.MODULO_PX[1]} / {p.MODULO_PX[0] * p.MODULO_PX[1] * p.LEDS_POR_PIXEL}"],
         ["Color", f"Ámbar AlInGaP, {p.LED_LONGITUD_ONDA_NM} nm"],
-        ["LED", "Ovalado de 5 mm (haz a definir, EN 12966)"],
+        ["LED", "Cree C5SMF-AJS ovalado de 5 mm"],
         ["Intensidad por píxel", f"{o['intensidad_pixel_cd']:.1f} cd"],
         ["Corriente por LED", f"{o['corriente_led_ma']:.1f} mA (máx. {p.LED_CORRIENTE_NOMINAL_MA} mA)"],
-        ["Alimentación", f"{p.TENSION_LED_V:g} V CC"],
+        ["Alimentación", f"24 V CC; buck a {p.TENSION_LED_V:g} V en el módulo"],
         ["Consumo al 100 %", f"{o['corriente_modulo_a']:.2f} A / {o['potencia_modulo_w']:.1f} W"],
         ["Fijación", "4 tornillos M4 inox. a los rieles"],
         ["Protección", "Barniz conformal en las dos caras"],
@@ -124,13 +124,13 @@ def lamina() -> Lamina:
             alto_fila=4.3, alto_texto=1.9)
     l.notas(285 * s, 158 * s, [
         "NOTAS",
-        "1. Cada módulo es un registro de desplazamiento de 128 bits:",
+        "1. Cada módulo es un registro de desplazamiento de 256 bits (128 con 2 LED):",
         "   el último bit de un módulo entra al siguiente de la columna.",
         "2. Cada módulo regenera CLK, LAT y OE con un buffer para que",
         "   la cadena de 7 módulos no degrade los flancos.",
-        "3. Los 2 LED de un píxel van en serie en un mismo canal:",
-        f"   {p.LEDS_POR_PIXEL} x {p.LED_VF_MAX:g} V + {p.CAIDA_DRIVER_V:g} V del driver "
-        f"= {o['tension_cadena_v']:.1f} V ≤ {p.TENSION_LED_V:g} V.",
+        f"3. Por píxel, {p.CADENAS_POR_PIXEL} cadenas de {p.LEDS_POR_CADENA} LED en serie, cada una en un canal:",
+        f"   {p.LEDS_POR_CADENA} x {p.LED_VF_MAX:g} V + {p.CAIDA_DRIVER_V:g} V del driver "
+        f"= {o['tension_cadena_v']:.1f} V ≤ {p.TENSION_LED_V:g} V. El prototipo monta 1 cadena.",
         "4. Componentes, esquemático y PCB: Fase 3. Esta lámina",
         "   fija la mecánica y la interfaz que la Fase 3 debe cumplir.",
         "5. Medidas de conectores y drivers: indicativas.",

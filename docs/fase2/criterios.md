@@ -7,11 +7,11 @@
 | Color | Ámbar monocromo (AlInGaP, ~590 nm) |
 | Paso | **P20**, un paso normalizado de la industria (P10, P16, P20, P25, P31.25) |
 | Matriz | 96 × 56 px = 42 módulos de 320 × 160 mm (16 × 8 px) en 6 columnas por 7 filas |
-| Píxel | 2 LED ovalados de 5 mm en serie: si uno falla abierto, el driver lo informa por la línea FALLA |
+| Píxel | **Rev. B:** 2 cadenas de 2 LED ovalados de 5 mm en serie (4 LED), cada cadena en su canal. El prototipo monta 1 cadena. Si un LED falla abierto, el driver lo detecta |
 | Módulos | Diseño propio. La Fase 2 fija mecánica, óptica e interfaz; la Fase 3 hace el esquemático y la PCB |
 | Frente | Ventana de policarbonato de 4 mm con UV, en un marco abisagrado arriba |
 | Gabinete | Aluminio 5052 de 2 mm, IP65, con la envolvente de 2200 × 1300 × 150 que fijó la Fase 1 |
-| Alimentación | 6 V por módulo: una fuente de 150 W (24 → 6 V) y una cadena de datos por columna |
+| Alimentación | **Rev. B:** bus de 24 V por columna y un buck de 24 → 6 V en cada módulo; una cadena de datos por columna |
 
 ## Normas y referencias
 
@@ -49,7 +49,18 @@ El MUTCD admite 8 caracteres por línea en los PCMS. La fuente urbana da 8 por l
 3. Los 8 pernos de los postes caen sobre los refuerzos verticales de ±600 mm. El patrón sale de `agujeros_bastidor_gabinete()` en `fase1-chata/params.py` y lo usan las dos fases.
 
 ## Pendientes
-- Comprar la EN 12966 y fijar las clases de luminancia, haz y contraste. Elegir el LED ovalado por su intensidad y su haz.
+- Comprar la EN 12966 y fijar las clases de luminancia, haz y contraste. El LED elegido en la Fase 3 es el Cree C5SMF-AJS (ovalado de 5 mm).
 - Validar la holgura con montantes: con una mirada oblicua de 15°, el montante de 8 × 25 mm podría sombrear la columna de píxeles del borde de cada módulo. Hay que verificarlo en el prototipo.
-- Elegir las fuentes de 150 W y el driver de corriente constante de 16 canales. Es parte de la Fase 3.
+- ~~Elegir las fuentes de 150 W y el driver de 16 canales~~: resuelto en la Fase 3 (rev. B).
 - Validar el balance térmico del gabinete a pleno sol en los llanos, a 45 °C.
+
+## Revisión B (por la Fase 3)
+
+| Cambio | Motivo |
+|---|---|
+| Intensidad del LED: de 3.0 cd supuesto a **1.52 cd** a 20 mA (mínimo del bin U0 del Cree C5SMF-AJS-CU0V) | Con el LED real, 2 LED por píxel no garantizan 12 000 cd/m². Hacen falta 4 (2 cadenas) |
+| **2 cadenas de 2 LED por píxel**; la PCB queda preparada para las 4 y el prototipo monta 2 | Decisión del usuario: "diseñar para 4, montar 2" |
+| Las 6 fuentes de 150 W pasan a ser **un buck LMR33630 por cada 128 canales en cada módulo**, alimentado por un bus de 24 V por columna | Evita 6 V con 70 A en cables largos; la caída en la columna es de 0.5 V a 24 V y no afecta |
+| Agujeros del módulo: de (±140, ±70) a **(±140, ±60)** | A ±70 mm chocaban con los LED de 4 por píxel de las filas 0 y 7 |
+| Rieles: de C 30x15x2 a **C 50x15x2** | Cubren la nueva fila de agujeros |
+| Peso: 79.7 kg (antes 81) | Sin fuentes; caja de fusibles de 1 kg y rieles más pesados |

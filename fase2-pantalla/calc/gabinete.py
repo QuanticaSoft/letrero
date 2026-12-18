@@ -1,7 +1,6 @@
 """Gabinete de aluminio: peso, ventana de policarbonato y montantes."""
 import params as p
 from calc import Verificacion, menor_o_igual
-from calc.optica_consumo import calcular as calcular_optica
 
 # Roark, placa rectangular simplemente apoyada con carga uniforme (nu = 0.3):
 # a/b -> (beta para la tensión, alfa para la flecha)
@@ -10,7 +9,6 @@ ROARK = [(1.0, 0.2874, 0.0444), (1.2, 0.3762, 0.0616), (1.4, 0.4530, 0.0770), (1
          (5.0, 0.7476, 0.1417), (1e9, 0.7500, 0.1421)]
 CF_PLACA = 1.2
 MARGEN_VENTANA = 10  # el vano de la ventana excede el área activa en 10 mm por lado
-RIEL_KG_M = 0.324  # perfil C de aluminio de 30x15x2
 REFUERZO_KG_M = (40 * 40 - 36 * 36) * 2.7e-6 * 1000  # tubo de aluminio de 40x40x2
 MARCO_VENTANA_KG_M = 0.31  # ángulo de aluminio de 30x30x2
 
@@ -46,20 +44,20 @@ def ventana() -> dict:
     }
 
 
-def pesos(fuentes: int, alto_oreja: float) -> dict[str, float]:
+def pesos(alto_oreja: float) -> dict[str, float]:
     al, ancho, alto, prof = p.ESPESOR_CHAPA_AL, p.GABINETE_ANCHO, p.GABINETE_ALTO, p.GABINETE_PROF
     vano = (p.AREA_ACTIVA[0] + 2 * MARGEN_VENTANA, p.AREA_ACTIVA[1] + 2 * MARGEN_VENTANA)
     return {
         "Módulos LED P20": p.MODULOS[0] * p.MODULOS[1] * p.MASA_MODULO_KG,
         "Chapa trasera de aluminio": ancho * alto * al * p.DENSIDAD_AL,
         "Laterales de aluminio": 2 * (ancho + alto) * prof * al * p.DENSIDAD_AL,
-        "Rieles de módulos": (p.MODULOS[1] + 1) * p.AREA_ACTIVA[0] / 1000 * RIEL_KG_M,
+        "Rieles de módulos": (p.MODULOS[1] + 1) * p.AREA_ACTIVA[0] / 1000 * p.RIEL["kg_m"],
         "Refuerzos traseros": len(p.REFUERZOS_X) * alto / 1000 * REFUERZO_KG_M,
         "Orejas de fijación": 2 * p.OREJA["ancho"] * alto_oreja * p.OREJA["espesor"] * p.DENSIDAD_AL,
         "Marco de la ventana": 2 * (ancho + alto) / 1000 * MARCO_VENTANA_KG_M,
         "Montantes de la ventana": (p.MODULOS[0] - 1) * vano[1] * p.MONTANTE_ANCHO * p.MONTANTE_PROF * p.DENSIDAD_AL,
         "Policarbonato": vano[0] * vano[1] * p.ESPESOR_POLICARBONATO * p.DENSIDAD_PC,
-        "Fuentes DC-DC": fuentes * p.MASA_FUENTE_KG,
+        "Distribución de 24 V": p.MASA_DISTRIBUCION_KG,
         "Controlador": p.MASA_CONTROLADOR_KG,
         "Cableado": p.MASA_CABLEADO_KG,
         "Herrajes y burletes": p.MASA_HERRAJES_KG,
@@ -67,9 +65,8 @@ def pesos(fuentes: int, alto_oreja: float) -> dict[str, float]:
 
 
 def calcular() -> dict:
-    optica = calcular_optica()
     from calc.acople_fase1 import alto_oreja  # importación tardía: acople_fase1 importa este módulo
-    desglose = pesos(optica["fuentes"], alto_oreja())
+    desglose = pesos(alto_oreja())
     return {"peso_kg": sum(desglose.values()), "desglose_peso": desglose, **ventana(),
             "borde_lateral_mm": p.BORDE_LATERAL, "borde_vertical_mm": p.BORDE_VERTICAL}
 

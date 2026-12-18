@@ -63,8 +63,16 @@ def test_legibilidad_a_mano():
 def test_brillo_por_pixel_a_mano():
     r = optica_consumo.calcular()
     assert r["intensidad_pixel_cd"] == pytest.approx(12_000 * 0.02**2 / 0.88)
-    assert r["leds_totales"] == 96 * 56 * 2
-    assert r["potencia_pico_w"] == pytest.approx(96 * 56 * 6 * r["corriente_led_ma"] / 1000 / 0.9)
+    assert r["leds_totales"] == 96 * 56 * 4
+    # 4 LED de 1.52 cd a 20 mA: cada uno aporta un cuarto de la intensidad del píxel
+    assert r["corriente_led_ma"] == pytest.approx(20 * (12_000 * 0.02**2 / 0.88 / 4) / 1.52)
+    assert r["potencia_pico_w"] == pytest.approx(96 * 56 * 2 * 6 * r["corriente_led_ma"] / 1000 / 0.9)
+
+
+def test_agujeros_del_modulo_fuera_de_las_filas_de_led():
+    for x, y in p.AGUJEROS_MODULO:
+        assert abs(y) == 60  # franja entre filas 0-1 y 6-7
+        assert abs(y) + 4 <= p.MODULO_MM[1] / 2 - 20 + p.RIEL["ancho"] / 2  # el riel cubre el agujero
 
 
 def test_roark_en_los_puntos_de_tabla():

@@ -5,8 +5,8 @@ Letrero de mensaje variable (VMS) con energía solar, montado en un remolque (ch
 | Fase | Contenido | Estado |
 |---|---|---|
 | 1 | Chata: estructura, mástil, giro, estabilizadores, cajón | ✅ Planos rev. B |
-| 2 | Pantalla LED ámbar P20: legibilidad, módulos, gabinete, mensajes | ✅ Planos rev. A |
-| 3 | Electrónica | Pendiente |
+| 2 | Pantalla LED ámbar P20: legibilidad, módulos, gabinete, mensajes | ✅ Planos rev. B |
+| 3 | Electrónica: módulo LED, controlador ESP32-S3 + 4G, sensores, KiCad | ✅ Esquemáticos, BOM, PCB del módulo colocada |
 | 4 | Energía (solar y baterías) | Pendiente |
 | 5 | Software | Pendiente |
 | 6 | Integración y pruebas | Pendiente |
@@ -52,7 +52,7 @@ cd fase2-pantalla
 ```
 
 El cálculo de acople corre las verificaciones de la Fase 1 con el peso real de la pantalla:
-`cd fase1-chata && ../.venv/bin/python -m calc.resumen --pantalla-kg 81`.
+`cd fase1-chata && ../.venv/bin/python -m calc.resumen --pantalla-kg 80`.
 
 ### Salidas (`fase2-pantalla/salida/`)
 - `planos/PLANOS_FASE2_PANTALLA.pdf`, y cada lámina en PDF y DXF.
@@ -67,3 +67,25 @@ El cálculo de acople corre las verificaciones de la Fase 1 con el peso real de 
 | P-03 | Distribución de datos y energía por columna, dirección de píxeles |
 
 Los criterios y las normas usadas están en [docs/fase2/criterios.md](docs/fase2/criterios.md).
+
+## Fase 3: electrónica
+Los parámetros están en `fase3-electronica/params.py`, que también lee la Fase 2. Los circuitos se describen en Python con [SKiDL](https://github.com/devbisme/skidl) y se exportan a KiCad 10.
+
+```bash
+brew install --cask kicad              # KiCad 10 (una vez)
+cd fase3-electronica
+../.venv/bin/python build.py           # cálculos, memoria, KiCad (netlist, esquemático, ERC, BOM, PCB, DRC), láminas
+../.venv/bin/python build.py --sin-kicad
+../.venv/bin/python -m pytest
+```
+
+Si KiCad no está en `/Applications`, se puede indicar con `KICAD_APP=/ruta/KiCad.app`.
+
+### Salidas (`fase3-electronica/salida/`)
+- `kicad/modulo`, `kicad/controlador`, `kicad/sensor_luz`: esquemático (`.kicad_sch`), netlist y conectividad. El módulo trae además `modulo.kicad_pcb` con el contorno, los agujeros y todas las piezas colocadas; falta rutear.
+- `kicad/letrero.kicad_sym`: símbolos propios (TLC5927, A7670SA y OPT3001).
+- `bom/BOM_*.csv`: listas de materiales en el formato de JLCPCB, con código LCSC y estado (`verificado`, `confirmar` o `elegir`). El módulo tiene dos BOM: `2LED` para el prototipo y `4LED` para el diseño completo.
+- `planos/PLANOS_FASE3_ELECTRONICA.pdf`: láminas E-01 (bloques) y E-02 (cableado).
+- `docs/fase3/memoria-calculo.md`: resultados y verificaciones.
+
+Los criterios, las fuentes y los pendientes están en [docs/fase3/criterios.md](docs/fase3/criterios.md).

@@ -18,7 +18,15 @@ MODULOS = (6, 7)  # columnas, filas de módulos
 MATRIZ = (MODULOS[0] * MODULO_PX[0], MODULOS[1] * MODULO_PX[1])  # 96 x 56 px
 AREA_ACTIVA = (MODULOS[0] * MODULO_MM[0], MODULOS[1] * MODULO_MM[1])
 PIXELES = MATRIZ[0] * MATRIZ[1]
-LEDS_POR_PIXEL = 2  # redundancia: si falla un LED, el píxel sigue encendido a media intensidad
+# Rev. B (Fase 3): la PCB lleva 2 cadenas de 2 LED en serie por píxel, cada una en su canal del driver.
+# Con el LED real (Cree C5SMF-AJS) hacen falta las 4 para garantizar el brillo objetivo; el
+# prototipo monta solo la cadena A (ver fase3-electronica, variante "2 LED").
+CADENAS_POR_PIXEL = 2
+LEDS_POR_CADENA = 2
+LEDS_POR_PIXEL = CADENAS_POR_PIXEL * LEDS_POR_CADENA
+# 4 agujeros M4 por módulo, en la franja libre entre las filas 0-1 y 6-7 (rev. B). En (±140, ±70) el
+# tornillo pisaba los LED del racimo de 4 de la Fase 3.
+AGUJEROS_MODULO = [(sx * (MODULO_MM[0] / 2 - 20), sy * (MODULO_MM[1] / 2 - 20)) for sx in (-1, 1) for sy in (-1, 1)]
 
 # --- Norma de altura de letra (MUTCD, a falta de norma boliviana para VMS) ---
 LETRA_MIN_URBANA_MM = 305  # 12", vías de menos de 72 km/h
@@ -41,14 +49,17 @@ FUENTE_CARRETERA = {"nombre": "carretera", "filas": 23, "columnas": 14, "trazo":
 LUMINANCIA_OBJETIVO_CD_M2 = 12_000
 TRANSMISION_POLICARBONATO = 0.88
 LED_LONGITUD_ONDA_NM = 590
-LED_INTENSIDAD_NOMINAL_CD = 3.0  # LED ovalado de 5 mm AlInGaP ámbar a la corriente nominal (Fase 3 elige la referencia)
+LED_INTENSIDAD_NOMINAL_CD = 1.52  # mínimo garantizado del Cree C5SMF-AJS-CU0V a 20 mA (hoja CLD-CT1112.002)
 LED_CORRIENTE_NOMINAL_MA = 20
 LED_VF = 2.1
-LED_VF_MAX = 2.5
+LED_VF_MAX = 2.6
 CAIDA_DRIVER_V = 0.6  # tensión mínima del sumidero de corriente constante
-# 2 x Vf máx + caída del driver = 5.6 V: con 5 V los LED de Vf alto quedarían apagados o tenues
+# 2 x Vf máx + caída del driver = 5.8 V. Rev. B: los 6 V los genera un buck en cada módulo a partir
+# del bus de 24 V de su columna (antes, una fuente de 150 W por columna).
 TENSION_LED_V = 6.0
-EFICIENCIA_CONVERTIDOR = 0.90  # DC-DC de 24 V de batería a 6 V
+EFICIENCIA_CONVERTIDOR = 0.90  # buck LMR33630 de 24 V a 6 V en el módulo
+BUCK_MODULO_A = 3.0  # un buck por cadena del píxel (128 canales)
+MARGEN_BUCK = 0.95
 # Niveles de atenuación según la fotocelda: (nombre, horas/día, fracción del brillo máximo)
 PERFIL_BRILLO = [
     ("Día soleado", 6.0, 1.00),
@@ -59,6 +70,9 @@ PERFIL_BRILLO = [
 CONSUMO_CONTROL_W = 8.0  # controlador, módem 4G, GPS y sensores, permanente (la Fase 3 lo afina)
 
 # --- Gabinete -----------------------------------------------------------------
+# Riel centrado en cada unión de filas de módulos: el ala de 50 mm cubre los agujeros de los
+# dos módulos vecinos, a 20 mm de la unión. Aluminio, (50 + 2 x 13) x 2 mm = 152 mm².
+RIEL = {"nombre": "Riel C 50x15x2", "ancho": 50, "kg_m": 0.41}
 BORDE_LATERAL = (GABINETE_ANCHO - AREA_ACTIVA[0]) / 2
 BORDE_VERTICAL = (GABINETE_ALTO - AREA_ACTIVA[1]) / 2
 ESPESOR_POLICARBONATO = 4.0
@@ -66,7 +80,7 @@ ESPESOR_POLICARBONATO = 4.0
 APILADO = [
     ("Chapa trasera de aluminio", 2.0),
     ("Refuerzo vertical 40x40x2", 40.0),
-    ("Riel C 30x15x2", 15.0),
+    (RIEL["nombre"], 15.0),
     ("Bandeja trasera del módulo (drivers)", 25.0),
     ("PCB FR4", 1.6),
     ("LED ovalado de 5 mm", 9.0),
@@ -87,7 +101,7 @@ ESPESOR_CHAPA_AL = 2.0
 DENSIDAD_AL = 2.7e-6  # kg/mm³
 DENSIDAD_PC = 1.2e-6
 MASA_MODULO_KG = 0.50  # PCB FR4 de 1.6 mm, 256 LED, máscara con viseras y tornillería
-MASA_FUENTE_KG = 0.6
+MASA_DISTRIBUCION_KG = 1.0  # caja de fusibles del bus de 24 V, una salida por columna
 MASA_CONTROLADOR_KG = 1.5
 MASA_CABLEADO_KG = 4.0
 MASA_HERRAJES_KG = 4.0  # bisagras, amortiguadores a gas, cerraduras, burletes
@@ -100,10 +114,8 @@ M10_AS_MM2 = 58.0
 FU_PERNO_8_8 = 800
 
 
-MARGEN_FUENTES = 1.15  # las fuentes no deben trabajar a plena carga continua en el gabinete caliente
-# Una fuente y una cadena de datos por columna de 7 módulos: si falla una, el resto de la pantalla sigue
-POTENCIA_FUENTE_W = 150
-FUENTES = MODULOS[0]
+# Un bus de 24 V con fusible y una cadena de datos por columna de 7 módulos: si falla una, el resto sigue
+COLUMNAS_BUS = MODULOS[0]
 CADENAS_DATOS = MODULOS[0]
 
 

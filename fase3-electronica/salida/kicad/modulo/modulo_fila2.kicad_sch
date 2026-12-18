@@ -1,0 +1,4467 @@
+(kicad_sch
+  (version 20250114)
+  (generator "schematizer")
+  (generator_version "0.3.0")
+  (uuid 39459299-3910-5bbf-925c-f9b42d9564a3)
+  (paper "A4")
+  (title_block
+    (title "Módulo LED 320 x 160 (16 x 8 px) - fila2")
+    (date "2026-12-18")
+    (company "")
+    (comment 1 "Generated with SKiDL")
+    (comment 2 "")
+    (comment 3 "")
+    (comment 4 ""))
+  (lib_symbols
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "C"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "C"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:LED"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "D"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "LED"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Light emitting diode"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "LED_0_1"
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "LED_1_1"
+        (polyline
+          (pts
+            (xy -3.048 -0.762)
+            (xy -4.572 -2.286)
+            (xy -3.81 -2.286)
+            (xy -4.572 -2.286)
+            (xy -4.572 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.778 -0.762)
+            (xy -3.302 -2.286)
+            (xy -2.54 -2.286)
+            (xy -3.302 -2.286)
+            (xy -3.302 -1.524))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 0)
+            (xy 1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -1.27 -1.27)
+            (xy -1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 -1.27)
+            (xy 1.27 1.27)
+            (xy -1.27 0)
+            (xy 1.27 -1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "~"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "letrero:TLC5927"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 2.032 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "TLC5927"
+        (at 0 0 90)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlc5927.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "TLC5927 (biblioteca del proyecto letrero)"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "TLC5927_0_1"
+        (rectangle
+          (start -12.7 21.59)
+          (end 12.7 -21.59)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "TLC5927_1_1"
+        (rectangle
+          (start -12.7 21.59)
+          (end 12.7 -21.59)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (pin power_in line
+          (at -15.24 19.05 0)
+          (length 2.54)
+          (name "VDD"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "24"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -15.24 16.51 0)
+          (length 2.54)
+          (name "SDI"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -15.24 13.97 0)
+          (length 2.54)
+          (name "CLK"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -15.24 11.43 0)
+          (length 2.54)
+          (name "LE"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "4"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin input line
+          (at -15.24 8.89 0)
+          (length 2.54)
+          (name "~{OE}"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "21"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -15.24 6.35 0)
+          (length 2.54)
+          (name "R-EXT"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "23"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin output line
+          (at -15.24 3.81 0)
+          (length 2.54)
+          (name "SDO"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "22"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin power_in line
+          (at -15.24 1.27 0)
+          (length 2.54)
+          (name "GND"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 19.05 180)
+          (length 2.54)
+          (name "OUT0"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "5"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 16.51 180)
+          (length 2.54)
+          (name "OUT1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "6"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 13.97 180)
+          (length 2.54)
+          (name "OUT2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "7"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 11.43 180)
+          (length 2.54)
+          (name "OUT3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "8"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 8.89 180)
+          (length 2.54)
+          (name "OUT4"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "9"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 6.35 180)
+          (length 2.54)
+          (name "OUT5"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "10"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 3.81 180)
+          (length 2.54)
+          (name "OUT6"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "11"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 1.27 180)
+          (length 2.54)
+          (name "OUT7"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "12"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -1.27 180)
+          (length 2.54)
+          (name "OUT8"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "13"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -3.81 180)
+          (length 2.54)
+          (name "OUT9"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "14"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -6.35 180)
+          (length 2.54)
+          (name "OUT10"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "15"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -8.89 180)
+          (length 2.54)
+          (name "OUT11"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "16"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -11.43 180)
+          (length 2.54)
+          (name "OUT12"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "17"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -13.97 180)
+          (length 2.54)
+          (name "OUT13"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "18"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -16.51 180)
+          (length 2.54)
+          (name "OUT14"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "19"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin open_collector line
+          (at 15.24 -19.05 180)
+          (length 2.54)
+          (name "OUT15"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "20"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:GND"
+      (power)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "#PWR"
+        (at 0 -6.35 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Value" "GND"
+        (at 0 -3.81 0)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (property "ki_keywords" "global power"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (hide yes)))
+      (symbol "GND_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 -1.27)
+            (xy 1.27 -1.27)
+            (xy 0 -2.54)
+            (xy -1.27 -1.27)
+            (xy 0 -1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "GND_1_1"
+        (pin power_in line
+          (at 0 0 270)
+          (length 0)
+          (name "~"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (symbol
+    (lib_id "letrero:TLC5927")
+    (at 46.99 52.07 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 20956b35-1ec8-588a-b065-abee5bfc8d23)
+    (property "Reference" "U107"
+      (at 46.99 48.95 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "TLC5927IDBQR"
+      (at 46.99 55.19 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm"
+      (at 46.99 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tlc5927.pdf"
+      (at 46.99 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "TLC5927 (biblioteca del proyecto letrero)"
+      (at 46.99 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "TLC5927IDBQR"
+      (at 46.99 57.15 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C181418"
+      (at 46.99 58.42 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "verificado"
+      (at 46.99 59.69 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "24"
+      (uuid 99d60836-a8ac-5c20-8b37-7e01eaab7d4c))
+    (pin "2"
+      (uuid f43dce41-7ea6-57b2-8625-a08b5d66b7f2))
+    (pin "3"
+      (uuid b1a2dd4f-fd2c-5392-b1f2-76c67d02a115))
+    (pin "4"
+      (uuid 24d74445-b3de-5275-8d12-ea7cda771da5))
+    (pin "21"
+      (uuid 7e4bd2a1-d81a-5666-93d7-302af5f5b1a0))
+    (pin "23"
+      (uuid cb3d32dd-f855-5081-939f-8744c534ea78))
+    (pin "22"
+      (uuid 8e274c77-45dc-5411-b3a6-bb715582848d))
+    (pin "1"
+      (uuid 1bcb72d3-a499-541d-8f4a-59fe07890d57))
+    (pin "5"
+      (uuid 9991c182-6edd-5047-9cb2-67dd3ef2c78b))
+    (pin "6"
+      (uuid 97c1eac8-ae97-5b13-aae8-4a97b9b7395b))
+    (pin "7"
+      (uuid d89d7060-4416-54c9-84df-bf26868cdabc))
+    (pin "8"
+      (uuid 5f3eaafc-8f23-5f59-8365-6883ce9b4455))
+    (pin "9"
+      (uuid 796d9d6f-b2ce-54dd-82a2-133544550d47))
+    (pin "10"
+      (uuid 49a0e79f-99a8-5029-b415-7a372858d991))
+    (pin "11"
+      (uuid 646baeab-b774-5f03-8f59-33bd20694800))
+    (pin "12"
+      (uuid 444683f9-7fbe-591e-9e31-b1312e7cbcd2))
+    (pin "13"
+      (uuid 21c7e529-2eca-5e00-a9da-f5175c11f1ae))
+    (pin "14"
+      (uuid 01fc5212-b196-5e9f-88dc-c4e1a2ac425e))
+    (pin "15"
+      (uuid d74ba8ba-4779-5119-9363-5f805414c82d))
+    (pin "16"
+      (uuid 7f9eb0e4-e1dc-5ee5-8684-654a031b074d))
+    (pin "17"
+      (uuid def0fe7d-3b96-5075-a457-894d24f317b9))
+    (pin "18"
+      (uuid 7affffe3-991a-5523-addc-dc9b912da20d))
+    (pin "19"
+      (uuid 025c5bab-6b6c-5d58-a277-a7ad92facb61))
+    (pin "20"
+      (uuid d4cfd807-e489-5c90-aa61-0a66391503b0))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "U107")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 33.02)
+      (xy 29.21 33.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 8b479f3a-41e3-5341-a513-53212370156d))
+  (global_label "+3V3_A"
+    (shape bidirectional)
+    (at 29.21 33.02 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 2f4a6ed7-dee7-5dd1-b0e5-f5d7860da887))
+  (wire
+    (pts
+      (xy 31.75 35.56)
+      (xy 29.21 35.56))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ae9254cf-05dd-5a5f-9c97-b4b50e528b51))
+  (global_label "SDO_A7"
+    (shape bidirectional)
+    (at 29.21 35.56 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid f6af515f-96ec-5316-be92-e41e3a09039b))
+  (wire
+    (pts
+      (xy 31.75 38.1)
+      (xy 29.21 38.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c105718f-2710-504c-b4db-ae4e8b670ce7))
+  (global_label "CLK_L"
+    (shape bidirectional)
+    (at 29.21 38.1 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid c645ee5e-8d2c-55e4-9fa0-07971021b6e0))
+  (wire
+    (pts
+      (xy 31.75 40.64)
+      (xy 29.21 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 76515fb5-3880-5466-bc5c-a0e95f6c6c25))
+  (global_label "LAT_L"
+    (shape bidirectional)
+    (at 29.21 40.64 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 6dd5a152-ccfd-5d70-9718-436b79fe3916))
+  (wire
+    (pts
+      (xy 31.75 43.18)
+      (xy 29.21 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 83d22238-647d-5176-b814-2b52922e4c7a))
+  (global_label "OE_L"
+    (shape bidirectional)
+    (at 29.21 43.18 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid 9276498c-88da-50be-8b72-ed0259b1c7d8))
+  (wire
+    (pts
+      (xy 31.75 45.72)
+      (xy 29.21 45.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b81feb92-df7d-54bf-81b7-be88ea93f231))
+  (label "REXT_A6"
+    (at 29.21 45.72 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 71fb9d35-b98d-5bb3-bef1-640399435f28))
+  (wire
+    (pts
+      (xy 31.75 48.26)
+      (xy 29.21 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 7ff3431f-58e5-5a99-8d3a-1ba8ed63a6fb))
+  (global_label "SDO_A6"
+    (shape bidirectional)
+    (at 29.21 48.26 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right))
+    (uuid b9f84cc0-43b2-5743-8472-026042e0eb59))
+  (wire
+    (pts
+      (xy 31.75 50.8)
+      (xy 29.21 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 4340965e-1ead-55d3-a469-a6c9f75d771e))
+  (symbol
+    (lib_id "power:GND")
+    (at 29.21 50.8 270)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 0ef9917b-4d8d-5d73-a42d-72849fdd8b88)
+    (property "Reference" "#PWR045"
+      (at 29.21 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 25.4 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (justify right)))
+    (property "Footprint" ""
+      (at 29.21 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 29.21 50.8 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 260fbaea-5598-56d5-ade8-da6b7d66f6a9))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "#PWR045")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 62.23 33.02)
+      (xy 64.77 33.02))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 204c76c5-794a-5f55-b0df-216f9805539a))
+  (label "OUT_A6_0"
+    (at 64.77 33.02 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 7a847887-f511-5970-b969-53594edeeb54))
+  (wire
+    (pts
+      (xy 62.23 35.56)
+      (xy 64.77 35.56))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3f0c7d2a-09cf-5156-a4e7-26df0c46942c))
+  (label "OUT_A6_1"
+    (at 64.77 35.56 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 7b0fb055-fd61-5722-8cdb-a8a1a5e93216))
+  (wire
+    (pts
+      (xy 62.23 38.1)
+      (xy 64.77 38.1))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 282f4dff-e609-5766-89a9-91069f087f6d))
+  (label "OUT_A6_2"
+    (at 64.77 38.1 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid c889d2f8-4712-542c-9c67-48b8cdbc3bba))
+  (wire
+    (pts
+      (xy 62.23 40.64)
+      (xy 64.77 40.64))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 313e8de7-e600-5949-be25-895d1e7457e2))
+  (label "OUT_A6_3"
+    (at 64.77 40.64 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 28e9e8d7-0eee-542f-82ea-d00018fd69f0))
+  (wire
+    (pts
+      (xy 62.23 43.18)
+      (xy 64.77 43.18))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 18fc3264-c50d-59bc-b5ce-5e54dbd8b2e6))
+  (label "OUT_A6_4"
+    (at 64.77 43.18 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid c9c284cf-f6a2-538f-a1cd-450fc6209f50))
+  (wire
+    (pts
+      (xy 62.23 45.72)
+      (xy 64.77 45.72))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a1418025-6023-596b-91d6-78d5b37599eb))
+  (label "OUT_A6_5"
+    (at 64.77 45.72 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid b2a7be12-7528-5cfb-9b1a-5ef1c294220a))
+  (wire
+    (pts
+      (xy 62.23 48.26)
+      (xy 64.77 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 65b002d1-ab16-511f-b084-2219760b01db))
+  (label "OUT_A6_6"
+    (at 64.77 48.26 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 5885d1c6-e1d0-5aad-ba1f-8898313bd406))
+  (wire
+    (pts
+      (xy 62.23 50.8)
+      (xy 64.77 50.8))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 68dfa10d-e6cb-5353-aa48-7e2c79faf6ce))
+  (label "OUT_A6_7"
+    (at 64.77 50.8 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 5722cdc8-0242-5c59-96a4-2119f936d170))
+  (wire
+    (pts
+      (xy 62.23 53.34)
+      (xy 64.77 53.34))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid eaea6a9d-1860-55e2-ba7c-e388276277b7))
+  (label "OUT_A6_8"
+    (at 64.77 53.34 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 66ac403a-9a81-5013-9cda-1f8a7093a193))
+  (wire
+    (pts
+      (xy 62.23 55.88)
+      (xy 64.77 55.88))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3e705d82-e077-5be1-a9af-f26397e9115d))
+  (label "OUT_A6_9"
+    (at 64.77 55.88 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 03e37bb8-6cda-5c66-97a0-e31fb009f8b4))
+  (wire
+    (pts
+      (xy 62.23 58.42)
+      (xy 64.77 58.42))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c9c296db-30b8-5155-a26b-0b5af70a82bf))
+  (label "OUT_A6_10"
+    (at 64.77 58.42 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 758821f1-2e3c-54c2-bad2-fd536bc56194))
+  (wire
+    (pts
+      (xy 62.23 60.96)
+      (xy 64.77 60.96))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 217b19db-7777-51e0-8ecb-f9f7130e3cd7))
+  (label "OUT_A6_11"
+    (at 64.77 60.96 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 54aa818d-ead9-5457-b504-d8f10531c641))
+  (wire
+    (pts
+      (xy 62.23 63.5)
+      (xy 64.77 63.5))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c5871092-7374-5874-9322-09d08e6553f5))
+  (label "OUT_A6_12"
+    (at 64.77 63.5 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 58155e95-40de-525b-9094-d8b717b5ed59))
+  (wire
+    (pts
+      (xy 62.23 66.04)
+      (xy 64.77 66.04))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 97311b8c-3713-5bc9-a2d6-d883749ae729))
+  (label "OUT_A6_13"
+    (at 64.77 66.04 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 99ada908-4771-563b-a026-5122d215e31c))
+  (wire
+    (pts
+      (xy 62.23 68.58)
+      (xy 64.77 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 6b95f0e8-d880-5823-b572-30ad1457848b))
+  (label "OUT_A6_14"
+    (at 64.77 68.58 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 3eb1d570-e0af-5efd-b053-35f27a076238))
+  (wire
+    (pts
+      (xy 62.23 71.12)
+      (xy 64.77 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ae279bd7-3189-50c0-a748-e70ead3f4ea3))
+  (label "OUT_A6_15"
+    (at 64.77 71.12 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid d39e55d2-3204-5f0d-b0f1-42a2b22cae77))
+  (symbol
+    (lib_id "Device:C")
+    (at 80.01 41.91 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 4bb248c4-ee21-508a-ac28-0ec98f64f9fe)
+    (property "Reference" "C23"
+      (at 80.01 38.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "100nF"
+      (at 80.01 45.03 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+      (at 80.01 41.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 80.01 41.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Unpolarized capacitor"
+      (at 80.01 41.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "LCSC" "C14663"
+      (at 80.01 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "confirmar"
+      (at 80.01 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U107"
+      (at 80.01 49.529999999999994 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9ffb65c7-0f29-5749-8e5b-cd1d3aaf988c))
+    (pin "2"
+      (uuid 1c442d91-7638-5660-b113-fc9708fbced3))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "C23")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 80.01 38.1)
+      (xy 80.01 35.56))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d85505cf-ddd5-5e56-a7fd-d9ef2a89e2c5))
+  (global_label "+3V3_A"
+    (shape bidirectional)
+    (at 80.01 35.56 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid d410f162-8b8a-53ba-89a0-1190eab5c7aa))
+  (wire
+    (pts
+      (xy 80.01 45.72)
+      (xy 80.01 48.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5417d32e-3f86-5296-9ceb-3cacc2ba6917))
+  (symbol
+    (lib_id "power:GND")
+    (at 80.01 48.26 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 7b0bf969-b6f3-552d-b014-266be03f803c)
+    (property "Reference" "#PWR046"
+      (at 80.01 46.989999999999995 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 80.01 52.07 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 80.01 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 80.01 48.26 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 23cf3d79-0cd8-5944-919f-2a08f0c325dc))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "#PWR046")
+          (unit 1)))))
+  (symbol
+    (lib_id "Device:LED")
+    (at 100.33 31.75 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 98e37e78-e2b3-57d5-8a1d-7f157b04c590)
+    (property "Reference" "D16001"
+      (at 100.33 28.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 100.33 34.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 100.33 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 100.33 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 100.33 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 100.33 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 100.33 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d45f208f-d996-572b-9bba-9277284f27f2))
+    (pin "2"
+      (uuid d5da64b5-1e9a-59eb-85d2-1906d29d1c0e))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16001")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 96.52 31.75)
+      (xy 93.98 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 334b3d81-290b-552b-a849-a1887c5439c4))
+  (label "M_A6_0"
+    (at 93.98 31.75 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 4b5e1b9a-14fb-5908-9193-8dcf5038f6bb))
+  (wire
+    (pts
+      (xy 104.14 31.75)
+      (xy 106.68 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 1bec0bf4-f9f0-5246-a4d3-b019c09a68d1))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 106.68 31.75 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 647ca04a-1adf-5638-a410-e08e36c4924c))
+  (symbol
+    (lib_id "Device:LED")
+    (at 130.81 31.75 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 5a5706a2-cb62-5037-90f0-fc41b6f2662b)
+    (property "Reference" "D16002"
+      (at 130.81 28.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 130.81 34.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 130.81 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 130.81 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 130.81 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 130.81 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 130.81 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d47891bd-759d-5fd0-a287-987ad76ba631))
+    (pin "2"
+      (uuid 45da2616-4214-5bef-aea6-83c0aed3d869))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16002")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 127 31.75)
+      (xy 124.46 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 1810d86a-3498-54e4-b179-d10ac7e1779a))
+  (label "OUT_A6_0"
+    (at 124.46 31.75 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid db9798ae-7861-5b00-944a-4666a1243c14))
+  (wire
+    (pts
+      (xy 134.62 31.75)
+      (xy 137.16 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c05b40cb-38a0-5d80-935b-48450e2b004f))
+  (label "M_A6_0"
+    (at 137.16 31.75 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid a4e8c97e-8fd1-59d8-94fe-f719d54b2047))
+  (symbol
+    (lib_id "Device:LED")
+    (at 160.02 31.75 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid addb3ea8-5377-5bc4-b7c3-f042f48e9980)
+    (property "Reference" "D16011"
+      (at 160.02 28.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 160.02 34.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 160.02 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 160.02 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 160.02 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 160.02 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 160.02 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 7bf9c911-e682-5481-af66-5d9590b75886))
+    (pin "2"
+      (uuid 07622e9f-1332-5521-9a64-2096386cb45f))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16011")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 156.21 31.75)
+      (xy 153.67 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 1f57c2f2-5833-54bc-866e-c9465774f435))
+  (label "M_A6_1"
+    (at 153.67 31.75 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 88346138-3010-5194-8105-90d8e4113acc))
+  (wire
+    (pts
+      (xy 163.83 31.75)
+      (xy 166.37 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 814c62ec-faa2-5eee-9f59-b3c635938042))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 166.37 31.75 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid fc3c7e00-25d6-55d6-80bd-58fe4dfcbdc8))
+  (symbol
+    (lib_id "Device:LED")
+    (at 191.77 31.75 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid fcb0e231-876e-5432-979f-bf7a553caa67)
+    (property "Reference" "D16012"
+      (at 191.77 28.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 191.77 34.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 191.77 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 191.77 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 191.77 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 191.77 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 191.77 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a431fa1d-8897-57ab-bcdd-92bf89bfcb41))
+    (pin "2"
+      (uuid 87f56695-c356-5d71-9933-acc2cb38d29a))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16012")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 187.96 31.75)
+      (xy 185.42 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid e493e7b4-8d2a-5319-8d67-6b444192a7e9))
+  (label "OUT_A6_1"
+    (at 185.42 31.75 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid c5c96785-f692-5ba0-a426-6c64e90ed0d0))
+  (wire
+    (pts
+      (xy 195.58 31.75)
+      (xy 198.12 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3cdad7fb-8916-590b-bd8b-afd6cc6dae42))
+  (label "M_A6_1"
+    (at 198.12 31.75 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid f66b65d6-87fb-568e-9913-e6903848ee01))
+  (symbol
+    (lib_id "Device:LED")
+    (at 220.98 31.75 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 2bd23b60-8fa0-58d1-9717-f6f85d6912cb)
+    (property "Reference" "D16021"
+      (at 220.98 28.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 220.98 34.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 220.98 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 220.98 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 220.98 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 220.98 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 220.98 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a41aeec2-bfee-5379-b9c6-ccb080295211))
+    (pin "2"
+      (uuid 1a3f5df1-89b6-55fe-ad49-a602a51a7c45))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16021")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 217.17 31.75)
+      (xy 214.63 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid e8254f4a-64fa-5176-8225-a56961aef822))
+  (label "M_A6_2"
+    (at 214.63 31.75 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 0d8dd570-e533-5a81-aaac-8a4e6ada4cb9))
+  (wire
+    (pts
+      (xy 224.79 31.75)
+      (xy 227.33 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 231f88cc-b202-575c-a567-16c0f8bd591a))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 227.33 31.75 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid a607d6bc-f4bd-51a2-ac4c-64a68f8a81df))
+  (symbol
+    (lib_id "Device:LED")
+    (at 251.46 31.75 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid c2768b69-d631-515b-87db-170f39d4dd85)
+    (property "Reference" "D16022"
+      (at 251.46 28.63 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 251.46 34.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 251.46 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 251.46 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 251.46 31.75 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 251.46 36.83 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 251.46 38.1 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 0d7e61ae-3c8c-5df3-b47a-3354e4b28c81))
+    (pin "2"
+      (uuid abf3a1d0-32b6-5307-baa7-ba56d6e62da5))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16022")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 247.65 31.75)
+      (xy 245.11 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b646535a-efac-565d-a4e5-38c1c598cd13))
+  (label "OUT_A6_2"
+    (at 245.11 31.75 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 70130a71-9333-5353-9b0f-5ac1f399b3d3))
+  (wire
+    (pts
+      (xy 255.27 31.75)
+      (xy 257.81 31.75))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 82614263-73a9-5263-bbd3-21ced0d3195d))
+  (label "M_A6_2"
+    (at 257.81 31.75 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid f6acff09-c6a9-5098-97c3-e187292aa13b))
+  (symbol
+    (lib_id "Device:LED")
+    (at 35.56 85.09 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid c5909f04-91fb-56cd-81d3-2e1d9df86ad6)
+    (property "Reference" "D16031"
+      (at 35.56 81.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 35.56 88.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 35.56 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 35.56 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 35.56 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 35.56 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 35.56 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a950f990-b467-5983-8175-7268b5e9f247))
+    (pin "2"
+      (uuid 115f6b90-83fa-5517-939a-93f738e696d8))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16031")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 85.09)
+      (xy 29.21 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 24ccab21-9474-5ca0-822e-efca3f044449))
+  (label "M_A6_3"
+    (at 29.21 85.09 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 42d95de5-e734-5a25-8f1f-640b03d399c6))
+  (wire
+    (pts
+      (xy 39.37 85.09)
+      (xy 41.91 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0065f786-11ae-551a-a583-9aa01828aeb0))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 41.91 85.09 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid a0f78e26-d920-5398-b280-afc4befa99c3))
+  (symbol
+    (lib_id "Device:LED")
+    (at 66.04 85.09 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid a7f4b505-c5ff-5626-ac28-a0735dad0148)
+    (property "Reference" "D16032"
+      (at 66.04 81.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 66.04 88.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 66.04 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 66.04 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 66.04 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 66.04 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 66.04 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c379bd55-0895-52d1-91c3-cecfc7110b34))
+    (pin "2"
+      (uuid 1b55b711-0ae5-5666-8d66-49630851c23f))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16032")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 62.23 85.09)
+      (xy 59.69 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 6234c158-317b-50b8-b560-17fb5f4a9a6e))
+  (label "OUT_A6_3"
+    (at 59.69 85.09 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 581d49ca-ad92-5096-ad31-b060b1d90e03))
+  (wire
+    (pts
+      (xy 69.85 85.09)
+      (xy 72.39 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0caf1ba6-f517-54da-9e33-af9e086aa20e))
+  (label "M_A6_3"
+    (at 72.39 85.09 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid e048c60d-5165-5a05-8fd7-6d13ea67f400))
+  (symbol
+    (lib_id "Device:LED")
+    (at 95.25 85.09 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 9b2a99cc-c4a4-5122-b8fa-ae4ef823c706)
+    (property "Reference" "D16041"
+      (at 95.25 81.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 95.25 88.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 95.25 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 95.25 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 95.25 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 95.25 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 95.25 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid b90f3f09-c899-578e-970e-8be7ecf846ed))
+    (pin "2"
+      (uuid 78f5e404-845d-57d3-8390-2cb1ae43107b))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16041")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 91.44 85.09)
+      (xy 88.9 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2d98dec2-8fd0-5b45-9fa4-7c17156d945a))
+  (label "M_A6_4"
+    (at 88.9 85.09 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid b6ff4ed4-5295-527f-b75a-82c22c45a4cd))
+  (wire
+    (pts
+      (xy 99.06 85.09)
+      (xy 101.6 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a5b82463-baa1-58b0-be78-edddd3a874a7))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 101.6 85.09 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 30522d23-b042-5a05-9637-dee66d2d017d))
+  (symbol
+    (lib_id "Device:LED")
+    (at 125.73 85.09 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 568e243a-5d79-5de1-8307-8efee2b60f8c)
+    (property "Reference" "D16042"
+      (at 125.73 81.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 125.73 88.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 125.73 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 125.73 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 125.73 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 125.73 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 125.73 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f06c28f6-d415-5213-9c40-ccf337f89d0d))
+    (pin "2"
+      (uuid 6c1395e4-0a53-5f81-aa62-a230f37fae27))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16042")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 121.92 85.09)
+      (xy 119.38 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid bed8af3f-3b98-50af-a408-0e37eb41db4c))
+  (label "OUT_A6_4"
+    (at 119.38 85.09 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 8908a3aa-f07e-5639-bff6-e54ab959199e))
+  (wire
+    (pts
+      (xy 129.54 85.09)
+      (xy 132.08 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a07429f4-2393-5b32-afea-cf130f819238))
+  (label "M_A6_4"
+    (at 132.08 85.09 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 2d0956a3-cb2d-5f88-98fb-c51a2df5479e))
+  (symbol
+    (lib_id "Device:LED")
+    (at 156.21 85.09 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 9026d873-8527-5a78-b3d4-a1f061d1a859)
+    (property "Reference" "D16051"
+      (at 156.21 81.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 156.21 88.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 156.21 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 156.21 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 156.21 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 156.21 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 156.21 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 56d1b307-3382-5feb-8488-6fa7b865dff1))
+    (pin "2"
+      (uuid 199cefe9-021b-5099-8ce1-39ff1f55e55d))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16051")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 152.4 85.09)
+      (xy 149.86 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 84f17000-b497-5091-868b-27011527e0f4))
+  (label "M_A6_5"
+    (at 149.86 85.09 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid a995c405-37b6-5be0-97f7-ad64225d41bd))
+  (wire
+    (pts
+      (xy 160.02 85.09)
+      (xy 162.56 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 071607c0-1a1a-5c62-9a8a-f130a5b6a997))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 162.56 85.09 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 8850f998-5b5c-506c-a312-57c759f5e47a))
+  (symbol
+    (lib_id "Device:LED")
+    (at 186.69 85.09 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 8d4a3586-73eb-58c6-ae36-0f668965e0b7)
+    (property "Reference" "D16052"
+      (at 186.69 81.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 186.69 88.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 186.69 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 186.69 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 186.69 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 186.69 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 186.69 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 72722563-6b30-586f-ba44-0ad202aa1fe9))
+    (pin "2"
+      (uuid 4a3a0564-3060-59da-8b67-b87c5e2a6155))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16052")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 182.88 85.09)
+      (xy 180.34 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 23d232d0-92c6-5a4e-a835-3e77725f70c9))
+  (label "OUT_A6_5"
+    (at 180.34 85.09 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid f69326e2-4d12-505b-9cb2-48a8eadba7b4))
+  (wire
+    (pts
+      (xy 190.5 85.09)
+      (xy 193.04 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid e7162c1f-9c7a-55ee-b8f4-dd72204b6346))
+  (label "M_A6_5"
+    (at 193.04 85.09 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 3448b076-d11f-50d5-b0d7-e9976fb6e332))
+  (symbol
+    (lib_id "Device:LED")
+    (at 215.9 85.09 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 6b594795-c9d5-5540-80ed-bbda2b2e709b)
+    (property "Reference" "D16061"
+      (at 215.9 81.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 215.9 88.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 215.9 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 215.9 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 215.9 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 215.9 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 215.9 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid da181993-35d9-530a-9e66-94aaafdcf1cb))
+    (pin "2"
+      (uuid 63b8da5d-2c08-50f9-be41-cb939524f340))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16061")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 212.09 85.09)
+      (xy 209.55 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b32dc632-7de8-5065-a31e-334a147c1c78))
+  (label "M_A6_6"
+    (at 209.55 85.09 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid e1ec32bf-3c19-5f97-bafd-00934b38d567))
+  (wire
+    (pts
+      (xy 219.71 85.09)
+      (xy 222.25 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 87fd84e8-7138-5f89-bc02-c57849407ac4))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 222.25 85.09 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid cb93a867-5992-562a-b81c-abd01cf00ad3))
+  (symbol
+    (lib_id "Device:LED")
+    (at 246.38 85.09 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid e84ceedb-86a7-5f9e-86c9-4c14450a5f82)
+    (property "Reference" "D16062"
+      (at 246.38 81.97 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 246.38 88.21 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 246.38 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 246.38 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 246.38 85.09 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 246.38 90.17 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 246.38 91.44 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c01b4a12-8005-5d96-8ec3-7abcd6adebab))
+    (pin "2"
+      (uuid 2bc27b9e-8f45-530a-bb41-a17cd93b0a1f))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16062")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 242.57 85.09)
+      (xy 240.03 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid f49bc88a-074f-55d9-9a1a-6b6c7aedbe63))
+  (label "OUT_A6_6"
+    (at 240.03 85.09 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 7d648ce8-1918-5623-85fb-b2c7f2165c92))
+  (wire
+    (pts
+      (xy 250.19 85.09)
+      (xy 252.73 85.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 81252b84-334b-55ae-b0de-a8a47e3879e2))
+  (label "M_A6_6"
+    (at 252.73 85.09 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid e7de5871-12ec-5e62-a464-50650ebc0330))
+  (symbol
+    (lib_id "Device:LED")
+    (at 35.56 97.79 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid a592fc0b-cd08-52b0-8570-98c512f035c2)
+    (property "Reference" "D16071"
+      (at 35.56 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 35.56 100.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 35.56 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 35.56 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 35.56 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 35.56 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 35.56 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 5fc604d2-4426-5fe3-8730-08e472c1577f))
+    (pin "2"
+      (uuid 4dc61e3b-9fda-521c-b631-db0eaa32906e))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16071")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 31.75 97.79)
+      (xy 29.21 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid afa44f63-1ca7-5297-9084-ae163896a2e4))
+  (label "M_A6_7"
+    (at 29.21 97.79 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 12a8d857-fc50-5902-b3f9-edd559770fc0))
+  (wire
+    (pts
+      (xy 39.37 97.79)
+      (xy 41.91 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid cb4dd9b1-1165-541a-a20d-fce8e51d11c6))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 41.91 97.79 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 0273dbf0-c0e1-5a71-be93-5397c74b0a04))
+  (symbol
+    (lib_id "Device:LED")
+    (at 66.04 97.79 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 84e747c9-b51b-5f3d-b72d-ae0dd027213b)
+    (property "Reference" "D16072"
+      (at 66.04 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 66.04 100.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 66.04 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 66.04 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 66.04 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 66.04 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 66.04 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid abcc741b-e762-5f9b-97ef-a41a51ff7da7))
+    (pin "2"
+      (uuid 9b5e797e-d4f1-532b-bc22-c369838fd238))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16072")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 62.23 97.79)
+      (xy 59.69 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid af82c4ca-6cc6-526e-b8b4-73b04ec900ab))
+  (label "OUT_A6_7"
+    (at 59.69 97.79 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 3ba55840-011d-5e35-925b-4517ea550d19))
+  (wire
+    (pts
+      (xy 69.85 97.79)
+      (xy 72.39 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ac50aa4b-d513-55b2-ae15-5fd85aff2a89))
+  (label "M_A6_7"
+    (at 72.39 97.79 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid a8d19284-8d5b-5f2f-867d-b351698d3c46))
+  (symbol
+    (lib_id "Device:LED")
+    (at 95.25 97.79 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 36151a6e-0159-528a-a5d7-9eac875eda33)
+    (property "Reference" "D16081"
+      (at 95.25 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 95.25 100.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 95.25 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 95.25 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 95.25 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 95.25 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 95.25 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 5e3a94c7-55a8-5f4a-b2b4-e7a1d2c357f2))
+    (pin "2"
+      (uuid 237225a5-1ccc-5c4d-b8ca-772bf227e89f))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16081")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 91.44 97.79)
+      (xy 88.9 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 44f2715b-6d9e-544f-a9ec-8af57b265b53))
+  (label "M_A6_8"
+    (at 88.9 97.79 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid afd4511b-4ed8-5842-9dcb-cd83decf8f9e))
+  (wire
+    (pts
+      (xy 99.06 97.79)
+      (xy 101.6 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c35bc964-9325-5de6-836a-2f40aef9dfcc))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 101.6 97.79 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid fbea4dc9-6cc5-569a-9612-7c20840ba789))
+  (symbol
+    (lib_id "Device:LED")
+    (at 125.73 97.79 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid cac80de6-1512-5adc-99c3-f11c2a9cd42e)
+    (property "Reference" "D16082"
+      (at 125.73 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 125.73 100.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 125.73 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 125.73 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 125.73 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 125.73 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 125.73 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 9695145b-56fc-5fb8-a31a-784cb04e55e0))
+    (pin "2"
+      (uuid a7bf0db9-a1a4-5f02-8a9c-b7d083df9589))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16082")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 121.92 97.79)
+      (xy 119.38 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 0829ed8e-6802-5d4b-8ab0-27da0f4fcea8))
+  (label "OUT_A6_8"
+    (at 119.38 97.79 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 4f445bcd-8115-5bfa-bb5e-43143fb8d681))
+  (wire
+    (pts
+      (xy 129.54 97.79)
+      (xy 132.08 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a29e7ac3-a345-5b0d-a4ef-737a6c926f8d))
+  (label "M_A6_8"
+    (at 132.08 97.79 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 776ac781-0f95-52f5-980d-4844c6e4bcb3))
+  (symbol
+    (lib_id "Device:LED")
+    (at 156.21 97.79 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid c1a99e38-8e5d-5ff9-87cb-df597e041e0f)
+    (property "Reference" "D16091"
+      (at 156.21 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 156.21 100.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 156.21 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 156.21 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 156.21 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 156.21 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 156.21 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 3e7cbbdc-3a50-57f1-942a-fe459bb5f866))
+    (pin "2"
+      (uuid 67702ce2-8289-5f61-8439-49727950229c))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16091")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 152.4 97.79)
+      (xy 149.86 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d8617dee-e4a2-506a-9772-49560736bd4b))
+  (label "M_A6_9"
+    (at 149.86 97.79 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 021c41b3-33da-5376-a8b6-0a488411ce66))
+  (wire
+    (pts
+      (xy 160.02 97.79)
+      (xy 162.56 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ba0a9f2b-0f8b-55e4-9ea4-aafc3cf3295f))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 162.56 97.79 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 8cdf07b8-dde0-5bbb-b51d-2dda42b347f1))
+  (symbol
+    (lib_id "Device:LED")
+    (at 186.69 97.79 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 6deb8dbf-61e4-57c5-b2ad-7bc8ad72ead9)
+    (property "Reference" "D16092"
+      (at 186.69 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 186.69 100.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 186.69 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 186.69 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 186.69 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 186.69 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 186.69 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f20c4fcd-13f4-5d72-8277-932be7a335fc))
+    (pin "2"
+      (uuid f8a80ec4-535a-5841-b8b1-990da3c5c126))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16092")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 182.88 97.79)
+      (xy 180.34 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 81de6985-cbef-54e5-884d-7d52fda28a7f))
+  (label "OUT_A6_9"
+    (at 180.34 97.79 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 952590e8-6582-5376-b942-af26d99e6a44))
+  (wire
+    (pts
+      (xy 190.5 97.79)
+      (xy 193.04 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid c4bca05b-97af-5440-bdd8-ef9fc913341d))
+  (label "M_A6_9"
+    (at 193.04 97.79 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid abf8924c-d385-504f-a3df-2bda892c297d))
+  (symbol
+    (lib_id "Device:LED")
+    (at 217.17 97.79 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid d10ff5bd-5673-58b8-94f8-54f551b92512)
+    (property "Reference" "D16101"
+      (at 217.17 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 217.17 100.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 217.17 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 217.17 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 217.17 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 217.17 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 217.17 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid fe6e1dc5-fd3b-5a7d-a491-c198c5f39403))
+    (pin "2"
+      (uuid 9fcee8b0-2b05-5d12-9984-15ba94bb51b8))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16101")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 213.36 97.79)
+      (xy 210.82 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a0f19241-330a-5a4d-a023-c2fe1ff2b545))
+  (label "M_A6_10"
+    (at 210.82 97.79 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid e205cfed-c65f-57eb-beee-07aacbbdef34))
+  (wire
+    (pts
+      (xy 220.98 97.79)
+      (xy 223.52 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d693a846-1b43-59ef-a968-bddc561dafe8))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 223.52 97.79 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 8a031415-317c-5c1d-a270-9ea823e2baf5))
+  (symbol
+    (lib_id "Device:LED")
+    (at 248.92 97.79 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 5cb29b1a-a472-5c7f-abbb-c453e89a5c60)
+    (property "Reference" "D16102"
+      (at 248.92 94.67 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 248.92 100.91 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 248.92 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 248.92 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 248.92 97.79 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 248.92 102.87 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 248.92 104.14 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 77637e86-f3aa-5cbd-9df0-6a57f5c18976))
+    (pin "2"
+      (uuid ca7697e8-0c0b-5075-8ce6-427ea3e427de))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16102")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 245.11 97.79)
+      (xy 242.57 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ef98aa7e-25b8-55ff-b60b-ef9c8945793d))
+  (label "OUT_A6_10"
+    (at 242.57 97.79 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 2fc00ffd-c29f-5296-92fd-8d219d643af5))
+  (wire
+    (pts
+      (xy 252.73 97.79)
+      (xy 255.27 97.79))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid e2202814-aaee-53a4-9bf2-99f6a18cc2da))
+  (label "M_A6_10"
+    (at 255.27 97.79 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 40258ad6-56f1-578d-8938-11fd9202e7ac))
+  (symbol
+    (lib_id "Device:LED")
+    (at 36.83 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid a8723530-2fbd-5427-b2bc-e8aecfec2838)
+    (property "Reference" "D16111"
+      (at 36.83 108.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 36.83 114.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 36.83 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 36.83 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 36.83 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 36.83 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 36.83 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a5afc307-0e67-5437-8132-ea1352042db2))
+    (pin "2"
+      (uuid 8f4db136-d3a4-54e8-85bb-98c9acb07633))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16111")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 33.02 111.76)
+      (xy 30.48 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2783dd8e-93f3-5054-9f2f-6d0b5fbdb298))
+  (label "M_A6_11"
+    (at 30.48 111.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 1894e0bc-9637-55ac-8f1b-c66d1c0f1cb5))
+  (wire
+    (pts
+      (xy 40.64 111.76)
+      (xy 43.18 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid bbcfba2a-2ed4-51cf-a21a-19d69ddf818b))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 43.18 111.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 812bc1db-7653-5654-b064-64db5d924977))
+  (symbol
+    (lib_id "Device:LED")
+    (at 67.31 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 03a44abf-1c4e-5fd0-99b9-6033b8fb3651)
+    (property "Reference" "D16112"
+      (at 67.31 108.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 67.31 114.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 67.31 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 67.31 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 67.31 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 67.31 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 67.31 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid d16348e4-b3be-5d7d-8bb8-99db15500f1d))
+    (pin "2"
+      (uuid 05470dd6-86af-57b9-b2de-99177938bd84))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16112")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 63.5 111.76)
+      (xy 60.96 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 9988a7fe-f1f4-5637-8bc7-74d6be0ca244))
+  (label "OUT_A6_11"
+    (at 60.96 111.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 52709bc0-e31b-5696-816b-06257115297e))
+  (wire
+    (pts
+      (xy 71.12 111.76)
+      (xy 73.66 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 24a1b2ac-6ddb-5ae3-a13e-405fdb33a855))
+  (label "M_A6_11"
+    (at 73.66 111.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid a5f59eb1-a3ad-5aea-96c5-1d1b7610e1bb))
+  (symbol
+    (lib_id "Device:LED")
+    (at 99.06 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid beaf5bce-8dbd-50c8-95af-972d6b81c2e9)
+    (property "Reference" "D16121"
+      (at 99.06 108.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 99.06 114.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 99.06 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 99.06 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 99.06 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 99.06 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 99.06 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a738a7c9-02c6-5263-a675-e340f7d92c35))
+    (pin "2"
+      (uuid 9beb86c8-c190-5ee2-b7a6-35414d57bd69))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16121")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 95.25 111.76)
+      (xy 92.71 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2835ce7a-232e-50e9-a5da-bb472a1fe14d))
+  (label "M_A6_12"
+    (at 92.71 111.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid b9ee224c-1333-5733-bb66-03b7b45d7755))
+  (wire
+    (pts
+      (xy 102.87 111.76)
+      (xy 105.41 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid d3828af2-98b2-5ce2-ab8a-53db758b2c1a))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 105.41 111.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 73580726-d61f-55cf-b212-8f9a93c72633))
+  (symbol
+    (lib_id "Device:LED")
+    (at 130.81 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 162b0d18-515a-5c12-afe6-f3dd1b35fcb3)
+    (property "Reference" "D16122"
+      (at 130.81 108.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 130.81 114.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 130.81 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 130.81 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 130.81 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 130.81 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 130.81 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 6e29dd0b-3e4b-5ec3-b8e2-c9640a4da440))
+    (pin "2"
+      (uuid 84d26c24-ffe0-5c12-8fbb-fb21e490fb16))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16122")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 127 111.76)
+      (xy 124.46 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5d61b0aa-ad06-55a6-8cf3-fda55aa8cad4))
+  (label "OUT_A6_12"
+    (at 124.46 111.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid c50f27ac-3ff4-5531-af10-451be3a694a5))
+  (wire
+    (pts
+      (xy 134.62 111.76)
+      (xy 137.16 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 83624034-6b6f-55a5-90fb-0ace1f41c1f0))
+  (label "M_A6_12"
+    (at 137.16 111.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 85db9798-cc74-572c-8d98-fa77597c0dd5))
+  (symbol
+    (lib_id "Device:LED")
+    (at 162.56 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid ff6b045c-5cc0-5314-8005-0593d5daa3e4)
+    (property "Reference" "D16131"
+      (at 162.56 108.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 162.56 114.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 162.56 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 162.56 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 162.56 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 162.56 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 162.56 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 1339e41a-2713-553f-a1db-49803bf9a50d))
+    (pin "2"
+      (uuid 8b30b611-f4ea-56de-852a-62acef00cee2))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16131")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 158.75 111.76)
+      (xy 156.21 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b7c38ed7-91cd-552d-86e1-fe95063c44d4))
+  (label "M_A6_13"
+    (at 156.21 111.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid f334775b-6bae-5a7e-8d38-891620d5671f))
+  (wire
+    (pts
+      (xy 166.37 111.76)
+      (xy 168.91 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 6376c19d-d1a2-5914-a494-10d2d6cf8f41))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 168.91 111.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 9ec7695c-5a12-54a8-8141-5249c28ee2f9))
+  (symbol
+    (lib_id "Device:LED")
+    (at 194.31 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid c8774d5f-5c19-54ff-a4f3-96d75c567dd6)
+    (property "Reference" "D16132"
+      (at 194.31 108.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 194.31 114.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 194.31 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 194.31 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 194.31 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 194.31 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 194.31 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 84b46808-53ee-5cf4-8d97-fe85bfb6881a))
+    (pin "2"
+      (uuid 48575768-ed4c-55fb-88d5-20acb4fe6f5e))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16132")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 190.5 111.76)
+      (xy 187.96 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 01130118-07c8-5ed6-8a34-0fd8e683a710))
+  (label "OUT_A6_13"
+    (at 187.96 111.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 6bfc7578-d525-5500-8ee3-962cb739b2f4))
+  (wire
+    (pts
+      (xy 198.12 111.76)
+      (xy 200.66 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid a422512b-b4d5-52e4-9a09-c9f960c2b550))
+  (label "M_A6_13"
+    (at 200.66 111.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 54ed4005-53ed-50e8-bac1-e1355c4520ec))
+  (symbol
+    (lib_id "Device:LED")
+    (at 226.06 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid b0838353-f3fb-5fda-bcb8-d1eefe5a2b56)
+    (property "Reference" "D16141"
+      (at 226.06 108.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 226.06 114.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 226.06 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 226.06 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 226.06 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 226.06 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 226.06 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 8df0b69a-45fb-5dca-a9bf-96c3e55456a1))
+    (pin "2"
+      (uuid 7d974eaa-e41f-5858-b54c-7ec3ad498315))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16141")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 222.25 111.76)
+      (xy 219.71 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 915ef891-61c6-5670-a391-093fb456c3de))
+  (label "M_A6_14"
+    (at 219.71 111.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 151b1db5-4088-5bd1-946e-55715c1d4910))
+  (wire
+    (pts
+      (xy 229.87 111.76)
+      (xy 232.41 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid b1399b5e-8c0b-5f3d-ad6b-ae786b8cb6a6))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 232.41 111.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid 3d1874c7-6292-5457-8352-4a9e2563eac4))
+  (symbol
+    (lib_id "Device:LED")
+    (at 257.81 111.76 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid f66cfb78-6331-51b0-bed8-39372c73f34b)
+    (property "Reference" "D16142"
+      (at 257.81 108.64 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 257.81 114.88 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 257.81 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 257.81 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 257.81 111.76 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 257.81 116.84 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 257.81 118.11 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid ab953657-4adf-5730-9975-79b214015fdb))
+    (pin "2"
+      (uuid bc0726ad-e1a1-5ff1-856b-7453c63ec6e7))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16142")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 254 111.76)
+      (xy 251.46 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 5cd86d53-c43b-5570-b59d-eeef39fa1d91))
+  (label "OUT_A6_14"
+    (at 251.46 111.76 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 180eb609-7237-5a79-b04e-d4ebda7f1d53))
+  (wire
+    (pts
+      (xy 261.62 111.76)
+      (xy 264.16 111.76))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid ea7726a6-ec8d-5efe-995f-cf39a9fd0922))
+  (label "M_A6_14"
+    (at 264.16 111.76 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 167714c4-0e06-5a55-a4cd-9201697aed48))
+  (symbol
+    (lib_id "Device:LED")
+    (at 36.83 125.73 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 9d83312c-e446-569b-8ca3-67f193c306fe)
+    (property "Reference" "D16151"
+      (at 36.83 122.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 36.83 128.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 36.83 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 36.83 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 36.83 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 36.83 130.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 36.83 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid a596940f-0818-5bc9-9fc6-193eb7c1fc95))
+    (pin "2"
+      (uuid 7e12351c-aabb-5b29-833c-9b3e6d1c5603))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16151")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 33.02 125.73)
+      (xy 30.48 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 4a1db588-096c-5587-a4a4-93fbc70492d0))
+  (label "M_A6_15"
+    (at 30.48 125.73 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid 8358b6ba-013e-53ee-aaa8-d5e5ce256f77))
+  (wire
+    (pts
+      (xy 40.64 125.73)
+      (xy 43.18 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 318b470d-8e81-5821-9192-e363228063d4))
+  (global_label "+6V_A"
+    (shape bidirectional)
+    (at 43.18 125.73 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left))
+    (uuid eee6671a-a770-52b2-bf4e-e309d803c405))
+  (symbol
+    (lib_id "Device:LED")
+    (at 67.31 125.73 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid 62452f30-c7b9-5cea-80c3-f63d10b54dbc)
+    (property "Reference" "D16152"
+      (at 67.31 122.61 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "C5SMF-AJS-CU0V0342"
+      (at 67.31 128.85 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "LED_THT:LED_Oval_W5.2mm_H3.8mm"
+      (at 67.31 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 67.31 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Light emitting diode"
+      (at 67.31 125.73 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "MPN" "C5SMF-AJS-CU0V0342"
+      (at 67.31 130.81 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 67.31 132.08 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid c660baf4-033e-50ee-8ca4-62f12399ebc4))
+    (pin "2"
+      (uuid e708823d-5e59-5fe9-8b11-e937fb4a8974))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "D16152")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 63.5 125.73)
+      (xy 60.96 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 79896b22-5d51-582b-b1d2-90b7149471f2))
+  (label "OUT_A6_15"
+    (at 60.96 125.73 180)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify right bottom))
+    (uuid d95ae196-ac94-599e-853a-ce266846b3ac))
+  (wire
+    (pts
+      (xy 71.12 125.73)
+      (xy 73.66 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 3c786fa5-a953-5037-b813-810ece5e7578))
+  (label "M_A6_15"
+    (at 73.66 125.73 0)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid 8b98d598-0c58-5f8b-ae65-44fbacecd865))
+  (symbol
+    (lib_id "Device:R")
+    (at 86.36 137.16 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid fcd8e52b-08d4-5d58-abb2-b68cb71958da)
+    (property "Reference" "R160"
+      (at 86.36 134.04 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Value" "931"
+      (at 86.36 140.28 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+      (at 86.36 137.16 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" "~"
+      (at 86.36 137.16 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Description" "Resistor"
+      (at 86.36 137.16 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Estado LCSC" "elegir"
+      (at 86.36 142.24 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Nota" "1 %; 931 Ω con 2 LED, 1 kΩ con 4 LED"
+      (at 86.36 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Grupo PCB" "U107"
+      (at 86.36 144.78 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid f932ef9c-4566-5992-9b89-b2e630222b2f))
+    (pin "2"
+      (uuid 469fa397-3dad-550b-806a-742bee4ba396))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "R160")
+          (unit 1)))))
+  (wire
+    (pts
+      (xy 86.36 133.35)
+      (xy 86.36 130.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 6f8ee5b1-5c67-5575-8be8-48ee1eef4ef9))
+  (label "REXT_A6"
+    (at 86.36 130.81 90)
+    (fields_autoplaced yes)
+    (effects
+      (font
+        (size 1.27 1.27))
+      (justify left bottom))
+    (uuid f08e9070-7c84-5b66-a4ee-a728038c3eb3))
+  (wire
+    (pts
+      (xy 86.36 140.97)
+      (xy 86.36 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid 2908d2a9-5e8f-51c2-9e19-a7dc8000a068))
+  (symbol
+    (lib_id "power:GND")
+    (at 86.36 143.51 0)
+    (unit 1)
+    (exclude_from_sim yes)
+    (in_bom no)
+    (on_board yes)
+    (dnp no)
+    (fields_autoplaced yes)
+    (uuid de6dc398-11ce-5962-9b3a-b56c57161e3e)
+    (property "Reference" "#PWR047"
+      (at 86.36 142.23999999999998 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Value" "GND"
+      (at 86.36 147.32 0)
+      (effects
+        (font
+          (size 1.27 1.27))))
+    (property "Footprint" ""
+      (at 86.36 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 86.36 143.51 0)
+      (effects
+        (font
+          (size 1.27 1.27))
+        (hide yes)))
+    (pin "1"
+      (uuid 2a32b1eb-ce52-5070-a472-065a0b42493e))
+    (instances
+      (project "modulo"
+        (path "/16443dc4-fb84-54a9-94a2-82813a3df4e1/39459299-3910-5bbf-925c-f9b42d9564a3"
+          (reference "#PWR047")
+          (unit 1)))))
+  (embedded_fonts no))

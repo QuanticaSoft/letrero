@@ -1,0 +1,6562 @@
+{
+ "J1": {
+  "huella": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+  "valor": "Bornera 2p 5.08",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "+24V",
+   "2": "GND"
+  }
+ },
+ "J2": {
+  "huella": "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-3-2-5.08_1x02_P5.08mm_Horizontal",
+  "valor": "Bornera 2p 5.08",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "+24V",
+   "2": "GND"
+  }
+ },
+ "F1": {
+  "huella": "Fuse:Fuse_1812_4532Metric",
+  "valor": "3A",
+  "dnp": false,
+  "grupo": "J1",
+  "pads": {
+   "1": "+24V",
+   "2": "+24V_F"
+  }
+ },
+ "D1": {
+  "huella": "Diode_SMD:D_SMA",
+  "valor": "SMAJ30A",
+  "dnp": false,
+  "grupo": "J1",
+  "pads": {
+   "1": "+24V_F",
+   "2": "GND"
+  }
+ },
+ "C1": {
+  "huella": "Capacitor_SMD:CP_Elec_8x10",
+  "valor": "47uF/35V",
+  "dnp": false,
+  "grupo": "J1",
+  "pads": {
+   "1": "+24V_F",
+   "2": "GND"
+  }
+ },
+ "J3": {
+  "huella": "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical",
+  "valor": "IDC 2x5",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "CLK_IN",
+   "2": "GND",
+   "3": "DAT_IN",
+   "4": "GND",
+   "5": "LAT_IN",
+   "6": "GND",
+   "7": "OE_IN",
+   "8": "GND",
+   "9": "FALLA",
+   "10": "GND"
+  }
+ },
+ "J4": {
+  "huella": "Connector_IDC:IDC-Header_2x05_P2.54mm_Vertical",
+  "valor": "IDC 2x5",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "CLK_OUT",
+   "2": "GND",
+   "3": "DAT_OUT",
+   "4": "GND",
+   "5": "LAT_OUT",
+   "6": "GND",
+   "7": "OE_OUT",
+   "8": "GND",
+   "9": "FALLA",
+   "10": "GND"
+  }
+ },
+ "U1": {
+  "huella": "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias",
+  "valor": "LMR33630ADDAR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "GND",
+   "2": "+24V_F",
+   "3": "+24V_F",
+   "4": "FALLA",
+   "5": "FB_A",
+   "6": "VCC_A",
+   "7": "BOOT_A",
+   "8": "SW_A",
+   "9": "GND"
+  }
+ },
+ "C2": {
+  "huella": "Capacitor_SMD:C_1210_3225Metric",
+  "valor": "10uF/50V",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "+24V_F",
+   "2": "GND"
+  }
+ },
+ "C3": {
+  "huella": "Capacitor_SMD:C_1210_3225Metric",
+  "valor": "10uF/50V",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "+24V_F",
+   "2": "GND"
+  }
+ },
+ "C4": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF/50V",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "+24V_F",
+   "2": "GND"
+  }
+ },
+ "C5": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "1uF",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "VCC_A",
+   "2": "GND"
+  }
+ },
+ "C6": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "BOOT_A",
+   "2": "SW_A"
+  }
+ },
+ "L1": {
+  "huella": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
+  "valor": "15uH/4.5A",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "SW_A",
+   "2": "+6V_A"
+  }
+ },
+ "R1": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "100k",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "+6V_A",
+   "2": "FB_A"
+  }
+ },
+ "R2": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "20k",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "FB_A",
+   "2": "GND"
+  }
+ },
+ "C7": {
+  "huella": "Capacitor_SMD:C_1206_3216Metric",
+  "valor": "22uF/16V",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "+6V_A",
+   "2": "GND"
+  }
+ },
+ "C8": {
+  "huella": "Capacitor_SMD:C_1206_3216Metric",
+  "valor": "22uF/16V",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "+6V_A",
+   "2": "GND"
+  }
+ },
+ "C9": {
+  "huella": "Capacitor_SMD:C_1206_3216Metric",
+  "valor": "22uF/16V",
+  "dnp": false,
+  "grupo": "U1",
+  "pads": {
+   "1": "+6V_A",
+   "2": "GND"
+  }
+ },
+ "U3": {
+  "huella": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+  "valor": "AMS1117-3.3",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "GND",
+   "2": "+3V3_A",
+   "3": "+6V_A"
+  }
+ },
+ "C10": {
+  "huella": "Capacitor_SMD:C_0805_2012Metric",
+  "valor": "10uF/16V",
+  "dnp": false,
+  "grupo": "U3",
+  "pads": {
+   "1": "+6V_A",
+   "2": "GND"
+  }
+ },
+ "C11": {
+  "huella": "Capacitor_SMD:C_0805_2012Metric",
+  "valor": "22uF/10V",
+  "dnp": false,
+  "grupo": "U3",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "U2": {
+  "huella": "Package_SO:Texas_HSOP-8-1EP_3.9x4.9mm_P1.27mm_ThermalVias",
+  "valor": "LMR33630ADDAR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "GND",
+   "2": "+24V_F",
+   "3": "+24V_F",
+   "4": "FALLA",
+   "5": "FB_B",
+   "6": "VCC_B",
+   "7": "BOOT_B",
+   "8": "SW_B",
+   "9": "GND"
+  }
+ },
+ "C12": {
+  "huella": "Capacitor_SMD:C_1210_3225Metric",
+  "valor": "10uF/50V",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "+24V_F",
+   "2": "GND"
+  }
+ },
+ "C13": {
+  "huella": "Capacitor_SMD:C_1210_3225Metric",
+  "valor": "10uF/50V",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "+24V_F",
+   "2": "GND"
+  }
+ },
+ "C14": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF/50V",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "+24V_F",
+   "2": "GND"
+  }
+ },
+ "C15": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "1uF",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "VCC_B",
+   "2": "GND"
+  }
+ },
+ "C16": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "BOOT_B",
+   "2": "SW_B"
+  }
+ },
+ "L2": {
+  "huella": "Inductor_SMD:L_Bourns_SRP7028A_7.3x6.6mm",
+  "valor": "15uH/4.5A",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "SW_B",
+   "2": "+6V_B"
+  }
+ },
+ "R3": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "100k",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "+6V_B",
+   "2": "FB_B"
+  }
+ },
+ "R4": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "20k",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "FB_B",
+   "2": "GND"
+  }
+ },
+ "C17": {
+  "huella": "Capacitor_SMD:C_1206_3216Metric",
+  "valor": "22uF/16V",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "+6V_B",
+   "2": "GND"
+  }
+ },
+ "C18": {
+  "huella": "Capacitor_SMD:C_1206_3216Metric",
+  "valor": "22uF/16V",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "+6V_B",
+   "2": "GND"
+  }
+ },
+ "C19": {
+  "huella": "Capacitor_SMD:C_1206_3216Metric",
+  "valor": "22uF/16V",
+  "dnp": true,
+  "grupo": "U2",
+  "pads": {
+   "1": "+6V_B",
+   "2": "GND"
+  }
+ },
+ "U4": {
+  "huella": "Package_TO_SOT_SMD:SOT-223-3_TabPin2",
+  "valor": "AMS1117-3.3",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "GND",
+   "2": "+3V3_B",
+   "3": "+6V_B"
+  }
+ },
+ "C20": {
+  "huella": "Capacitor_SMD:C_0805_2012Metric",
+  "valor": "10uF/16V",
+  "dnp": true,
+  "grupo": "U4",
+  "pads": {
+   "1": "+6V_B",
+   "2": "GND"
+  }
+ },
+ "C21": {
+  "huella": "Capacitor_SMD:C_0805_2012Metric",
+  "valor": "22uF/10V",
+  "dnp": true,
+  "grupo": "U4",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "U108": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_A",
+   "2": "SDI_A7",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_A7",
+   "22": "SDO_A7",
+   "1": "GND",
+   "5": "OUT_A7_0",
+   "6": "OUT_A7_1",
+   "7": "OUT_A7_2",
+   "8": "OUT_A7_3",
+   "9": "OUT_A7_4",
+   "10": "OUT_A7_5",
+   "11": "OUT_A7_6",
+   "12": "OUT_A7_7",
+   "13": "OUT_A7_8",
+   "14": "OUT_A7_9",
+   "15": "OUT_A7_10",
+   "16": "OUT_A7_11",
+   "17": "OUT_A7_12",
+   "18": "OUT_A7_13",
+   "19": "OUT_A7_14",
+   "20": "OUT_A7_15"
+  }
+ },
+ "R170": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": false,
+  "grupo": "U108",
+  "pads": {
+   "1": "REXT_A7",
+   "2": "GND"
+  }
+ },
+ "C22": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U108",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "D17001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_0",
+   "2": "+6V_A"
+  }
+ },
+ "D17002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_0",
+   "2": "M_A7_0"
+  }
+ },
+ "D17011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_1",
+   "2": "+6V_A"
+  }
+ },
+ "D17012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_1",
+   "2": "M_A7_1"
+  }
+ },
+ "D17021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_2",
+   "2": "+6V_A"
+  }
+ },
+ "D17022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_2",
+   "2": "M_A7_2"
+  }
+ },
+ "D17031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_3",
+   "2": "+6V_A"
+  }
+ },
+ "D17032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_3",
+   "2": "M_A7_3"
+  }
+ },
+ "D17041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_4",
+   "2": "+6V_A"
+  }
+ },
+ "D17042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_4",
+   "2": "M_A7_4"
+  }
+ },
+ "D17051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_5",
+   "2": "+6V_A"
+  }
+ },
+ "D17052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_5",
+   "2": "M_A7_5"
+  }
+ },
+ "D17061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_6",
+   "2": "+6V_A"
+  }
+ },
+ "D17062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_6",
+   "2": "M_A7_6"
+  }
+ },
+ "D17071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_7",
+   "2": "+6V_A"
+  }
+ },
+ "D17072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_7",
+   "2": "M_A7_7"
+  }
+ },
+ "D17081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_8",
+   "2": "+6V_A"
+  }
+ },
+ "D17082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_8",
+   "2": "M_A7_8"
+  }
+ },
+ "D17091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_9",
+   "2": "+6V_A"
+  }
+ },
+ "D17092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_9",
+   "2": "M_A7_9"
+  }
+ },
+ "D17101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_10",
+   "2": "+6V_A"
+  }
+ },
+ "D17102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_10",
+   "2": "M_A7_10"
+  }
+ },
+ "D17111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_11",
+   "2": "+6V_A"
+  }
+ },
+ "D17112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_11",
+   "2": "M_A7_11"
+  }
+ },
+ "D17121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_12",
+   "2": "+6V_A"
+  }
+ },
+ "D17122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_12",
+   "2": "M_A7_12"
+  }
+ },
+ "D17131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_13",
+   "2": "+6V_A"
+  }
+ },
+ "D17132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_13",
+   "2": "M_A7_13"
+  }
+ },
+ "D17141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_14",
+   "2": "+6V_A"
+  }
+ },
+ "D17142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_14",
+   "2": "M_A7_14"
+  }
+ },
+ "D17151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A7_15",
+   "2": "+6V_A"
+  }
+ },
+ "D17152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A7_15",
+   "2": "M_A7_15"
+  }
+ },
+ "U107": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_A",
+   "2": "SDO_A7",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_A6",
+   "22": "SDO_A6",
+   "1": "GND",
+   "5": "OUT_A6_0",
+   "6": "OUT_A6_1",
+   "7": "OUT_A6_2",
+   "8": "OUT_A6_3",
+   "9": "OUT_A6_4",
+   "10": "OUT_A6_5",
+   "11": "OUT_A6_6",
+   "12": "OUT_A6_7",
+   "13": "OUT_A6_8",
+   "14": "OUT_A6_9",
+   "15": "OUT_A6_10",
+   "16": "OUT_A6_11",
+   "17": "OUT_A6_12",
+   "18": "OUT_A6_13",
+   "19": "OUT_A6_14",
+   "20": "OUT_A6_15"
+  }
+ },
+ "R160": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": false,
+  "grupo": "U107",
+  "pads": {
+   "1": "REXT_A6",
+   "2": "GND"
+  }
+ },
+ "C23": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U107",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "D16001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_0",
+   "2": "+6V_A"
+  }
+ },
+ "D16002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_0",
+   "2": "M_A6_0"
+  }
+ },
+ "D16011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_1",
+   "2": "+6V_A"
+  }
+ },
+ "D16012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_1",
+   "2": "M_A6_1"
+  }
+ },
+ "D16021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_2",
+   "2": "+6V_A"
+  }
+ },
+ "D16022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_2",
+   "2": "M_A6_2"
+  }
+ },
+ "D16031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_3",
+   "2": "+6V_A"
+  }
+ },
+ "D16032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_3",
+   "2": "M_A6_3"
+  }
+ },
+ "D16041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_4",
+   "2": "+6V_A"
+  }
+ },
+ "D16042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_4",
+   "2": "M_A6_4"
+  }
+ },
+ "D16051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_5",
+   "2": "+6V_A"
+  }
+ },
+ "D16052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_5",
+   "2": "M_A6_5"
+  }
+ },
+ "D16061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_6",
+   "2": "+6V_A"
+  }
+ },
+ "D16062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_6",
+   "2": "M_A6_6"
+  }
+ },
+ "D16071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_7",
+   "2": "+6V_A"
+  }
+ },
+ "D16072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_7",
+   "2": "M_A6_7"
+  }
+ },
+ "D16081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_8",
+   "2": "+6V_A"
+  }
+ },
+ "D16082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_8",
+   "2": "M_A6_8"
+  }
+ },
+ "D16091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_9",
+   "2": "+6V_A"
+  }
+ },
+ "D16092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_9",
+   "2": "M_A6_9"
+  }
+ },
+ "D16101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_10",
+   "2": "+6V_A"
+  }
+ },
+ "D16102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_10",
+   "2": "M_A6_10"
+  }
+ },
+ "D16111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_11",
+   "2": "+6V_A"
+  }
+ },
+ "D16112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_11",
+   "2": "M_A6_11"
+  }
+ },
+ "D16121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_12",
+   "2": "+6V_A"
+  }
+ },
+ "D16122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_12",
+   "2": "M_A6_12"
+  }
+ },
+ "D16131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_13",
+   "2": "+6V_A"
+  }
+ },
+ "D16132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_13",
+   "2": "M_A6_13"
+  }
+ },
+ "D16141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_14",
+   "2": "+6V_A"
+  }
+ },
+ "D16142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_14",
+   "2": "M_A6_14"
+  }
+ },
+ "D16151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A6_15",
+   "2": "+6V_A"
+  }
+ },
+ "D16152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A6_15",
+   "2": "M_A6_15"
+  }
+ },
+ "U106": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_A",
+   "2": "SDO_A6",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_A5",
+   "22": "SDO_A5",
+   "1": "GND",
+   "5": "OUT_A5_0",
+   "6": "OUT_A5_1",
+   "7": "OUT_A5_2",
+   "8": "OUT_A5_3",
+   "9": "OUT_A5_4",
+   "10": "OUT_A5_5",
+   "11": "OUT_A5_6",
+   "12": "OUT_A5_7",
+   "13": "OUT_A5_8",
+   "14": "OUT_A5_9",
+   "15": "OUT_A5_10",
+   "16": "OUT_A5_11",
+   "17": "OUT_A5_12",
+   "18": "OUT_A5_13",
+   "19": "OUT_A5_14",
+   "20": "OUT_A5_15"
+  }
+ },
+ "R150": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": false,
+  "grupo": "U106",
+  "pads": {
+   "1": "REXT_A5",
+   "2": "GND"
+  }
+ },
+ "C24": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U106",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "D15001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_0",
+   "2": "+6V_A"
+  }
+ },
+ "D15002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_0",
+   "2": "M_A5_0"
+  }
+ },
+ "D15011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_1",
+   "2": "+6V_A"
+  }
+ },
+ "D15012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_1",
+   "2": "M_A5_1"
+  }
+ },
+ "D15021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_2",
+   "2": "+6V_A"
+  }
+ },
+ "D15022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_2",
+   "2": "M_A5_2"
+  }
+ },
+ "D15031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_3",
+   "2": "+6V_A"
+  }
+ },
+ "D15032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_3",
+   "2": "M_A5_3"
+  }
+ },
+ "D15041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_4",
+   "2": "+6V_A"
+  }
+ },
+ "D15042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_4",
+   "2": "M_A5_4"
+  }
+ },
+ "D15051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_5",
+   "2": "+6V_A"
+  }
+ },
+ "D15052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_5",
+   "2": "M_A5_5"
+  }
+ },
+ "D15061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_6",
+   "2": "+6V_A"
+  }
+ },
+ "D15062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_6",
+   "2": "M_A5_6"
+  }
+ },
+ "D15071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_7",
+   "2": "+6V_A"
+  }
+ },
+ "D15072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_7",
+   "2": "M_A5_7"
+  }
+ },
+ "D15081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_8",
+   "2": "+6V_A"
+  }
+ },
+ "D15082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_8",
+   "2": "M_A5_8"
+  }
+ },
+ "D15091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_9",
+   "2": "+6V_A"
+  }
+ },
+ "D15092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_9",
+   "2": "M_A5_9"
+  }
+ },
+ "D15101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_10",
+   "2": "+6V_A"
+  }
+ },
+ "D15102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_10",
+   "2": "M_A5_10"
+  }
+ },
+ "D15111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_11",
+   "2": "+6V_A"
+  }
+ },
+ "D15112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_11",
+   "2": "M_A5_11"
+  }
+ },
+ "D15121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_12",
+   "2": "+6V_A"
+  }
+ },
+ "D15122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_12",
+   "2": "M_A5_12"
+  }
+ },
+ "D15131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_13",
+   "2": "+6V_A"
+  }
+ },
+ "D15132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_13",
+   "2": "M_A5_13"
+  }
+ },
+ "D15141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_14",
+   "2": "+6V_A"
+  }
+ },
+ "D15142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_14",
+   "2": "M_A5_14"
+  }
+ },
+ "D15151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A5_15",
+   "2": "+6V_A"
+  }
+ },
+ "D15152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A5_15",
+   "2": "M_A5_15"
+  }
+ },
+ "U105": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_A",
+   "2": "SDO_A5",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_A4",
+   "22": "SDO_A4",
+   "1": "GND",
+   "5": "OUT_A4_0",
+   "6": "OUT_A4_1",
+   "7": "OUT_A4_2",
+   "8": "OUT_A4_3",
+   "9": "OUT_A4_4",
+   "10": "OUT_A4_5",
+   "11": "OUT_A4_6",
+   "12": "OUT_A4_7",
+   "13": "OUT_A4_8",
+   "14": "OUT_A4_9",
+   "15": "OUT_A4_10",
+   "16": "OUT_A4_11",
+   "17": "OUT_A4_12",
+   "18": "OUT_A4_13",
+   "19": "OUT_A4_14",
+   "20": "OUT_A4_15"
+  }
+ },
+ "R140": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": false,
+  "grupo": "U105",
+  "pads": {
+   "1": "REXT_A4",
+   "2": "GND"
+  }
+ },
+ "C25": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U105",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "D14001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_0",
+   "2": "+6V_A"
+  }
+ },
+ "D14002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_0",
+   "2": "M_A4_0"
+  }
+ },
+ "D14011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_1",
+   "2": "+6V_A"
+  }
+ },
+ "D14012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_1",
+   "2": "M_A4_1"
+  }
+ },
+ "D14021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_2",
+   "2": "+6V_A"
+  }
+ },
+ "D14022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_2",
+   "2": "M_A4_2"
+  }
+ },
+ "D14031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_3",
+   "2": "+6V_A"
+  }
+ },
+ "D14032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_3",
+   "2": "M_A4_3"
+  }
+ },
+ "D14041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_4",
+   "2": "+6V_A"
+  }
+ },
+ "D14042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_4",
+   "2": "M_A4_4"
+  }
+ },
+ "D14051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_5",
+   "2": "+6V_A"
+  }
+ },
+ "D14052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_5",
+   "2": "M_A4_5"
+  }
+ },
+ "D14061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_6",
+   "2": "+6V_A"
+  }
+ },
+ "D14062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_6",
+   "2": "M_A4_6"
+  }
+ },
+ "D14071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_7",
+   "2": "+6V_A"
+  }
+ },
+ "D14072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_7",
+   "2": "M_A4_7"
+  }
+ },
+ "D14081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_8",
+   "2": "+6V_A"
+  }
+ },
+ "D14082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_8",
+   "2": "M_A4_8"
+  }
+ },
+ "D14091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_9",
+   "2": "+6V_A"
+  }
+ },
+ "D14092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_9",
+   "2": "M_A4_9"
+  }
+ },
+ "D14101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_10",
+   "2": "+6V_A"
+  }
+ },
+ "D14102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_10",
+   "2": "M_A4_10"
+  }
+ },
+ "D14111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_11",
+   "2": "+6V_A"
+  }
+ },
+ "D14112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_11",
+   "2": "M_A4_11"
+  }
+ },
+ "D14121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_12",
+   "2": "+6V_A"
+  }
+ },
+ "D14122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_12",
+   "2": "M_A4_12"
+  }
+ },
+ "D14131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_13",
+   "2": "+6V_A"
+  }
+ },
+ "D14132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_13",
+   "2": "M_A4_13"
+  }
+ },
+ "D14141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_14",
+   "2": "+6V_A"
+  }
+ },
+ "D14142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_14",
+   "2": "M_A4_14"
+  }
+ },
+ "D14151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A4_15",
+   "2": "+6V_A"
+  }
+ },
+ "D14152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A4_15",
+   "2": "M_A4_15"
+  }
+ },
+ "U104": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_A",
+   "2": "SDO_A4",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_A3",
+   "22": "SDO_A3",
+   "1": "GND",
+   "5": "OUT_A3_0",
+   "6": "OUT_A3_1",
+   "7": "OUT_A3_2",
+   "8": "OUT_A3_3",
+   "9": "OUT_A3_4",
+   "10": "OUT_A3_5",
+   "11": "OUT_A3_6",
+   "12": "OUT_A3_7",
+   "13": "OUT_A3_8",
+   "14": "OUT_A3_9",
+   "15": "OUT_A3_10",
+   "16": "OUT_A3_11",
+   "17": "OUT_A3_12",
+   "18": "OUT_A3_13",
+   "19": "OUT_A3_14",
+   "20": "OUT_A3_15"
+  }
+ },
+ "R130": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": false,
+  "grupo": "U104",
+  "pads": {
+   "1": "REXT_A3",
+   "2": "GND"
+  }
+ },
+ "C26": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U104",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "D13001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_0",
+   "2": "+6V_A"
+  }
+ },
+ "D13002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_0",
+   "2": "M_A3_0"
+  }
+ },
+ "D13011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_1",
+   "2": "+6V_A"
+  }
+ },
+ "D13012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_1",
+   "2": "M_A3_1"
+  }
+ },
+ "D13021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_2",
+   "2": "+6V_A"
+  }
+ },
+ "D13022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_2",
+   "2": "M_A3_2"
+  }
+ },
+ "D13031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_3",
+   "2": "+6V_A"
+  }
+ },
+ "D13032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_3",
+   "2": "M_A3_3"
+  }
+ },
+ "D13041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_4",
+   "2": "+6V_A"
+  }
+ },
+ "D13042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_4",
+   "2": "M_A3_4"
+  }
+ },
+ "D13051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_5",
+   "2": "+6V_A"
+  }
+ },
+ "D13052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_5",
+   "2": "M_A3_5"
+  }
+ },
+ "D13061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_6",
+   "2": "+6V_A"
+  }
+ },
+ "D13062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_6",
+   "2": "M_A3_6"
+  }
+ },
+ "D13071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_7",
+   "2": "+6V_A"
+  }
+ },
+ "D13072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_7",
+   "2": "M_A3_7"
+  }
+ },
+ "D13081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_8",
+   "2": "+6V_A"
+  }
+ },
+ "D13082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_8",
+   "2": "M_A3_8"
+  }
+ },
+ "D13091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_9",
+   "2": "+6V_A"
+  }
+ },
+ "D13092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_9",
+   "2": "M_A3_9"
+  }
+ },
+ "D13101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_10",
+   "2": "+6V_A"
+  }
+ },
+ "D13102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_10",
+   "2": "M_A3_10"
+  }
+ },
+ "D13111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_11",
+   "2": "+6V_A"
+  }
+ },
+ "D13112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_11",
+   "2": "M_A3_11"
+  }
+ },
+ "D13121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_12",
+   "2": "+6V_A"
+  }
+ },
+ "D13122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_12",
+   "2": "M_A3_12"
+  }
+ },
+ "D13131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_13",
+   "2": "+6V_A"
+  }
+ },
+ "D13132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_13",
+   "2": "M_A3_13"
+  }
+ },
+ "D13141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_14",
+   "2": "+6V_A"
+  }
+ },
+ "D13142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_14",
+   "2": "M_A3_14"
+  }
+ },
+ "D13151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A3_15",
+   "2": "+6V_A"
+  }
+ },
+ "D13152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A3_15",
+   "2": "M_A3_15"
+  }
+ },
+ "U103": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_A",
+   "2": "SDO_A3",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_A2",
+   "22": "SDO_A2",
+   "1": "GND",
+   "5": "OUT_A2_0",
+   "6": "OUT_A2_1",
+   "7": "OUT_A2_2",
+   "8": "OUT_A2_3",
+   "9": "OUT_A2_4",
+   "10": "OUT_A2_5",
+   "11": "OUT_A2_6",
+   "12": "OUT_A2_7",
+   "13": "OUT_A2_8",
+   "14": "OUT_A2_9",
+   "15": "OUT_A2_10",
+   "16": "OUT_A2_11",
+   "17": "OUT_A2_12",
+   "18": "OUT_A2_13",
+   "19": "OUT_A2_14",
+   "20": "OUT_A2_15"
+  }
+ },
+ "R120": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": false,
+  "grupo": "U103",
+  "pads": {
+   "1": "REXT_A2",
+   "2": "GND"
+  }
+ },
+ "C27": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U103",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "D12001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_0",
+   "2": "+6V_A"
+  }
+ },
+ "D12002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_0",
+   "2": "M_A2_0"
+  }
+ },
+ "D12011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_1",
+   "2": "+6V_A"
+  }
+ },
+ "D12012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_1",
+   "2": "M_A2_1"
+  }
+ },
+ "D12021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_2",
+   "2": "+6V_A"
+  }
+ },
+ "D12022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_2",
+   "2": "M_A2_2"
+  }
+ },
+ "D12031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_3",
+   "2": "+6V_A"
+  }
+ },
+ "D12032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_3",
+   "2": "M_A2_3"
+  }
+ },
+ "D12041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_4",
+   "2": "+6V_A"
+  }
+ },
+ "D12042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_4",
+   "2": "M_A2_4"
+  }
+ },
+ "D12051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_5",
+   "2": "+6V_A"
+  }
+ },
+ "D12052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_5",
+   "2": "M_A2_5"
+  }
+ },
+ "D12061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_6",
+   "2": "+6V_A"
+  }
+ },
+ "D12062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_6",
+   "2": "M_A2_6"
+  }
+ },
+ "D12071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_7",
+   "2": "+6V_A"
+  }
+ },
+ "D12072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_7",
+   "2": "M_A2_7"
+  }
+ },
+ "D12081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_8",
+   "2": "+6V_A"
+  }
+ },
+ "D12082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_8",
+   "2": "M_A2_8"
+  }
+ },
+ "D12091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_9",
+   "2": "+6V_A"
+  }
+ },
+ "D12092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_9",
+   "2": "M_A2_9"
+  }
+ },
+ "D12101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_10",
+   "2": "+6V_A"
+  }
+ },
+ "D12102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_10",
+   "2": "M_A2_10"
+  }
+ },
+ "D12111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_11",
+   "2": "+6V_A"
+  }
+ },
+ "D12112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_11",
+   "2": "M_A2_11"
+  }
+ },
+ "D12121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_12",
+   "2": "+6V_A"
+  }
+ },
+ "D12122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_12",
+   "2": "M_A2_12"
+  }
+ },
+ "D12131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_13",
+   "2": "+6V_A"
+  }
+ },
+ "D12132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_13",
+   "2": "M_A2_13"
+  }
+ },
+ "D12141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_14",
+   "2": "+6V_A"
+  }
+ },
+ "D12142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_14",
+   "2": "M_A2_14"
+  }
+ },
+ "D12151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A2_15",
+   "2": "+6V_A"
+  }
+ },
+ "D12152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A2_15",
+   "2": "M_A2_15"
+  }
+ },
+ "U102": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_A",
+   "2": "SDO_A2",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_A1",
+   "22": "SDO_A1",
+   "1": "GND",
+   "5": "OUT_A1_0",
+   "6": "OUT_A1_1",
+   "7": "OUT_A1_2",
+   "8": "OUT_A1_3",
+   "9": "OUT_A1_4",
+   "10": "OUT_A1_5",
+   "11": "OUT_A1_6",
+   "12": "OUT_A1_7",
+   "13": "OUT_A1_8",
+   "14": "OUT_A1_9",
+   "15": "OUT_A1_10",
+   "16": "OUT_A1_11",
+   "17": "OUT_A1_12",
+   "18": "OUT_A1_13",
+   "19": "OUT_A1_14",
+   "20": "OUT_A1_15"
+  }
+ },
+ "R110": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": false,
+  "grupo": "U102",
+  "pads": {
+   "1": "REXT_A1",
+   "2": "GND"
+  }
+ },
+ "C28": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U102",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "D11001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_0",
+   "2": "+6V_A"
+  }
+ },
+ "D11002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_0",
+   "2": "M_A1_0"
+  }
+ },
+ "D11011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_1",
+   "2": "+6V_A"
+  }
+ },
+ "D11012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_1",
+   "2": "M_A1_1"
+  }
+ },
+ "D11021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_2",
+   "2": "+6V_A"
+  }
+ },
+ "D11022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_2",
+   "2": "M_A1_2"
+  }
+ },
+ "D11031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_3",
+   "2": "+6V_A"
+  }
+ },
+ "D11032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_3",
+   "2": "M_A1_3"
+  }
+ },
+ "D11041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_4",
+   "2": "+6V_A"
+  }
+ },
+ "D11042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_4",
+   "2": "M_A1_4"
+  }
+ },
+ "D11051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_5",
+   "2": "+6V_A"
+  }
+ },
+ "D11052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_5",
+   "2": "M_A1_5"
+  }
+ },
+ "D11061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_6",
+   "2": "+6V_A"
+  }
+ },
+ "D11062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_6",
+   "2": "M_A1_6"
+  }
+ },
+ "D11071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_7",
+   "2": "+6V_A"
+  }
+ },
+ "D11072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_7",
+   "2": "M_A1_7"
+  }
+ },
+ "D11081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_8",
+   "2": "+6V_A"
+  }
+ },
+ "D11082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_8",
+   "2": "M_A1_8"
+  }
+ },
+ "D11091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_9",
+   "2": "+6V_A"
+  }
+ },
+ "D11092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_9",
+   "2": "M_A1_9"
+  }
+ },
+ "D11101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_10",
+   "2": "+6V_A"
+  }
+ },
+ "D11102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_10",
+   "2": "M_A1_10"
+  }
+ },
+ "D11111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_11",
+   "2": "+6V_A"
+  }
+ },
+ "D11112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_11",
+   "2": "M_A1_11"
+  }
+ },
+ "D11121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_12",
+   "2": "+6V_A"
+  }
+ },
+ "D11122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_12",
+   "2": "M_A1_12"
+  }
+ },
+ "D11131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_13",
+   "2": "+6V_A"
+  }
+ },
+ "D11132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_13",
+   "2": "M_A1_13"
+  }
+ },
+ "D11141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_14",
+   "2": "+6V_A"
+  }
+ },
+ "D11142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_14",
+   "2": "M_A1_14"
+  }
+ },
+ "D11151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A1_15",
+   "2": "+6V_A"
+  }
+ },
+ "D11152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A1_15",
+   "2": "M_A1_15"
+  }
+ },
+ "U101": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_A",
+   "2": "SDO_A1",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_A0",
+   "22": "SDO_A0",
+   "1": "GND",
+   "5": "OUT_A0_0",
+   "6": "OUT_A0_1",
+   "7": "OUT_A0_2",
+   "8": "OUT_A0_3",
+   "9": "OUT_A0_4",
+   "10": "OUT_A0_5",
+   "11": "OUT_A0_6",
+   "12": "OUT_A0_7",
+   "13": "OUT_A0_8",
+   "14": "OUT_A0_9",
+   "15": "OUT_A0_10",
+   "16": "OUT_A0_11",
+   "17": "OUT_A0_12",
+   "18": "OUT_A0_13",
+   "19": "OUT_A0_14",
+   "20": "OUT_A0_15"
+  }
+ },
+ "R100": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": false,
+  "grupo": "U101",
+  "pads": {
+   "1": "REXT_A0",
+   "2": "GND"
+  }
+ },
+ "C29": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U101",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "D10001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_0",
+   "2": "+6V_A"
+  }
+ },
+ "D10002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_0",
+   "2": "M_A0_0"
+  }
+ },
+ "D10011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_1",
+   "2": "+6V_A"
+  }
+ },
+ "D10012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_1",
+   "2": "M_A0_1"
+  }
+ },
+ "D10021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_2",
+   "2": "+6V_A"
+  }
+ },
+ "D10022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_2",
+   "2": "M_A0_2"
+  }
+ },
+ "D10031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_3",
+   "2": "+6V_A"
+  }
+ },
+ "D10032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_3",
+   "2": "M_A0_3"
+  }
+ },
+ "D10041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_4",
+   "2": "+6V_A"
+  }
+ },
+ "D10042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_4",
+   "2": "M_A0_4"
+  }
+ },
+ "D10051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_5",
+   "2": "+6V_A"
+  }
+ },
+ "D10052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_5",
+   "2": "M_A0_5"
+  }
+ },
+ "D10061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_6",
+   "2": "+6V_A"
+  }
+ },
+ "D10062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_6",
+   "2": "M_A0_6"
+  }
+ },
+ "D10071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_7",
+   "2": "+6V_A"
+  }
+ },
+ "D10072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_7",
+   "2": "M_A0_7"
+  }
+ },
+ "D10081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_8",
+   "2": "+6V_A"
+  }
+ },
+ "D10082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_8",
+   "2": "M_A0_8"
+  }
+ },
+ "D10091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_9",
+   "2": "+6V_A"
+  }
+ },
+ "D10092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_9",
+   "2": "M_A0_9"
+  }
+ },
+ "D10101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_10",
+   "2": "+6V_A"
+  }
+ },
+ "D10102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_10",
+   "2": "M_A0_10"
+  }
+ },
+ "D10111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_11",
+   "2": "+6V_A"
+  }
+ },
+ "D10112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_11",
+   "2": "M_A0_11"
+  }
+ },
+ "D10121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_12",
+   "2": "+6V_A"
+  }
+ },
+ "D10122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_12",
+   "2": "M_A0_12"
+  }
+ },
+ "D10131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_13",
+   "2": "+6V_A"
+  }
+ },
+ "D10132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_13",
+   "2": "M_A0_13"
+  }
+ },
+ "D10141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_14",
+   "2": "+6V_A"
+  }
+ },
+ "D10142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_14",
+   "2": "M_A0_14"
+  }
+ },
+ "D10151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "M_A0_15",
+   "2": "+6V_A"
+  }
+ },
+ "D10152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_A0_15",
+   "2": "M_A0_15"
+  }
+ },
+ "U208": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_B",
+   "2": "SDO_A0",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_B7",
+   "22": "SDO_B7",
+   "1": "GND",
+   "5": "OUT_B7_0",
+   "6": "OUT_B7_1",
+   "7": "OUT_B7_2",
+   "8": "OUT_B7_3",
+   "9": "OUT_B7_4",
+   "10": "OUT_B7_5",
+   "11": "OUT_B7_6",
+   "12": "OUT_B7_7",
+   "13": "OUT_B7_8",
+   "14": "OUT_B7_9",
+   "15": "OUT_B7_10",
+   "16": "OUT_B7_11",
+   "17": "OUT_B7_12",
+   "18": "OUT_B7_13",
+   "19": "OUT_B7_14",
+   "20": "OUT_B7_15"
+  }
+ },
+ "R270": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": true,
+  "grupo": "U208",
+  "pads": {
+   "1": "REXT_B7",
+   "2": "GND"
+  }
+ },
+ "C30": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U208",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "D27001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_0",
+   "2": "+6V_B"
+  }
+ },
+ "D27002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_0",
+   "2": "M_B7_0"
+  }
+ },
+ "D27011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_1",
+   "2": "+6V_B"
+  }
+ },
+ "D27012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_1",
+   "2": "M_B7_1"
+  }
+ },
+ "D27021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_2",
+   "2": "+6V_B"
+  }
+ },
+ "D27022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_2",
+   "2": "M_B7_2"
+  }
+ },
+ "D27031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_3",
+   "2": "+6V_B"
+  }
+ },
+ "D27032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_3",
+   "2": "M_B7_3"
+  }
+ },
+ "D27041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_4",
+   "2": "+6V_B"
+  }
+ },
+ "D27042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_4",
+   "2": "M_B7_4"
+  }
+ },
+ "D27051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_5",
+   "2": "+6V_B"
+  }
+ },
+ "D27052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_5",
+   "2": "M_B7_5"
+  }
+ },
+ "D27061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_6",
+   "2": "+6V_B"
+  }
+ },
+ "D27062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_6",
+   "2": "M_B7_6"
+  }
+ },
+ "D27071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_7",
+   "2": "+6V_B"
+  }
+ },
+ "D27072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_7",
+   "2": "M_B7_7"
+  }
+ },
+ "D27081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_8",
+   "2": "+6V_B"
+  }
+ },
+ "D27082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_8",
+   "2": "M_B7_8"
+  }
+ },
+ "D27091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_9",
+   "2": "+6V_B"
+  }
+ },
+ "D27092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_9",
+   "2": "M_B7_9"
+  }
+ },
+ "D27101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_10",
+   "2": "+6V_B"
+  }
+ },
+ "D27102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_10",
+   "2": "M_B7_10"
+  }
+ },
+ "D27111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_11",
+   "2": "+6V_B"
+  }
+ },
+ "D27112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_11",
+   "2": "M_B7_11"
+  }
+ },
+ "D27121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_12",
+   "2": "+6V_B"
+  }
+ },
+ "D27122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_12",
+   "2": "M_B7_12"
+  }
+ },
+ "D27131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_13",
+   "2": "+6V_B"
+  }
+ },
+ "D27132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_13",
+   "2": "M_B7_13"
+  }
+ },
+ "D27141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_14",
+   "2": "+6V_B"
+  }
+ },
+ "D27142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_14",
+   "2": "M_B7_14"
+  }
+ },
+ "D27151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B7_15",
+   "2": "+6V_B"
+  }
+ },
+ "D27152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B7_15",
+   "2": "M_B7_15"
+  }
+ },
+ "U207": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_B",
+   "2": "SDO_B7",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_B6",
+   "22": "SDO_B6",
+   "1": "GND",
+   "5": "OUT_B6_0",
+   "6": "OUT_B6_1",
+   "7": "OUT_B6_2",
+   "8": "OUT_B6_3",
+   "9": "OUT_B6_4",
+   "10": "OUT_B6_5",
+   "11": "OUT_B6_6",
+   "12": "OUT_B6_7",
+   "13": "OUT_B6_8",
+   "14": "OUT_B6_9",
+   "15": "OUT_B6_10",
+   "16": "OUT_B6_11",
+   "17": "OUT_B6_12",
+   "18": "OUT_B6_13",
+   "19": "OUT_B6_14",
+   "20": "OUT_B6_15"
+  }
+ },
+ "R260": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": true,
+  "grupo": "U207",
+  "pads": {
+   "1": "REXT_B6",
+   "2": "GND"
+  }
+ },
+ "C31": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U207",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "D26001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_0",
+   "2": "+6V_B"
+  }
+ },
+ "D26002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_0",
+   "2": "M_B6_0"
+  }
+ },
+ "D26011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_1",
+   "2": "+6V_B"
+  }
+ },
+ "D26012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_1",
+   "2": "M_B6_1"
+  }
+ },
+ "D26021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_2",
+   "2": "+6V_B"
+  }
+ },
+ "D26022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_2",
+   "2": "M_B6_2"
+  }
+ },
+ "D26031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_3",
+   "2": "+6V_B"
+  }
+ },
+ "D26032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_3",
+   "2": "M_B6_3"
+  }
+ },
+ "D26041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_4",
+   "2": "+6V_B"
+  }
+ },
+ "D26042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_4",
+   "2": "M_B6_4"
+  }
+ },
+ "D26051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_5",
+   "2": "+6V_B"
+  }
+ },
+ "D26052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_5",
+   "2": "M_B6_5"
+  }
+ },
+ "D26061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_6",
+   "2": "+6V_B"
+  }
+ },
+ "D26062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_6",
+   "2": "M_B6_6"
+  }
+ },
+ "D26071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_7",
+   "2": "+6V_B"
+  }
+ },
+ "D26072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_7",
+   "2": "M_B6_7"
+  }
+ },
+ "D26081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_8",
+   "2": "+6V_B"
+  }
+ },
+ "D26082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_8",
+   "2": "M_B6_8"
+  }
+ },
+ "D26091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_9",
+   "2": "+6V_B"
+  }
+ },
+ "D26092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_9",
+   "2": "M_B6_9"
+  }
+ },
+ "D26101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_10",
+   "2": "+6V_B"
+  }
+ },
+ "D26102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_10",
+   "2": "M_B6_10"
+  }
+ },
+ "D26111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_11",
+   "2": "+6V_B"
+  }
+ },
+ "D26112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_11",
+   "2": "M_B6_11"
+  }
+ },
+ "D26121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_12",
+   "2": "+6V_B"
+  }
+ },
+ "D26122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_12",
+   "2": "M_B6_12"
+  }
+ },
+ "D26131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_13",
+   "2": "+6V_B"
+  }
+ },
+ "D26132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_13",
+   "2": "M_B6_13"
+  }
+ },
+ "D26141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_14",
+   "2": "+6V_B"
+  }
+ },
+ "D26142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_14",
+   "2": "M_B6_14"
+  }
+ },
+ "D26151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B6_15",
+   "2": "+6V_B"
+  }
+ },
+ "D26152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B6_15",
+   "2": "M_B6_15"
+  }
+ },
+ "U206": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_B",
+   "2": "SDO_B6",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_B5",
+   "22": "SDO_B5",
+   "1": "GND",
+   "5": "OUT_B5_0",
+   "6": "OUT_B5_1",
+   "7": "OUT_B5_2",
+   "8": "OUT_B5_3",
+   "9": "OUT_B5_4",
+   "10": "OUT_B5_5",
+   "11": "OUT_B5_6",
+   "12": "OUT_B5_7",
+   "13": "OUT_B5_8",
+   "14": "OUT_B5_9",
+   "15": "OUT_B5_10",
+   "16": "OUT_B5_11",
+   "17": "OUT_B5_12",
+   "18": "OUT_B5_13",
+   "19": "OUT_B5_14",
+   "20": "OUT_B5_15"
+  }
+ },
+ "R250": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": true,
+  "grupo": "U206",
+  "pads": {
+   "1": "REXT_B5",
+   "2": "GND"
+  }
+ },
+ "C32": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U206",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "D25001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_0",
+   "2": "+6V_B"
+  }
+ },
+ "D25002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_0",
+   "2": "M_B5_0"
+  }
+ },
+ "D25011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_1",
+   "2": "+6V_B"
+  }
+ },
+ "D25012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_1",
+   "2": "M_B5_1"
+  }
+ },
+ "D25021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_2",
+   "2": "+6V_B"
+  }
+ },
+ "D25022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_2",
+   "2": "M_B5_2"
+  }
+ },
+ "D25031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_3",
+   "2": "+6V_B"
+  }
+ },
+ "D25032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_3",
+   "2": "M_B5_3"
+  }
+ },
+ "D25041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_4",
+   "2": "+6V_B"
+  }
+ },
+ "D25042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_4",
+   "2": "M_B5_4"
+  }
+ },
+ "D25051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_5",
+   "2": "+6V_B"
+  }
+ },
+ "D25052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_5",
+   "2": "M_B5_5"
+  }
+ },
+ "D25061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_6",
+   "2": "+6V_B"
+  }
+ },
+ "D25062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_6",
+   "2": "M_B5_6"
+  }
+ },
+ "D25071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_7",
+   "2": "+6V_B"
+  }
+ },
+ "D25072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_7",
+   "2": "M_B5_7"
+  }
+ },
+ "D25081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_8",
+   "2": "+6V_B"
+  }
+ },
+ "D25082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_8",
+   "2": "M_B5_8"
+  }
+ },
+ "D25091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_9",
+   "2": "+6V_B"
+  }
+ },
+ "D25092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_9",
+   "2": "M_B5_9"
+  }
+ },
+ "D25101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_10",
+   "2": "+6V_B"
+  }
+ },
+ "D25102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_10",
+   "2": "M_B5_10"
+  }
+ },
+ "D25111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_11",
+   "2": "+6V_B"
+  }
+ },
+ "D25112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_11",
+   "2": "M_B5_11"
+  }
+ },
+ "D25121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_12",
+   "2": "+6V_B"
+  }
+ },
+ "D25122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_12",
+   "2": "M_B5_12"
+  }
+ },
+ "D25131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_13",
+   "2": "+6V_B"
+  }
+ },
+ "D25132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_13",
+   "2": "M_B5_13"
+  }
+ },
+ "D25141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_14",
+   "2": "+6V_B"
+  }
+ },
+ "D25142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_14",
+   "2": "M_B5_14"
+  }
+ },
+ "D25151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B5_15",
+   "2": "+6V_B"
+  }
+ },
+ "D25152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B5_15",
+   "2": "M_B5_15"
+  }
+ },
+ "U205": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_B",
+   "2": "SDO_B5",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_B4",
+   "22": "SDO_B4",
+   "1": "GND",
+   "5": "OUT_B4_0",
+   "6": "OUT_B4_1",
+   "7": "OUT_B4_2",
+   "8": "OUT_B4_3",
+   "9": "OUT_B4_4",
+   "10": "OUT_B4_5",
+   "11": "OUT_B4_6",
+   "12": "OUT_B4_7",
+   "13": "OUT_B4_8",
+   "14": "OUT_B4_9",
+   "15": "OUT_B4_10",
+   "16": "OUT_B4_11",
+   "17": "OUT_B4_12",
+   "18": "OUT_B4_13",
+   "19": "OUT_B4_14",
+   "20": "OUT_B4_15"
+  }
+ },
+ "R240": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": true,
+  "grupo": "U205",
+  "pads": {
+   "1": "REXT_B4",
+   "2": "GND"
+  }
+ },
+ "C33": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U205",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "D24001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_0",
+   "2": "+6V_B"
+  }
+ },
+ "D24002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_0",
+   "2": "M_B4_0"
+  }
+ },
+ "D24011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_1",
+   "2": "+6V_B"
+  }
+ },
+ "D24012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_1",
+   "2": "M_B4_1"
+  }
+ },
+ "D24021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_2",
+   "2": "+6V_B"
+  }
+ },
+ "D24022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_2",
+   "2": "M_B4_2"
+  }
+ },
+ "D24031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_3",
+   "2": "+6V_B"
+  }
+ },
+ "D24032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_3",
+   "2": "M_B4_3"
+  }
+ },
+ "D24041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_4",
+   "2": "+6V_B"
+  }
+ },
+ "D24042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_4",
+   "2": "M_B4_4"
+  }
+ },
+ "D24051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_5",
+   "2": "+6V_B"
+  }
+ },
+ "D24052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_5",
+   "2": "M_B4_5"
+  }
+ },
+ "D24061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_6",
+   "2": "+6V_B"
+  }
+ },
+ "D24062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_6",
+   "2": "M_B4_6"
+  }
+ },
+ "D24071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_7",
+   "2": "+6V_B"
+  }
+ },
+ "D24072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_7",
+   "2": "M_B4_7"
+  }
+ },
+ "D24081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_8",
+   "2": "+6V_B"
+  }
+ },
+ "D24082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_8",
+   "2": "M_B4_8"
+  }
+ },
+ "D24091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_9",
+   "2": "+6V_B"
+  }
+ },
+ "D24092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_9",
+   "2": "M_B4_9"
+  }
+ },
+ "D24101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_10",
+   "2": "+6V_B"
+  }
+ },
+ "D24102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_10",
+   "2": "M_B4_10"
+  }
+ },
+ "D24111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_11",
+   "2": "+6V_B"
+  }
+ },
+ "D24112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_11",
+   "2": "M_B4_11"
+  }
+ },
+ "D24121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_12",
+   "2": "+6V_B"
+  }
+ },
+ "D24122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_12",
+   "2": "M_B4_12"
+  }
+ },
+ "D24131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_13",
+   "2": "+6V_B"
+  }
+ },
+ "D24132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_13",
+   "2": "M_B4_13"
+  }
+ },
+ "D24141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_14",
+   "2": "+6V_B"
+  }
+ },
+ "D24142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_14",
+   "2": "M_B4_14"
+  }
+ },
+ "D24151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B4_15",
+   "2": "+6V_B"
+  }
+ },
+ "D24152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B4_15",
+   "2": "M_B4_15"
+  }
+ },
+ "U204": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_B",
+   "2": "SDO_B4",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_B3",
+   "22": "SDO_B3",
+   "1": "GND",
+   "5": "OUT_B3_0",
+   "6": "OUT_B3_1",
+   "7": "OUT_B3_2",
+   "8": "OUT_B3_3",
+   "9": "OUT_B3_4",
+   "10": "OUT_B3_5",
+   "11": "OUT_B3_6",
+   "12": "OUT_B3_7",
+   "13": "OUT_B3_8",
+   "14": "OUT_B3_9",
+   "15": "OUT_B3_10",
+   "16": "OUT_B3_11",
+   "17": "OUT_B3_12",
+   "18": "OUT_B3_13",
+   "19": "OUT_B3_14",
+   "20": "OUT_B3_15"
+  }
+ },
+ "R230": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": true,
+  "grupo": "U204",
+  "pads": {
+   "1": "REXT_B3",
+   "2": "GND"
+  }
+ },
+ "C34": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U204",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "D23001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_0",
+   "2": "+6V_B"
+  }
+ },
+ "D23002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_0",
+   "2": "M_B3_0"
+  }
+ },
+ "D23011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_1",
+   "2": "+6V_B"
+  }
+ },
+ "D23012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_1",
+   "2": "M_B3_1"
+  }
+ },
+ "D23021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_2",
+   "2": "+6V_B"
+  }
+ },
+ "D23022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_2",
+   "2": "M_B3_2"
+  }
+ },
+ "D23031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_3",
+   "2": "+6V_B"
+  }
+ },
+ "D23032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_3",
+   "2": "M_B3_3"
+  }
+ },
+ "D23041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_4",
+   "2": "+6V_B"
+  }
+ },
+ "D23042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_4",
+   "2": "M_B3_4"
+  }
+ },
+ "D23051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_5",
+   "2": "+6V_B"
+  }
+ },
+ "D23052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_5",
+   "2": "M_B3_5"
+  }
+ },
+ "D23061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_6",
+   "2": "+6V_B"
+  }
+ },
+ "D23062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_6",
+   "2": "M_B3_6"
+  }
+ },
+ "D23071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_7",
+   "2": "+6V_B"
+  }
+ },
+ "D23072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_7",
+   "2": "M_B3_7"
+  }
+ },
+ "D23081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_8",
+   "2": "+6V_B"
+  }
+ },
+ "D23082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_8",
+   "2": "M_B3_8"
+  }
+ },
+ "D23091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_9",
+   "2": "+6V_B"
+  }
+ },
+ "D23092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_9",
+   "2": "M_B3_9"
+  }
+ },
+ "D23101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_10",
+   "2": "+6V_B"
+  }
+ },
+ "D23102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_10",
+   "2": "M_B3_10"
+  }
+ },
+ "D23111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_11",
+   "2": "+6V_B"
+  }
+ },
+ "D23112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_11",
+   "2": "M_B3_11"
+  }
+ },
+ "D23121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_12",
+   "2": "+6V_B"
+  }
+ },
+ "D23122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_12",
+   "2": "M_B3_12"
+  }
+ },
+ "D23131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_13",
+   "2": "+6V_B"
+  }
+ },
+ "D23132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_13",
+   "2": "M_B3_13"
+  }
+ },
+ "D23141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_14",
+   "2": "+6V_B"
+  }
+ },
+ "D23142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_14",
+   "2": "M_B3_14"
+  }
+ },
+ "D23151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B3_15",
+   "2": "+6V_B"
+  }
+ },
+ "D23152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B3_15",
+   "2": "M_B3_15"
+  }
+ },
+ "U203": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_B",
+   "2": "SDO_B3",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_B2",
+   "22": "SDO_B2",
+   "1": "GND",
+   "5": "OUT_B2_0",
+   "6": "OUT_B2_1",
+   "7": "OUT_B2_2",
+   "8": "OUT_B2_3",
+   "9": "OUT_B2_4",
+   "10": "OUT_B2_5",
+   "11": "OUT_B2_6",
+   "12": "OUT_B2_7",
+   "13": "OUT_B2_8",
+   "14": "OUT_B2_9",
+   "15": "OUT_B2_10",
+   "16": "OUT_B2_11",
+   "17": "OUT_B2_12",
+   "18": "OUT_B2_13",
+   "19": "OUT_B2_14",
+   "20": "OUT_B2_15"
+  }
+ },
+ "R220": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": true,
+  "grupo": "U203",
+  "pads": {
+   "1": "REXT_B2",
+   "2": "GND"
+  }
+ },
+ "C35": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U203",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "D22001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_0",
+   "2": "+6V_B"
+  }
+ },
+ "D22002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_0",
+   "2": "M_B2_0"
+  }
+ },
+ "D22011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_1",
+   "2": "+6V_B"
+  }
+ },
+ "D22012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_1",
+   "2": "M_B2_1"
+  }
+ },
+ "D22021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_2",
+   "2": "+6V_B"
+  }
+ },
+ "D22022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_2",
+   "2": "M_B2_2"
+  }
+ },
+ "D22031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_3",
+   "2": "+6V_B"
+  }
+ },
+ "D22032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_3",
+   "2": "M_B2_3"
+  }
+ },
+ "D22041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_4",
+   "2": "+6V_B"
+  }
+ },
+ "D22042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_4",
+   "2": "M_B2_4"
+  }
+ },
+ "D22051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_5",
+   "2": "+6V_B"
+  }
+ },
+ "D22052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_5",
+   "2": "M_B2_5"
+  }
+ },
+ "D22061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_6",
+   "2": "+6V_B"
+  }
+ },
+ "D22062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_6",
+   "2": "M_B2_6"
+  }
+ },
+ "D22071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_7",
+   "2": "+6V_B"
+  }
+ },
+ "D22072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_7",
+   "2": "M_B2_7"
+  }
+ },
+ "D22081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_8",
+   "2": "+6V_B"
+  }
+ },
+ "D22082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_8",
+   "2": "M_B2_8"
+  }
+ },
+ "D22091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_9",
+   "2": "+6V_B"
+  }
+ },
+ "D22092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_9",
+   "2": "M_B2_9"
+  }
+ },
+ "D22101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_10",
+   "2": "+6V_B"
+  }
+ },
+ "D22102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_10",
+   "2": "M_B2_10"
+  }
+ },
+ "D22111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_11",
+   "2": "+6V_B"
+  }
+ },
+ "D22112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_11",
+   "2": "M_B2_11"
+  }
+ },
+ "D22121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_12",
+   "2": "+6V_B"
+  }
+ },
+ "D22122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_12",
+   "2": "M_B2_12"
+  }
+ },
+ "D22131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_13",
+   "2": "+6V_B"
+  }
+ },
+ "D22132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_13",
+   "2": "M_B2_13"
+  }
+ },
+ "D22141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_14",
+   "2": "+6V_B"
+  }
+ },
+ "D22142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_14",
+   "2": "M_B2_14"
+  }
+ },
+ "D22151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B2_15",
+   "2": "+6V_B"
+  }
+ },
+ "D22152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B2_15",
+   "2": "M_B2_15"
+  }
+ },
+ "U202": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_B",
+   "2": "SDO_B2",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_B1",
+   "22": "SDO_B1",
+   "1": "GND",
+   "5": "OUT_B1_0",
+   "6": "OUT_B1_1",
+   "7": "OUT_B1_2",
+   "8": "OUT_B1_3",
+   "9": "OUT_B1_4",
+   "10": "OUT_B1_5",
+   "11": "OUT_B1_6",
+   "12": "OUT_B1_7",
+   "13": "OUT_B1_8",
+   "14": "OUT_B1_9",
+   "15": "OUT_B1_10",
+   "16": "OUT_B1_11",
+   "17": "OUT_B1_12",
+   "18": "OUT_B1_13",
+   "19": "OUT_B1_14",
+   "20": "OUT_B1_15"
+  }
+ },
+ "R210": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": true,
+  "grupo": "U202",
+  "pads": {
+   "1": "REXT_B1",
+   "2": "GND"
+  }
+ },
+ "C36": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U202",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "D21001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_0",
+   "2": "+6V_B"
+  }
+ },
+ "D21002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_0",
+   "2": "M_B1_0"
+  }
+ },
+ "D21011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_1",
+   "2": "+6V_B"
+  }
+ },
+ "D21012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_1",
+   "2": "M_B1_1"
+  }
+ },
+ "D21021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_2",
+   "2": "+6V_B"
+  }
+ },
+ "D21022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_2",
+   "2": "M_B1_2"
+  }
+ },
+ "D21031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_3",
+   "2": "+6V_B"
+  }
+ },
+ "D21032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_3",
+   "2": "M_B1_3"
+  }
+ },
+ "D21041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_4",
+   "2": "+6V_B"
+  }
+ },
+ "D21042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_4",
+   "2": "M_B1_4"
+  }
+ },
+ "D21051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_5",
+   "2": "+6V_B"
+  }
+ },
+ "D21052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_5",
+   "2": "M_B1_5"
+  }
+ },
+ "D21061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_6",
+   "2": "+6V_B"
+  }
+ },
+ "D21062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_6",
+   "2": "M_B1_6"
+  }
+ },
+ "D21071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_7",
+   "2": "+6V_B"
+  }
+ },
+ "D21072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_7",
+   "2": "M_B1_7"
+  }
+ },
+ "D21081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_8",
+   "2": "+6V_B"
+  }
+ },
+ "D21082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_8",
+   "2": "M_B1_8"
+  }
+ },
+ "D21091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_9",
+   "2": "+6V_B"
+  }
+ },
+ "D21092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_9",
+   "2": "M_B1_9"
+  }
+ },
+ "D21101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_10",
+   "2": "+6V_B"
+  }
+ },
+ "D21102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_10",
+   "2": "M_B1_10"
+  }
+ },
+ "D21111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_11",
+   "2": "+6V_B"
+  }
+ },
+ "D21112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_11",
+   "2": "M_B1_11"
+  }
+ },
+ "D21121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_12",
+   "2": "+6V_B"
+  }
+ },
+ "D21122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_12",
+   "2": "M_B1_12"
+  }
+ },
+ "D21131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_13",
+   "2": "+6V_B"
+  }
+ },
+ "D21132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_13",
+   "2": "M_B1_13"
+  }
+ },
+ "D21141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_14",
+   "2": "+6V_B"
+  }
+ },
+ "D21142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_14",
+   "2": "M_B1_14"
+  }
+ },
+ "D21151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B1_15",
+   "2": "+6V_B"
+  }
+ },
+ "D21152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B1_15",
+   "2": "M_B1_15"
+  }
+ },
+ "U201": {
+  "huella": "Package_SO:SSOP-24_3.9x8.7mm_P0.635mm",
+  "valor": "TLC5927IDBQR",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "24": "+3V3_B",
+   "2": "SDO_B1",
+   "3": "CLK_L",
+   "4": "LAT_L",
+   "21": "OE_L",
+   "23": "REXT_B0",
+   "22": "SDO_B0",
+   "1": "GND",
+   "5": "OUT_B0_0",
+   "6": "OUT_B0_1",
+   "7": "OUT_B0_2",
+   "8": "OUT_B0_3",
+   "9": "OUT_B0_4",
+   "10": "OUT_B0_5",
+   "11": "OUT_B0_6",
+   "12": "OUT_B0_7",
+   "13": "OUT_B0_8",
+   "14": "OUT_B0_9",
+   "15": "OUT_B0_10",
+   "16": "OUT_B0_11",
+   "17": "OUT_B0_12",
+   "18": "OUT_B0_13",
+   "19": "OUT_B0_14",
+   "20": "OUT_B0_15"
+  }
+ },
+ "R200": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "931",
+  "dnp": true,
+  "grupo": "U201",
+  "pads": {
+   "1": "REXT_B0",
+   "2": "GND"
+  }
+ },
+ "C37": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": true,
+  "grupo": "U201",
+  "pads": {
+   "1": "+3V3_B",
+   "2": "GND"
+  }
+ },
+ "D20001": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_0",
+   "2": "+6V_B"
+  }
+ },
+ "D20002": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_0",
+   "2": "M_B0_0"
+  }
+ },
+ "D20011": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_1",
+   "2": "+6V_B"
+  }
+ },
+ "D20012": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_1",
+   "2": "M_B0_1"
+  }
+ },
+ "D20021": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_2",
+   "2": "+6V_B"
+  }
+ },
+ "D20022": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_2",
+   "2": "M_B0_2"
+  }
+ },
+ "D20031": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_3",
+   "2": "+6V_B"
+  }
+ },
+ "D20032": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_3",
+   "2": "M_B0_3"
+  }
+ },
+ "D20041": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_4",
+   "2": "+6V_B"
+  }
+ },
+ "D20042": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_4",
+   "2": "M_B0_4"
+  }
+ },
+ "D20051": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_5",
+   "2": "+6V_B"
+  }
+ },
+ "D20052": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_5",
+   "2": "M_B0_5"
+  }
+ },
+ "D20061": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_6",
+   "2": "+6V_B"
+  }
+ },
+ "D20062": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_6",
+   "2": "M_B0_6"
+  }
+ },
+ "D20071": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_7",
+   "2": "+6V_B"
+  }
+ },
+ "D20072": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_7",
+   "2": "M_B0_7"
+  }
+ },
+ "D20081": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_8",
+   "2": "+6V_B"
+  }
+ },
+ "D20082": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_8",
+   "2": "M_B0_8"
+  }
+ },
+ "D20091": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_9",
+   "2": "+6V_B"
+  }
+ },
+ "D20092": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_9",
+   "2": "M_B0_9"
+  }
+ },
+ "D20101": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_10",
+   "2": "+6V_B"
+  }
+ },
+ "D20102": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_10",
+   "2": "M_B0_10"
+  }
+ },
+ "D20111": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_11",
+   "2": "+6V_B"
+  }
+ },
+ "D20112": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_11",
+   "2": "M_B0_11"
+  }
+ },
+ "D20121": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_12",
+   "2": "+6V_B"
+  }
+ },
+ "D20122": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_12",
+   "2": "M_B0_12"
+  }
+ },
+ "D20131": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_13",
+   "2": "+6V_B"
+  }
+ },
+ "D20132": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_13",
+   "2": "M_B0_13"
+  }
+ },
+ "D20141": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_14",
+   "2": "+6V_B"
+  }
+ },
+ "D20142": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_14",
+   "2": "M_B0_14"
+  }
+ },
+ "D20151": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "M_B0_15",
+   "2": "+6V_B"
+  }
+ },
+ "D20152": {
+  "huella": "LED_THT:LED_Oval_W5.2mm_H3.8mm",
+  "valor": "C5SMF-AJS-CU0V0342",
+  "dnp": true,
+  "grupo": "",
+  "pads": {
+   "1": "OUT_B0_15",
+   "2": "M_B0_15"
+  }
+ },
+ "R301": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "0",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "SDO_A0",
+   "2": "SDO_FIN"
+  }
+ },
+ "R302": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "0",
+  "dnp": true,
+  "grupo": "U5",
+  "pads": {
+   "1": "SDO_B0",
+   "2": "SDO_FIN"
+  }
+ },
+ "U5": {
+  "huella": "Package_SO:TSSOP-20_4.4x6.5mm_P0.65mm",
+  "valor": "SN74LVC245APWR",
+  "dnp": false,
+  "grupo": "",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "CLK_IN",
+   "3": "LAT_IN",
+   "4": "OE_IN",
+   "5": "CLK_IN",
+   "6": "LAT_IN",
+   "7": "OE_IN",
+   "8": "DAT_IN",
+   "9": "SDO_FIN",
+   "10": "GND",
+   "11": "B8_BUF",
+   "12": "B7_BUF",
+   "13": "B6_BUF",
+   "14": "B5_BUF",
+   "15": "B4_BUF",
+   "16": "B3_BUF",
+   "17": "B2_BUF",
+   "18": "B1_BUF",
+   "19": "GND",
+   "20": "+3V3_A"
+  }
+ },
+ "C38": {
+  "huella": "Capacitor_SMD:C_0603_1608Metric",
+  "valor": "100nF",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "+3V3_A",
+   "2": "GND"
+  }
+ },
+ "R23": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "33",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "B1_BUF",
+   "2": "CLK_L"
+  }
+ },
+ "R24": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "33",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "B2_BUF",
+   "2": "LAT_L"
+  }
+ },
+ "R25": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "33",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "B3_BUF",
+   "2": "OE_L"
+  }
+ },
+ "R26": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "33",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "B4_BUF",
+   "2": "CLK_OUT"
+  }
+ },
+ "R27": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "33",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "B5_BUF",
+   "2": "LAT_OUT"
+  }
+ },
+ "R28": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "33",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "B6_BUF",
+   "2": "OE_OUT"
+  }
+ },
+ "R29": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "33",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "B7_BUF",
+   "2": "SDI_A7"
+  }
+ },
+ "R30": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "33",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "B8_BUF",
+   "2": "DAT_OUT"
+  }
+ },
+ "R31": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "10k",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "CLK_IN",
+   "2": "GND"
+  }
+ },
+ "R32": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "10k",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "LAT_IN",
+   "2": "GND"
+  }
+ },
+ "R33": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "10k",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "DAT_IN",
+   "2": "GND"
+  }
+ },
+ "R34": {
+  "huella": "Resistor_SMD:R_0603_1608Metric",
+  "valor": "10k",
+  "dnp": false,
+  "grupo": "U5",
+  "pads": {
+   "1": "OE_IN",
+   "2": "+3V3_A"
+  }
+ },
+ "H1": {
+  "huella": "MountingHole:MountingHole_4.3mm_M4",
+  "valor": "M4",
+  "dnp": false,
+  "grupo": "",
+  "pads": {}
+ },
+ "H2": {
+  "huella": "MountingHole:MountingHole_4.3mm_M4",
+  "valor": "M4",
+  "dnp": false,
+  "grupo": "",
+  "pads": {}
+ },
+ "H3": {
+  "huella": "MountingHole:MountingHole_4.3mm_M4",
+  "valor": "M4",
+  "dnp": false,
+  "grupo": "",
+  "pads": {}
+ },
+ "H4": {
+  "huella": "MountingHole:MountingHole_4.3mm_M4",
+  "valor": "M4",
+  "dnp": false,
+  "grupo": "",
+  "pads": {}
+ }
+}

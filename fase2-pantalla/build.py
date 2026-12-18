@@ -36,7 +36,8 @@ def escribir_memoria(resultados) -> int:
         "## Matriz",
         "",
         f"- Paso P{p.PASO:g}; matriz de {p.MATRIZ[0]} x {p.MATRIZ[1]} = {p.PIXELES} píxeles, "
-        f"{p.PIXELES * p.LEDS_POR_PIXEL} LED ámbar.",
+        f"{p.PIXELES * p.LEDS_POR_PIXEL} LED ámbar ({p.CADENAS_POR_PIXEL} cadenas de {p.LEDS_POR_CADENA} por píxel; "
+        "el prototipo monta una).",
         f"- {p.MODULOS[0]} x {p.MODULOS[1]} = {p.MODULOS[0] * p.MODULOS[1]} módulos de "
         f"{p.MODULO_MM[0]:.0f} x {p.MODULO_MM[1]:.0f} mm ({p.MODULO_PX[0]} x {p.MODULO_PX[1]} px).",
         f"- Área activa de {p.AREA_ACTIVA[0]:.0f} x {p.AREA_ACTIVA[1]:.0f} mm en un gabinete de "
@@ -62,7 +63,7 @@ def escribir_memoria(resultados) -> int:
         f"- Píxeles encendidos en el catálogo: {opt['fraccion_encendida_media']:.0%} de media, "
         f"{opt['fraccion_encendida_max']:.0%} como máximo.",
         f"- Potencia con todo encendido al 100 %: {opt['potencia_pico_w']:.0f} W. "
-        f"Por columna: {opt['potencia_columna_w']:.0f} W en una fuente de {p.POTENCIA_FUENTE_W} W.",
+        f"Por columna: {opt['potencia_columna_w']:.0f} W, {opt['corriente_columna_24v_a']:.1f} A en su bus de 24 V.",
         f"- Mensaje más cargado del catálogo, a pleno sol: {opt['potencia_mensaje_max_w']:.0f} W.",
         "",
         "| Período | Horas | Brillo | Potencia media (W) |",

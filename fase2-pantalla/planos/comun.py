@@ -6,6 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 from comun.lamina import Lamina  # noqa: E402,F401
 
 PROYECTO = "LETRERO LED SOLAR VMS — FASE 2: PANTALLA"
+REVISION = "B"  # rev. B: agujeros del módulo, rieles de 50 mm y bus de 24 V (Fase 3)
 
 
 class Vista:

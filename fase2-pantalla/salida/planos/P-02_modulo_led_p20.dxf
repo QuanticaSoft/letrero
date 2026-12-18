@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461392.923009259
+2461392.962800926
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461392.923020833
+2461392.9628125
   9
 $TDUUPDATE
  40
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{4E59EE22-7478-4DD4-A27A-DBC7E712C6C3}
+{D192E881-FAEF-48FD-AE80-69963EE92537}
   9
 $VERSIONGUID
   2
-{76802A7D-DA08-495B-816B-67933C2D3BE5}
+{084770E4-90B4-4D6D-B0FC-5FD6BF3445CA}
   9
 $EXTNAMES
 290
@@ -7415,13 +7415,13 @@ AcDbLine
  10
 68.0
  20
-480.0
+470.0
  30
 0.0
  11
 55.0
  21
-480.0
+470.0
  31
 0.0
   0
@@ -7469,7 +7469,7 @@ _CLOSEDFILLED
  10
 58.0
  20
-480.0
+470.0
  30
 0.0
  41
@@ -7523,7 +7523,7 @@ AcDbLine
  10
 58.0
  20
-484.0
+474.0
  30
 0.0
  11
@@ -7549,7 +7549,7 @@ AcDbMText
  10
 54.2
  20
-485.0
+480.0
  30
 0.0
  40
@@ -7557,7 +7557,7 @@ AcDbMText
  71
 5
   1
-10
+20
   7
 OpenSans
  50
@@ -7577,7 +7577,7 @@ AcDbPoint
  10
 58.0
  20
-480.0
+470.0
  30
 0.0
   0
@@ -7595,7 +7595,7 @@ AcDbPoint
  10
 70.0
  20
-480.0
+470.0
  30
 0.0
   0
@@ -9051,7 +9051,7 @@ AcDbText
  40
 4.4
   1
-REV. A   UNIDADES: mm
+REV. B   UNIDADES: mm
   7
 OpenSans
  11
@@ -17701,7 +17701,7 @@ AcDbCircle
  10
 90.0
  20
-340.0
+350.0
  30
 0.0
  40
@@ -17721,7 +17721,7 @@ AcDbCircle
  10
 90.0
  20
-480.0
+470.0
  30
 0.0
  40
@@ -17741,7 +17741,7 @@ AcDbCircle
  10
 370.0
  20
-340.0
+350.0
  30
 0.0
  40
@@ -17761,7 +17761,7 @@ AcDbCircle
  10
 370.0
  20
-480.0
+470.0
  30
 0.0
  40
@@ -18111,13 +18111,13 @@ COTA
  10
 58.0
  20
-480.0
+470.0
  30
 0.0
  11
 54.2
  21
-485.0
+480.0
  31
 0.0
  70
@@ -18131,7 +18131,7 @@ AcDbAlignedDimension
  13
 70.0
  23
-480.0
+470.0
  33
 0.0
  14
@@ -18361,7 +18361,7 @@ AcDbCircle
  10
 90.0
  20
-100.0
+110.0
  30
 0.0
  40
@@ -18381,7 +18381,7 @@ AcDbCircle
  10
 90.0
  20
-100.0
+110.0
  30
 0.0
  40
@@ -18401,7 +18401,7 @@ AcDbCircle
  10
 90.0
  20
-240.0
+230.0
  30
 0.0
  40
@@ -18421,7 +18421,7 @@ AcDbCircle
  10
 90.0
  20
-240.0
+230.0
  30
 0.0
  40
@@ -18441,7 +18441,7 @@ AcDbCircle
  10
 370.0
  20
-100.0
+110.0
  30
 0.0
  40
@@ -18461,7 +18461,7 @@ AcDbCircle
  10
 370.0
  20
-100.0
+110.0
  30
 0.0
  40
@@ -18481,7 +18481,7 @@ AcDbCircle
  10
 370.0
  20
-240.0
+230.0
  30
 0.0
  40
@@ -18501,7 +18501,7 @@ AcDbCircle
  10
 370.0
  20
-240.0
+230.0
  30
 0.0
  40
@@ -19111,7 +19111,7 @@ AcDbText
  40
 4.0
   1
-+6 V / GND (entrada y puente)
++24 V / GND (entrada y puente al módulo de arriba)
   7
 OpenSans
  11
@@ -20045,13 +20045,13 @@ AcDbLine
  10
 470.0
  20
-340.0
+350.0
  30
 0.0
  11
 502.6
  21
-340.0
+350.0
  31
 0.0
   0
@@ -20069,13 +20069,13 @@ AcDbLine
  10
 470.0
  20
-480.0
+470.0
  30
 0.0
  11
 502.6
  21
-480.0
+470.0
  31
 0.0
   0
@@ -20743,7 +20743,7 @@ AcDbText
  40
 3.8
   1
-128 / 256
+128 / 512
   7
 OpenSans
  11
@@ -20927,7 +20927,7 @@ AcDbText
  40
 3.8
   1
-Ovalado de 5 mm (haz a definir, EN 12966)
+Cree C5SMF-AJS ovalado de 5 mm
   7
 OpenSans
  11
@@ -21111,7 +21111,7 @@ AcDbText
  40
 3.8
   1
-18.2 mA (máx. 20 mA)
+17.9 mA (máx. 20 mA)
   7
 OpenSans
  11
@@ -21203,7 +21203,7 @@ AcDbText
  40
 3.8
   1
-6 V CC
+24 V CC; buck a 6 V en el módulo
   7
 OpenSans
  11
@@ -21295,7 +21295,7 @@ AcDbText
  40
 3.8
   1
-2.33 A / 14.0 W
+4.59 A / 27.6 W
   7
 OpenSans
  11
@@ -23251,7 +23251,7 @@ AcDbText
  40
 4.0
   1
-1. Cada módulo es un registro de desplazamiento de 128 bits:
+1. Cada módulo es un registro de desplazamiento de 256 bits (128 con 2 LED):
   7
 OpenSans
  11
@@ -23387,7 +23387,7 @@ AcDbText
  40
 4.0
   1
-3. Los 2 LED de un píxel van en serie en un mismo canal:
+3. Por píxel, 2 cadenas de 2 LED en serie, cada una en un canal:
   7
 OpenSans
  11
@@ -23421,7 +23421,7 @@ AcDbText
  40
 4.0
   1
-   2 x 2.5 V + 0.6 V del driver = 5.6 V ≤ 6 V.
+   2 x 2.6 V + 0.6 V del driver = 5.8 V ≤ 6 V. El prototipo monta 1 cadena.
   7
 OpenSans
  11
@@ -24639,7 +24639,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-18T02:09:08.623662+00:00
+1.4.5 @ 2026-12-18T03:06:26.748317+00:00
   0
 VISUALSTYLE
   5
@@ -25351,7 +25351,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-18T02:09:09.611736+00:00
+1.4.5 @ 2026-12-18T03:06:27.788315+00:00
   0
 ENDSEC
   0

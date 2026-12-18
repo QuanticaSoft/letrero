@@ -2,14 +2,14 @@
 import params as p
 from calc.acople_fase1 import alto_oreja, perno_viga_sobre_techo
 from calc.gabinete import MARGEN_VENTANA, calcular as calcular_gabinete
-from planos.comun import PROYECTO, Lamina, Vista
+from planos.comun import PROYECTO, REVISION, Lamina, Vista
 
 ESCALA = 15
 W, H = p.GABINETE_ANCHO, p.GABINETE_ALTO
 AW, AH = p.AREA_ACTIVA
 VANO = (AW + 2 * MARGEN_VENTANA, AH + 2 * MARGEN_VENTANA)
 COLUMNAS_X = [-AW / 2 + (i + 0.5) * p.MODULO_MM[0] for i in range(p.MODULOS[0])]
-FUENTE_MM = (159, 97)  # fuente de 150 W en caja metálica, medida típica de catálogo; se confirma en la Fase 3
+CAJA_24V_MM = (200, 120)  # caja de fusibles del bus de 24 V (rev. B: sin fuentes de 6 V, ver Fase 3)
 
 
 def _frente(l: Lamina, ox, oy):
@@ -51,16 +51,15 @@ def _dorso(l: Lamina, ox, oy, agujeros):
     v.rect(-W / 2, -H / 2, W, H)
     for x in p.REFUERZOS_X:
         v.rect_centro(x, 0, p.REFUERZO["ancho"], H - 2 * p.ESPESOR_CHAPA_AL, "OCULTO")
-    for x in COLUMNAS_X:
-        v.rect_centro(-x, AH / 2 - p.MODULO_MM[1] * 1.5, FUENTE_MM[1], FUENTE_MM[0], "OCULTO")
+    v.rect_centro(-(W / 2 - 70), -H / 2 + 230, CAJA_24V_MM[1], CAJA_24V_MM[0], "OCULTO")
     v.rect_centro(-(W / 2 - 70), 0, 110, 300, "OCULTO")
     for sx in (-1, 1):
         v.rect(sx * 900 - p.OREJA["ancho"] / 2, H / 2 - p.OREJA["solape"], p.OREJA["ancho"], alto_oreja())
     for x, z, _ in agujeros:
         v.circulo((-x, z), 5.5)
     v.etiqueta((-(W / 2 - 70), 100), (-700, H / 2 + 150), "Controlador, 4G y GPS")
-    v.etiqueta((-COLUMNAS_X[2], AH / 2 - 160), (200, H / 2 + 150),
-               f"{p.FUENTES} fuentes de {p.POTENCIA_FUENTE_W} W (una por columna)")
+    v.etiqueta((-(W / 2 - 70), -H / 2 + 230), (200, H / 2 + 150),
+               f"Caja de 24 V: {p.COLUMNAS_BUS} salidas con fusible (una por columna)")
     xs = sorted({-x for x, _, u in agujeros if u == "poste"})
     zs = sorted({z for _, z, u in agujeros if u == "poste"})
     v.cota_h((xs[0], zs[0]), (xs[1], zs[0]), -H / 2 - 150, f"{xs[1] - xs[0]:.0f} POSTES BA-02")
@@ -95,9 +94,10 @@ def _detalle(l: Lamina, ox, oy, k):
     y_ref = p.profundidad("Chapa trasera de aluminio")
     v.rect(y_ref, z0, p.REFUERZO["prof"], H / 2 - 2 - z0, "DETALLE")
     y_riel = p.profundidad("Refuerzo vertical 40x40x2")
-    y_mod = p.profundidad("Riel C 30x15x2")
+    y_mod = p.profundidad(p.RIEL["nombre"])
     for zr in (AH / 2, AH / 2 - p.MODULO_MM[1]):
-        v.polilinea([(y_riel, zr + 15), (y_mod, zr + 15), (y_mod, zr - 15), (y_riel, zr - 15)])
+        a = p.RIEL["ancho"] / 2
+        v.polilinea([(y_riel, zr + a), (y_mod, zr + a), (y_mod, zr - a), (y_riel, zr - a)])
     y_pcb = p.profundidad("Bandeja trasera del módulo (drivers)")
     y_led = p.profundidad("PCB FR4")
     y_vis = p.profundidad("LED ovalado de 5 mm")
@@ -122,7 +122,7 @@ def _detalle(l: Lamina, ox, oy, k):
     v.cota_h((0, z0), (y_mod, z0), z0 - 25)
     v.cota_v((-p.OREJA["espesor"], H / 2), (-p.OREJA["espesor"], H / 2 + perno_viga_sobre_techo()), -40)
     v.etiqueta((y_ref + 20, z0 + 60), (-60, z0 + 40), "Refuerzo 40x40x2")
-    v.etiqueta((y_riel + 7, AH / 2 - p.MODULO_MM[1] + 12), (-60, AH / 2 - p.MODULO_MM[1] - 10), "Riel C 30x15x2")
+    v.etiqueta((y_riel + 7, AH / 2 - p.MODULO_MM[1] + 12), (-60, AH / 2 - p.MODULO_MM[1] - 10), p.RIEL["nombre"])
     v.etiqueta((-4, H / 2 + 100), (-60, H / 2 + 120), f"Oreja {p.OREJA['espesor']} mm, perno M10")
     v.etiqueta((y_pcb - 10, AH / 2 - 60), (D + 30, AH / 2 - 150), "Módulo P20 (ver P-02)")
     v.etiqueta((pc0 + 2, z0 + 60), (D + 30, z0 + 20), f"Policarbonato {p.ESPESOR_POLICARBONATO:g} mm")
@@ -139,7 +139,7 @@ def _tabla_pesos(l: Lamina, xp, yp):
 
 
 def lamina(agujeros) -> Lamina:
-    l = Lamina("P-01", "Gabinete de la pantalla", ESCALA, PROYECTO)
+    l = Lamina("P-01", "Gabinete de la pantalla", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     _frente(l, 100 * s, 196 * s)
     _dorso(l, 270 * s, 196 * s, agujeros)
@@ -157,6 +157,7 @@ def lamina(agujeros) -> Lamina:
         "4. Módulos atornillados por el frente a los rieles (4 tornillos M4 cada uno).",
         "5. Pernos M10 8.8 inox. con remache roscado en los refuerzos de ±600 y en",
         "   las orejas. Patrón tomado de fase1-chata/params.py (lámina L-05).",
-        "6. Las fuentes van en la chapa trasera, detrás de su columna, entre refuerzos.",
+        "6. Rev. B: sin fuentes de 6 V; cada módulo lleva su buck y se alimenta del bus",
+        "   de 24 V de su columna, que sale de la caja de fusibles bajo el controlador.",
     ], alto=2.0)
     return l
