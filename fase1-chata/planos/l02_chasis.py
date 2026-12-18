@@ -1,7 +1,7 @@
 """L-02 Chasis. Las cotas de fabricación se toman desde el extremo trasero del chasis."""
 import params as p
-from planos.comun import NOTAS_SOLDADURA, seccion_tubo, tabla_despiece
-from planos.lamina import Lamina
+from planos.comun import PROYECTO, REVISION, NOTAS_SOLDADURA, seccion_tubo, tabla_despiece
+from comun.lamina import Lamina
 
 ESCALA = 15
 FACTOR_DETALLE = 3  # las secciones se dibujan a 1:5
@@ -17,7 +17,7 @@ def _travesanos():
 
 
 def dibujar() -> Lamina:
-    l = Lamina("L-02", "Chasis", ESCALA)
+    l = Lamina("L-02", "Chasis", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     w = p.CHASIS_ANCHO / 2
     ancho_l = p.LARGUERO.ancho

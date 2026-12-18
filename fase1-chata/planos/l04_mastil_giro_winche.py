@@ -2,8 +2,8 @@
 from math import cos, radians, sin
 
 import params as p
-from planos.comun import NOTAS_SOLDADURA, tabla_despiece
-from planos.lamina import Lamina
+from planos.comun import PROYECTO, REVISION, NOTAS_SOLDADURA, tabla_despiece
+from comun.lamina import Lamina
 
 ESCALA = 10
 R_DISCO = p.DISCO_GIRO_DIAM / 2
@@ -130,7 +130,7 @@ def _placa_base(l: Lamina, cx: float, cy: float):
 
 
 def dibujar() -> Lamina:
-    l = Lamina("L-04", "Mástil, giro y winche", ESCALA)
+    l = Lamina("L-04", "Mástil, giro y winche", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     _base_giratoria(l, 60 * s, 55 * s - p.CAMISA_GIRO_Z[0] + 30 * s)
     _mastil_exterior(l, 130 * s, 40 * s - (p.CAMISA_GIRO_Z[1] + 12 - 300))

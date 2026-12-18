@@ -1,19 +1,7 @@
-from dataclasses import dataclass
+import sys
+from pathlib import Path
 
+# El paquete `comun` está en la raíz del repositorio, compartido por todas las fases
+sys.path.insert(0, str(Path(__file__).resolve().parents[2]))
 
-@dataclass(frozen=True)
-class Verificacion:
-    nombre: str
-    valor: float
-    limite: float
-    unidad: str
-    cumple: bool
-    nota: str = ""
-
-
-def menor_o_igual(nombre, valor, limite, unidad, nota=""):
-    return Verificacion(nombre, valor, limite, unidad, valor <= limite, nota)
-
-
-def mayor_o_igual(nombre, valor, limite, unidad, nota=""):
-    return Verificacion(nombre, valor, limite, unidad, valor >= limite, nota)
+from comun.verificacion import Verificacion, mayor_o_igual, menor_o_igual  # noqa: E402,F401

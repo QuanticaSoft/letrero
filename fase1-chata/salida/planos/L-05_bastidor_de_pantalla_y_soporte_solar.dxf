@@ -489,7 +489,7 @@ $SKPOLY
   9
 $TDCREATE
  40
-2461392.828298611
+2461392.922986111
   9
 $TDUCREATE
  40
@@ -497,7 +497,7 @@ $TDUCREATE
   9
 $TDUPDATE
  40
-2461392.828298611
+2461392.922986111
   9
 $TDUUPDATE
  40
@@ -929,11 +929,11 @@ $PSTYLEMODE
   9
 $FINGERPRINTGUID
   2
-{5991E684-FA0B-44BC-BD4D-A7E5719D3C0C}
+{7525B03F-1005-4DBA-B735-120EDDE11086}
   9
 $VERSIONGUID
   2
-{5139EEC9-5DFC-4A25-ADAA-09DB7A51F957}
+{8CB79A32-5215-4727-B272-E40298A5BC67}
   9
 $EXTNAMES
 290
@@ -1323,9 +1323,9 @@ ISM
   0
 CLASS
   1
-ACDBPLACEHOLDER
+LAYOUT
   2
-AcDbPlaceHolder
+AcDbLayout
   3
 ObjectDBX Classes
  90
@@ -1339,9 +1339,9 @@ ObjectDBX Classes
   0
 CLASS
   1
-LAYOUT
+ACDBPLACEHOLDER
   2
-AcDbLayout
+AcDbPlaceHolder
   3
 ObjectDBX Classes
  90
@@ -8627,7 +8627,7 @@ AcDbText
  40
 44.0
   1
-REV. A   UNIDADES: mm
+REV. B   UNIDADES: mm
   7
 OpenSans
  11
@@ -8943,89 +8943,9 @@ AcDbPolyline
  20
 4860.0
   0
-CIRCLE
-  5
-A9
-330
-17
-100
-AcDbEntity
-  8
-CONTORNO
-100
-AcDbCircle
- 10
-1300.0
- 20
-4710.0
- 30
-0.0
- 40
-5.5
-  0
-CIRCLE
-  5
-AA
-330
-17
-100
-AcDbEntity
-  8
-CONTORNO
-100
-AcDbCircle
- 10
-1300.0
- 20
-4393.333333333333
- 30
-0.0
- 40
-5.5
-  0
-CIRCLE
-  5
-AB
-330
-17
-100
-AcDbEntity
-  8
-CONTORNO
-100
-AcDbCircle
- 10
-1300.0
- 20
-4076.6666666666665
- 30
-0.0
- 40
-5.5
-  0
-CIRCLE
-  5
-AC
-330
-17
-100
-AcDbEntity
-  8
-CONTORNO
-100
-AcDbCircle
- 10
-1300.0
- 20
-3760.0
- 30
-0.0
- 40
-5.5
-  0
 LWPOLYLINE
   5
-AD
+A9
 330
 17
 100
@@ -9054,6 +8974,86 @@ AcDbPolyline
 2470.0
  20
 4860.0
+  0
+CIRCLE
+  5
+AA
+330
+17
+100
+AcDbEntity
+  8
+CONTORNO
+100
+AcDbCircle
+ 10
+1300.0
+ 20
+4710.0
+ 30
+0.0
+ 40
+5.5
+  0
+CIRCLE
+  5
+AB
+330
+17
+100
+AcDbEntity
+  8
+CONTORNO
+100
+AcDbCircle
+ 10
+1300.0
+ 20
+4393.333333333333
+ 30
+0.0
+ 40
+5.5
+  0
+CIRCLE
+  5
+AC
+330
+17
+100
+AcDbEntity
+  8
+CONTORNO
+100
+AcDbCircle
+ 10
+1300.0
+ 20
+4076.6666666666665
+ 30
+0.0
+ 40
+5.5
+  0
+CIRCLE
+  5
+AD
+330
+17
+100
+AcDbEntity
+  8
+CONTORNO
+100
+AcDbCircle
+ 10
+1300.0
+ 20
+3760.0
+ 30
+0.0
+ 40
+5.5
   0
 CIRCLE
   5
@@ -13389,7 +13389,7 @@ AcDbText
  40
 38.0
   1
-   Soldar en plantilla; la distancia entre los agujeros
+   Soldar en plantilla. Los 2 de la viga van a las orejas del techo
   7
 OpenSans
  11
@@ -13423,7 +13423,7 @@ AcDbText
  40
 38.0
   1
-   se ajusta al gabinete definitivo (Fase 2).
+   del gabinete (plano P-01 de la Fase 2).
   7
 OpenSans
  11
@@ -14607,7 +14607,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-17T23:52:45.007255+00:00
+1.4.5 @ 2026-12-18T02:09:06.012178+00:00
   0
 VISUALSTYLE
   5
@@ -15319,7 +15319,7 @@ DictionaryVariables
 280
 0
   1
-1.4.5 @ 2026-12-17T23:52:45.015342+00:00
+1.4.5 @ 2026-12-18T02:09:06.020420+00:00
   0
 ENDSEC
   0

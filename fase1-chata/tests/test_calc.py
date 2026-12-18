@@ -1,5 +1,7 @@
 from math import isclose
 
+import pytest
+
 import params as p
 from calc import viento_volcamiento as vv
 from calc.chasis import momentos_longitudinales
@@ -57,3 +59,15 @@ def test_viga_simple_con_carga_central_da_fl_sobre_4():
 def test_el_diseno_actual_cumple_todas_las_verificaciones():
     fallas = [c.nombre for _, checks in ejecutar().values() for c in checks if not c.cumple]
     assert fallas == []
+
+
+@pytest.mark.parametrize("pantalla_kg", [70, 81, 95, 150])
+def test_estabilidad_con_el_rango_de_peso_de_pantalla(pantalla_kg, monkeypatch):
+    # La rev. B debe tolerar el error de la estimación de peso de la Fase 2 en los dos sentidos
+    import params
+    from calc import pesos_cg, viento_volcamiento
+
+    monkeypatch.setattr(params, "PANTALLA_KG", pantalla_kg)
+    for modulo in (pesos_cg, viento_volcamiento):
+        fallas = [c.nombre for c in modulo.verificar(modulo.calcular()) if not c.cumple]
+        assert not fallas, fallas

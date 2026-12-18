@@ -1,5 +1,5 @@
 ﻿tipo;codigo;descripcion;perfil;largo_mm;cantidad;kg_total;lamina
-Fabricada;CH-01;Larguero;Tubo 100x50x3;2400;2;32.6;L-02
+Fabricada;CH-01;Larguero;Tubo 100x50x3;2500;2;33.9;L-02
 Fabricada;CH-02;Travesaño extremo;Tubo 100x50x3;1200;2;16.3;L-02
 Fabricada;CH-03;Travesaño intermedio;Tubo 100x50x3;1200;2;16.3;L-02
 Fabricada;CH-08;Travesaño del mástil;Tubo 100x100x4;1200;2;28.9;L-02
@@ -7,7 +7,7 @@ Fabricada;CH-04;Riel del cajón, ángulo 50x50x5;;;2;4.9;L-02
 Fabricada;CH-05;Camisa de estabilizador;Tubo 80x80x4;1300;4;49.6;L-07
 Fabricada;CH-06;Brazo de estabilizador;Tubo 70x70x4;1000;4;33.2;L-07
 Fabricada;CH-07;Soporte de guardabarros, Pl. 50x6;Pl. 50x6;300;4;2.8;L-02
-Fabricada;LA-01;Brazo de la lanza en A;Tubo 80x80x3;1712;2;24.8;L-03
+Fabricada;LA-01;Brazo de la lanza en A;Tubo 80x80x3;1619;2;23.5;L-03
 Fabricada;LA-02;Plancha del ápice de la lanza, 250x200x8;;;2;6.3;L-03
 Fabricada;LA-03;Cartela de unión lanza-chasis, 150x150x6;;;4;2.1;L-03
 Fabricada;MA-01;"Camisa de giro (tubo 6"" SCH40)";Tubo Ø168.3x7.11;300;1;8.5;L-04
@@ -36,7 +36,7 @@ Comprada;CO-09;Luces LED traseras (stop, giro, posición) y conector de 7 pines;
 Comprada;CO-10;Cadenas de seguridad y grilletes;;;2;3.0;
 Comprada;CO-11;Bujes y pastillas de UHMW;;;1;1.5;
 Comprada;CO-12;Tornillería y pasadores SAE 1045;;;1;6;
-Comprada;EQ-01;Pantalla LED (gabinete completo, Fase 2);;;1;150;
+Comprada;EQ-01;Pantalla LED (gabinete completo, Fase 2);;;1;81;
 Comprada;EQ-02;Módulos solares (Fase 4);;;2;43.0;
 Comprada;EQ-03;Baterías LiFePO4 + BMS (Fase 4);;;1;100;
 Comprada;EQ-04;Controlador, MPPT, cableado (Fases 3/4);;;1;12;

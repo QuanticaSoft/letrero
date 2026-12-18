@@ -2,14 +2,13 @@
 from math import cos, hypot, radians, sin
 
 import params as p
-from planos.comun import NOTAS_SOLDADURA, tabla_despiece
-from planos.lamina import Lamina
+from planos.comun import PROYECTO, REVISION, NOTAS_SOLDADURA, tabla_despiece
+from comun.lamina import Lamina
 
 ESCALA = 20
 ANGULOS_PANEL = (0, 15, 25, 35)
 PUNTAL_BRAZO = 600  # de la bisagra al anclaje del puntal en el marco
 PUNTAL_BAJO_BISAGRA = 100  # anclaje inferior del puntal en el collarín
-PERNOS_POSTE = 4  # pernos M10 por poste hacia el gabinete
 
 
 def largo_puntal(angulo_grados: float) -> float:
@@ -21,19 +20,16 @@ def _bastidor_frontal(l: Lamina, ox: float, oz: float):
     """Bastidor visto desde atrás de la pantalla. z=0 en el borde inferior de la pantalla."""
     t = lambda x, z: (ox + x, oz + z)  # noqa: E731
     tope = p.PANTALLA_ALTO + p.TOPE_MASTIL_SOBRE_PANTALLA
-    largo_viga = p.PANTALLA_ANCHO - 200
+    largo_viga = p.BASTIDOR_LARGO_VIGA
     b = p.BASTIDOR
     l.rect(*t(-p.PANTALLA_ANCHO / 2, 0), p.PANTALLA_ANCHO, p.PANTALLA_ALTO, "OCULTO")
     l.rect(*t(-largo_viga / 2, tope - b.alto), largo_viga, b.alto)
-    largo_poste = p.PANTALLA_ALTO - 100
+    largo_poste = p.BASTIDOR_LARGO_POSTE
     for sx in (-1, 1):
         xp = sx * p.BASTIDOR_SEP_POSTES / 2
         l.rect(*t(xp - b.alto / 2, tope - b.alto - largo_poste), b.alto, largo_poste)
-        for i in range(PERNOS_POSTE):
-            zb = tope - b.alto - 150 - i * (largo_poste - 250) / (PERNOS_POSTE - 1)
-            l.circulo(t(xp, zb), 5.5)
-    for xb in (-largo_viga / 2 + 100, largo_viga / 2 - 100):
-        l.circulo(t(xb, tope - b.alto / 2), 5.5)
+    for xb, zb, _ in p.agujeros_bastidor_gabinete():
+        l.circulo(t(xb, zb), 5.5)
     for xb in (-80, 80):
         l.circulo(t(xb, tope - b.alto / 2), 6.5, "MOVIL")
     l.rect_centro(*t(0, tope + 6), 260, 12, "MOVIL")
@@ -102,7 +98,7 @@ def _detalle_inclinacion(l: Lamina, ox: float, oz: float):
 
 
 def dibujar() -> Lamina:
-    l = Lamina("L-05", "Bastidor de pantalla y soporte solar", ESCALA)
+    l = Lamina("L-05", "Bastidor de pantalla y soporte solar", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     _bastidor_frontal(l, 95 * s, 175 * s)
     _corte_lateral(l, 190 * s, 175 * s)
@@ -121,9 +117,9 @@ def dibujar() -> Lamina:
         "   están en la tabla. En transporte y con viento fuerte, usar 0°.",
         f"3. Inclinación de diseño: {p.SOLAR_INCLINACION_OPER_GRADOS}° (latitudes de Bolivia: 10° a 23° S).",
         "4. Los módulos se fijan con grapas de aluminio y pernos inoxidables M8.",
-        f"5. Bastidor: 4 pernos M12 al cabezal MA-07 y {2 * PERNOS_POSTE + 2} pernos M10 al gabinete.",
-        "   Soldar en plantilla; la distancia entre los agujeros",
-        "   se ajusta al gabinete definitivo (Fase 2).",
+        f"5. Bastidor: 4 pernos M12 al cabezal MA-07 y {len(p.agujeros_bastidor_gabinete())} pernos M10 al gabinete.",
+        "   Soldar en plantilla. Los 2 de la viga van a las orejas del techo",
+        "   del gabinete (plano P-01 de la Fase 2).",
         *NOTAS_SOLDADURA[:2],
     ], alto=1.9)
     return l

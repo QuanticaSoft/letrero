@@ -8,6 +8,8 @@ from pathlib import Path
 
 from matplotlib.backends.backend_pdf import PdfPages
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent))
+
 import bom
 import params as p
 from calc.resumen import ejecutar

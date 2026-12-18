@@ -30,6 +30,11 @@ Todos los valores numéricos viven en `fase1-chata/params.py`. Los resultados es
 1. **Freno de inercia obligatorio.** El plan apuntaba a ≤ 750 kg. Con la pantalla de 150 kg, el arreglo solar de ~800 W, 100 kg de baterías y estabilizadores de alcance suficiente, el peso llega a ~890 kg. Se adoptan un eje con frenos de tambor y un acoplador de inercia (CO-01 y CO-04). Además, el peso extra mejora la estabilidad al vuelco.
 2. **Criterio de viento.** El plan pedía FS ≥ 1.5 a 100 km/h. Cumplirlo con estos ~890 kg obligaría a usar gatos de más de 3.5 m de separación o lastre. Se adopta lo habitual en los VMS comerciales: **FS ≥ 1.5 a 80 km/h en operación** y **FS ≥ 1.0 a 100 km/h**, con la obligación de bajar la pantalla por encima de 80 km/h.
 3. **Posición del mástil.** Va en x = 150 mm (delante del eje) para que la camisa de 6" no choque con el tubo del eje. El cajón quedó de 1100 × 550 mm, en sentido transversal, para que la carga en la lanza no pase del 12 %.
+4. **Revisión B (Fase 2): peso real de la pantalla.** El gabinete diseñado en la Fase 2 pesa ~81 kg, no 150 kg. Con menos peso arriba la rev. A no cumplía: FS al vuelco de 1.46 a 80 km/h y 0.94 a 100 km/h, y carga en la lanza de 12.1 %. Cambios:
+   - **Mástil en x = −150 mm** (detrás del eje, simétrico a la posición anterior, de modo que la camisa de 6" sigue libre del tubo del eje). Los travesaños del mástil acompañan su posición (−300 y 0), y el travesaño intermedio trasero pasa a −650.
+   - **Chasis 100 mm más largo adelante** (x = 1500) y **gatos delanteros 100 mm más adelante** (1350/1450). La dirección crítica de vuelco es hacia el enganche.
+   - Resultado con 81 kg: 818 kg de peso bruto, carga en la lanza de 8.7 %, FS de 1.79 a 80 km/h y 1.15 a 100 km/h. Cumple con cualquier pantalla de 70 a 150 kg (prueba `test_estabilidad_con_el_rango_de_peso_de_pantalla`).
+   - La Fase 2 recalcula la chata con el peso real (`fase2-pantalla/calc/acople_fase1.py`) y exige que `PANTALLA_KG` no difiera en más de 5 kg.
 
 ## Pendientes por confirmar con fuentes oficiales bolivianas
 - Reglamento de tránsito para remolques: freno, luces, placa y peso máximo sin freno.

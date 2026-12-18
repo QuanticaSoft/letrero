@@ -18,8 +18,6 @@ from ezdxf.addons.drawing.matplotlib import MatplotlibBackend  # noqa: E402
 
 A3 = (420.0, 297.0)
 MM_POR_PULGADA = 25.4
-PROYECTO = "LETRERO LED SOLAR VMS — FASE 1: CHATA"
-REVISION = "A"
 
 CAPAS = {
     # nombre: (color ACI, tipo de línea, grosor en centésimas de mm)
@@ -37,7 +35,9 @@ CAPAS = {
 
 
 class Lamina:
-    def __init__(self, codigo: str, titulo: str, escala: float):
+    def __init__(self, codigo: str, titulo: str, escala: float, proyecto: str, revision: str = "A"):
+        self.proyecto = proyecto
+        self.revision = revision
         self.codigo = codigo
         self.titulo = titulo
         self.escala = escala
@@ -182,11 +182,11 @@ class Lamina:
         escala_txt = f"1:{self.escala:g}"
         self.texto((x0 + 2) * s, (y0 + 2.5) * s, f"ESCALA {escala_txt}  (A3)", 2.2)
         self.texto((x0 + 62) * s, (y0 + 2.5) * s, f"FECHA {date.today():%d/%m/%Y}", 2.2)
-        self.texto((x0 + 122) * s, (y0 + 2.5) * s, f"REV. {REVISION}   UNIDADES: mm", 2.2)
+        self.texto((x0 + 122) * s, (y0 + 2.5) * s, f"REV. {self.revision}   UNIDADES: mm", 2.2)
         self.texto((x0 + 2) * s, (y0 + 10.5) * s, "DIBUJÓ: build.py (paramétrico)", 2.2)
         self.texto((x0 + 62) * s, (y0 + 10.5) * s, "REVISÓ: ____________", 2.2)
         self.texto((x0 + 122) * s, (y0 + 10.5) * s, "APROBÓ: ____________", 2.2)
-        self.texto((x0 + 2) * s, (y0 + 19) * s, PROYECTO, 2.8)
+        self.texto((x0 + 2) * s, (y0 + 19) * s, self.proyecto, 2.8)
         self.texto((x0 + 2) * s, (y0 + 30) * s, self.titulo, 4.2)
         self.texto((x0 + w - 3) * s, (y0 + 30) * s, self.codigo, 6.0, "RIGHT")
 

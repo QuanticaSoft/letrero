@@ -1,7 +1,7 @@
 """L-07 Estabilizadores telescópicos, iluminación y conector eléctrico."""
 import params as p
-from planos.comun import NOTAS_SOLDADURA, tabla_despiece
-from planos.lamina import Lamina
+from planos.comun import PROYECTO, REVISION, NOTAS_SOLDADURA, tabla_despiece
+from comun.lamina import Lamina
 
 ESCALA = 10
 D_AGUJERO = p.PASADOR_DIAM + 1
@@ -86,7 +86,7 @@ def _luces(l: Lamina, ox: float, oy: float):
 
 
 def dibujar() -> Lamina:
-    l = Lamina("L-07", "Estabilizadores, luces y conexión", ESCALA)
+    l = Lamina("L-07", "Estabilizadores, luces y conexión", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     _camisa(l, 35 * s, 225 * s)
     _brazo(l, 35 * s, 160 * s)

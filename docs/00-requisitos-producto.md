@@ -12,8 +12,8 @@ Las imágenes de `imagenes/` muestran un remolque de un eje con estos elementos:
 | RG-01 | Operar en el altiplano (>3500 m, −15 °C a 25 °C, alta radiación UV), los valles y los llanos (hasta 45 °C, humedad y lluvia intensa) | Todas |
 | RG-02 | Remolcable por una camioneta con bola de 2"; freno de inercia si el peso pasa de 750 kg | 1 |
 | RG-03 | Instalación por una sola persona en menos de 15 minutos, sin herramientas eléctricas | 1 |
-| RG-04 | Pantalla de unos 2200 × 1300 mm, legible a 300 m de día, con brillo automático | 2 |
-| RG-05 | Texto en 3 líneas y pictogramas (límite de velocidad, obras, flechas) | 2 / 5 |
+| RG-04 | Pantalla de 2200 × 1300 mm, ámbar P20 (96 × 56 px), con brillo automático. Letra ≥ 305 mm en vías urbanas (3 líneas × 8 caracteres) y ≥ 457 mm en carretera (2 líneas × 6 caracteres), según el MUTCD; lectura ≥ 150 m en ciudad y ≥ 200 m en carretera | 2 |
+| RG-05 | Texto en 3 líneas (urbano) o 2 líneas (carretera) y pictogramas (límite de velocidad, obras, flechas) | 2 / 5 |
 | RG-06 | Autonomía mínima de 5 días sin sol con un mensaje típico | 4 |
 | RG-07 | Gestión remota (4G/GPS) y local (Wi-Fi/Bluetooth desde una tablet o un celular) | 3 / 5 |
 | RG-08 | Antirrobo: candados, tornillería de seguridad, alarma y geocerca GPS | 1 / 3 |

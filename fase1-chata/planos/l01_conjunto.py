@@ -2,13 +2,14 @@ import params as p
 from calc.pesos_cg import calcular as calcular_pesos
 from calc.viento_volcamiento import calcular as calcular_viento
 from planos import vistas
-from planos.lamina import Lamina
+from comun.lamina import Lamina
+from planos.comun import PROYECTO, REVISION
 
 ESCALA = 40
 
 
 def dibujar() -> Lamina:
-    l = Lamina("L-01", "Conjunto general", ESCALA)
+    l = Lamina("L-01", "Conjunto general", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     pesos, viento = calcular_pesos(), calcular_viento()
 

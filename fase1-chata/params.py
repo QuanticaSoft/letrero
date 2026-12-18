@@ -44,15 +44,15 @@ Z_EJE = RUEDA_DIAM / 2
 LARGUERO = tubo_rect(100, 50, 3)
 TRAVESANO = tubo_rect(100, 50, 3)
 CHASIS_X_TRAS = -1000
-CHASIS_X_DEL = 1400
+CHASIS_X_DEL = 1500  # +100 en la rev. B para adelantar los gatos delanteros
 CHASIS_ANCHO = 1300  # exterior, de larguero a larguero
 Z_CHASIS_INF = 450
 Z_CHASIS_SUP = Z_CHASIS_INF + LARGUERO.alto
 # Posición X del centro de cada travesaño intermedio. Los de los extremos van a tope.
-TRAVESANOS_INTERMEDIOS_X = [-450, 750]
+TRAVESANOS_INTERMEDIOS_X = [-650, 750]
 # El par de travesaños más pesados recibe el momento de la base del mástil como un par de fuerzas
 TRAVESANO_MASTIL = tubo_rect(100, 100, 4)
-TRAVESANOS_MASTIL_X = (0, 300)
+TRAVESANOS_MASTIL_SEP = 300  # a cada lado del mástil a 150 mm; ver TRAVESANOS_MASTIL_X más abajo
 
 # --- Lanza en A y enganche ----------------------------------------------------
 LANZA = tubo_rect(80, 80, 3)
@@ -68,7 +68,7 @@ BRAZO_ESTAB = tubo_rect(70, 70, 4)
 BRAZO_ESTAB_LARGO = 1000
 ESTAB_EXTENSION_MAX = 500  # cuánto sale el brazo fuera del larguero
 ESTAB_X_TRAS = (-920, -820)  # camisa izquierda y camisa derecha
-ESTAB_X_DEL = (1250, 1350)
+ESTAB_X_DEL = (1350, 1450)  # rev. B: la dirección crítica de vuelco es hacia el enganche
 ESTAB_OFFSET_GATO = 60  # del extremo del brazo al eje del gato
 Y_GATO_DESPLEGADO = CHASIS_ANCHO / 2 + ESTAB_EXTENSION_MAX + ESTAB_OFFSET_GATO
 Y_GATO_RECOGIDO = CHASIS_ANCHO / 2 + ESTAB_OFFSET_GATO
@@ -78,12 +78,17 @@ Z_CAMISA_SUP = Z_CHASIS_INF  # las camisas van soldadas bajo los largueros
 PANTALLA_ANCHO = 2200
 PANTALLA_ALTO = 1300
 PANTALLA_PROF = 150
-PANTALLA_KG = 150
+# Peso estimado por la Fase 2 (fase2-pantalla/calc/gabinete.py). La rev. A suponía 150 kg; con menos peso
+# arriba la chata pierde estabilidad, por eso fase2-pantalla/calc/acople_fase1.py recalcula la chata con el real.
+PANTALLA_KG = 81
 PANTALLA_Z_INF_TRANSPORTE = 930
 PANTALLA_Z_INF_OPERACION = 2100
 
 # --- Mástil telescópico -------------------------------------------------------
-MASTIL_X = 150  # la camisa de giro (Ø168) debe quedar libre del tubo del eje
+# Detrás del eje (rev. B): con la pantalla de la Fase 2, más liviana, la carga en la lanza pasaba del 12 %.
+# A 150 mm la camisa de giro (Ø168) queda libre del tubo del eje, igual que en +150.
+MASTIL_X = -150
+TRAVESANOS_MASTIL_X = (MASTIL_X - TRAVESANOS_MASTIL_SEP / 2, MASTIL_X + TRAVESANOS_MASTIL_SEP / 2)
 MASTIL_Y = 0
 MASTIL_EXT = tubo_rect(120, 120, 4)
 MASTIL_INT = tubo_rect(100, 100, 4)
@@ -125,6 +130,23 @@ BASTIDOR_SEP_POSTES = 1200
 SEPARACION_MASTIL_BASTIDOR = 15
 Y_DORSO_PANTALLA = MASTIL_Y + MASTIL_EXT.ancho / 2 + SEPARACION_MASTIL_BASTIDOR + BASTIDOR.ancho
 Y_CENTRO_PANTALLA = Y_DORSO_PANTALLA + PANTALLA_PROF / 2
+BASTIDOR_PERNOS_POSTE = 4  # M10 por poste hacia el dorso del gabinete
+BASTIDOR_LARGO_VIGA = PANTALLA_ANCHO - 200
+BASTIDOR_LARGO_POSTE = PANTALLA_ALTO - 100
+
+
+def agujeros_bastidor_gabinete() -> list[tuple[float, float, str]]:
+    """Pernos M10 del bastidor al gabinete: (x, z, ubicación), con el origen en el centro del
+    borde inferior de la pantalla y x hacia la derecha mirando el dorso. La Fase 2 los replica."""
+    tope = PANTALLA_ALTO + TOPE_MASTIL_SOBRE_PANTALLA
+    agujeros = []
+    for sx in (-1, 1):
+        for i in range(BASTIDOR_PERNOS_POSTE):
+            z = tope - BASTIDOR.alto - 150 - i * (BASTIDOR_LARGO_POSTE - 250) / (BASTIDOR_PERNOS_POSTE - 1)
+            agujeros.append((sx * BASTIDOR_SEP_POSTES / 2, z, "poste"))
+    for sx in (-1, 1):
+        agujeros.append((sx * (BASTIDOR_LARGO_VIGA / 2 - 100), tope - BASTIDOR.alto / 2, "viga"))
+    return agujeros
 
 # --- Soporte solar (Fase 4 define los paneles) ---------------------------
 PANEL_SOLAR_DIM = (1722, 1134, 35)  # largo, ancho, espesor de 1 módulo de ~400 W
@@ -138,7 +160,7 @@ SOLAR_ALTURA_SOBRE_TOPE = 120  # del tope del mástil a la cara inferior del arr
 SOLAR_POSTE = tubo_redondo(60.3, 3.91)  # 2" SCH40, gira dentro de un collarín de 2½"
 
 # --- Cajón de baterías y electrónica (chapa plegada CNC) ----------------------
-CAJON_X = (330, 880)  # empieza fuera del barrido del disco de giro (r = 160)
+CAJON_X = (330, 880)  # delante del eje: equilibra la carga en la lanza con el mástil detrás
 CAJON_ANCHO = 1100  # 4 baterías de 12 V 200 Ah (522x238x218) en 2x2
 CAJON_ALTO = 310
 CAJON_CHAPA = 2.0
@@ -225,9 +247,9 @@ def piezas_estructurales() -> list[Pieza]:
               (MASTIL_X, MASTIL_Y, None), lamina="L-04", movil=True),
         Pieza("MA-07", "Cabezal, tapa y voladizo, Pl. 300x260x12", None, 0, 1,
               (MASTIL_X, MASTIL_Y + 80, None), kg_unidad=kg_chapa(300, 260, 12) + 2.0, lamina="L-04", movil=True),
-        Pieza("BA-01", "Viga superior del bastidor", BASTIDOR, PANTALLA_ANCHO - 200, 1,
+        Pieza("BA-01", "Viga superior del bastidor", BASTIDOR, BASTIDOR_LARGO_VIGA, 1,
               (MASTIL_X, Y_DORSO_PANTALLA - BASTIDOR.ancho / 2, None), lamina="L-05", movil=True),
-        Pieza("BA-02", "Poste del bastidor", BASTIDOR, PANTALLA_ALTO - 100, 2,
+        Pieza("BA-02", "Poste del bastidor", BASTIDOR, BASTIDOR_LARGO_POSTE, 2,
               (MASTIL_X, Y_DORSO_PANTALLA - BASTIDOR.ancho / 2, None), lamina="L-05", movil=True),
         Pieza("SO-01", "Marco solar: lado largo", SOLAR_MARCO, SOLAR_ARREGLO_ANCHO, 2,
               (MASTIL_X, MASTIL_Y, None), lamina="L-05", movil=True),

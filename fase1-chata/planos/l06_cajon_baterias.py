@@ -4,8 +4,8 @@ from pathlib import Path
 import ezdxf
 
 import params as p
-from planos.comun import tabla_despiece
-from planos.lamina import Lamina
+from planos.comun import PROYECTO, REVISION, tabla_despiece
+from comun.lamina import Lamina
 
 ESCALA = 10
 PESTANA = 20  # pestañas de esquina para remachar o soldar
@@ -101,7 +101,7 @@ def exportar_cnc(carpeta: Path) -> list[Path]:
 
 
 def dibujar() -> Lamina:
-    l = Lamina("L-06", "Cajón de baterías (desarrollo CNC)", ESCALA)
+    l = Lamina("L-06", "Cajón de baterías (desarrollo CNC)", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     lx, ly, alto = dimensiones()
     ox, oy = 62 * s, 100 * s

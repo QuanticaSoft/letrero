@@ -4,8 +4,8 @@ Letrero de mensaje variable (VMS) con energía solar, montado en un remolque (ch
 
 | Fase | Contenido | Estado |
 |---|---|---|
-| 1 | Chata: estructura, mástil, giro, estabilizadores, cajón | ✅ Planos rev. A |
-| 2 | Pantalla LED | Pendiente |
+| 1 | Chata: estructura, mástil, giro, estabilizadores, cajón | ✅ Planos rev. B |
+| 2 | Pantalla LED ámbar P20: legibilidad, módulos, gabinete, mensajes | ✅ Planos rev. A |
 | 3 | Electrónica | Pendiente |
 | 4 | Energía (solar y baterías) | Pendiente |
 | 5 | Software | Pendiente |
@@ -40,3 +40,30 @@ cd fase1-chata
 | L-07 | Estabilizadores, luces y conector |
 
 Los criterios y los cambios respecto del plan están en [docs/fase1/criterios.md](docs/fase1/criterios.md).
+
+## Fase 2: pantalla
+Las medidas están en `fase2-pantalla/params.py`. El paquete `comun/` (lámina A3 y verificaciones) lo comparten las dos fases.
+
+```bash
+cd fase2-pantalla
+../.venv/bin/python build.py          # memoria, planos, catálogo de mensajes, mapas de bits
+../.venv/bin/python -m pytest         # pruebas
+../.venv/bin/python -m calc.resumen   # solo las verificaciones
+```
+
+El cálculo de acople corre las verificaciones de la Fase 1 con el peso real de la pantalla:
+`cd fase1-chata && ../.venv/bin/python -m calc.resumen --pantalla-kg 81`.
+
+### Salidas (`fase2-pantalla/salida/`)
+- `planos/PLANOS_FASE2_PANTALLA.pdf`, y cada lámina en PDF y DXF.
+- `mensajes/catalogo_mensajes.png|pdf`: vista previa de los mensajes tipo en la matriz de 96 × 56.
+- `firmware/fuentes.json` y `pictogramas.json`: mapas de bits para la Fase 5.
+- `docs/fase2/memoria-calculo.md`: resultados y verificaciones.
+
+| Lámina | Contenido |
+|---|---|
+| P-01 | Gabinete: frente, dorso con los pernos al bastidor de la Fase 1, corte y detalle |
+| P-02 | Módulo P20 de 320 × 160: mecánica, óptica, interfaz y conector |
+| P-03 | Distribución de datos y energía por columna, dirección de píxeles |
+
+Los criterios y las normas usadas están en [docs/fase2/criterios.md](docs/fase2/criterios.md).

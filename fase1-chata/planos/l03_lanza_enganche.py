@@ -3,14 +3,14 @@ from math import tan
 
 import params as p
 from planos import vistas
-from planos.comun import NOTAS_SOLDADURA, tabla_despiece
-from planos.lamina import Lamina
+from planos.comun import PROYECTO, REVISION, NOTAS_SOLDADURA, tabla_despiece
+from comun.lamina import Lamina
 
 ESCALA = 15
 
 
 def dibujar() -> Lamina:
-    l = Lamina("L-03", "Lanza y enganche", ESCALA)
+    l = Lamina("L-03", "Lanza y enganche", ESCALA, PROYECTO, REVISION)
     s = ESCALA
     largo, angulo = vistas.geometria_lanza()
     yb = vistas.LANZA_Y_BASE

@@ -1,5 +1,8 @@
 import params as p
-from planos.lamina import Lamina
+from comun.lamina import Lamina
+
+PROYECTO = "LETRERO LED SOLAR VMS — FASE 1: CHATA"
+REVISION = "B"  # B: mástil detrás del eje y chasis +100 mm por el peso real de la pantalla (Fase 2)
 
 
 def filas_despiece(lamina: str) -> list[list[str]]:
