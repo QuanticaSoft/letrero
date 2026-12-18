@@ -1,0 +1,42 @@
+﻿tipo;codigo;descripcion;perfil;largo_mm;cantidad;kg_total;lamina
+Fabricada;CH-01;Larguero;Tubo 100x50x3;2400;2;32.6;L-02
+Fabricada;CH-02;Travesaño extremo;Tubo 100x50x3;1200;2;16.3;L-02
+Fabricada;CH-03;Travesaño intermedio;Tubo 100x50x3;1200;2;16.3;L-02
+Fabricada;CH-08;Travesaño del mástil;Tubo 100x100x4;1200;2;28.9;L-02
+Fabricada;CH-04;Riel del cajón, ángulo 50x50x5;;;2;4.9;L-02
+Fabricada;CH-05;Camisa de estabilizador;Tubo 80x80x4;1300;4;49.6;L-07
+Fabricada;CH-06;Brazo de estabilizador;Tubo 70x70x4;1000;4;33.2;L-07
+Fabricada;CH-07;Soporte de guardabarros, Pl. 50x6;Pl. 50x6;300;4;2.8;L-02
+Fabricada;LA-01;Brazo de la lanza en A;Tubo 80x80x3;1712;2;24.8;L-03
+Fabricada;LA-02;Plancha del ápice de la lanza, 250x200x8;;;2;6.3;L-03
+Fabricada;LA-03;Cartela de unión lanza-chasis, 150x150x6;;;4;2.1;L-03
+Fabricada;MA-01;"Camisa de giro (tubo 6"" SCH40)";Tubo Ø168.3x7.11;300;1;8.5;L-04
+Fabricada;MA-02;Placas superior e inferior de la base del mástil, 420x300x12;;;2;23.7;L-04
+Fabricada;MA-03;Brida y disco de giro, Ø320x12;;;2;15.1;L-04
+Fabricada;MA-04;"Espiga de giro (tubo 5"" SCH40)";Tubo Ø141.3x6.55;300;1;6.5;L-04
+Fabricada;MA-05;Mástil exterior;Tubo 120x120x4;1696;1;24.7;L-04
+Fabricada;MA-06;Mástil interior;Tubo 100x100x4;1700;1;20.5;L-04
+Fabricada;MA-07;Cabezal, tapa y voladizo, Pl. 300x260x12;;;1;9.3;L-04
+Fabricada;BA-01;Viga superior del bastidor;Tubo 60x40x3;2000;1;8.9;L-05
+Fabricada;BA-02;Poste del bastidor;Tubo 60x40x3;1200;2;10.6;L-05
+Fabricada;SO-01;Marco solar: lado largo;Tubo 40x40x2;2268;2;10.8;L-05
+Fabricada;SO-03;Marco solar: lado corto y travesaño;Tubo 40x40x2;1642;4;15.7;L-05
+Fabricada;SO-02;"Poste giratorio del panel (2"" SCH40)";Tubo Ø60.3x3.91;250;1;1.4;L-05
+Fabricada;CB-01;Cajón, chapa plegada de 2 mm;;;1;31.6;L-06
+Fabricada;CB-02;Tapa del cajón, chapa de 2 mm;;;1;11.1;L-06
+Comprada;CO-01;Eje de 1500 kg con ballestas, mazas y frenos de tambor;;;1;56;
+Comprada;CO-02;Rueda 185R14C con aro de acero;;;2;30;
+Comprada;CO-03;Guardabarros de chapa de 2 mm;;;2;12;
+Comprada;CO-04;"Acoplador de inercia (freno de empuje) A-frame para bola de 2"", 1500 kg, con cable de ruptura";;;1;14;
+Comprada;CO-05;Rueda jockey giratoria de 1000 lb;;;1;7;
+Comprada;CO-06;Gato estabilizador giratorio de 1000 lb, carrera de 250 mm;;;4;26.0;
+Comprada;CO-07;Winche manual de 1200 lb con freno automático;;;1;5;
+Comprada;CO-08;Cable de acero galvanizado de 5 mm (7x19), 6 m, con polea de Ø100 y grilletes;;;1;2.5;
+Comprada;CO-09;Luces LED traseras (stop, giro, posición) y conector de 7 pines;;;1;3;
+Comprada;CO-10;Cadenas de seguridad y grilletes;;;2;3.0;
+Comprada;CO-11;Bujes y pastillas de UHMW;;;1;1.5;
+Comprada;CO-12;Tornillería y pasadores SAE 1045;;;1;6;
+Comprada;EQ-01;Pantalla LED (gabinete completo, Fase 2);;;1;150;
+Comprada;EQ-02;Módulos solares (Fase 4);;;2;43.0;
+Comprada;EQ-03;Baterías LiFePO4 + BMS (Fase 4);;;1;100;
+Comprada;EQ-04;Controlador, MPPT, cableado (Fases 3/4);;;1;12;
