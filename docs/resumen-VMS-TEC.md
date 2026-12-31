@@ -153,6 +153,32 @@ El P20 también lleva los LED y los drivers en la misma placa, pero:
 - Las cantidades de componentes y el reparto de los 144 centros coinciden entre archivos.
 - Los informes ERC y DRC incluidos dan 0 errores, con algunas comprobaciones desactivadas. No se volvieron a ejecutar.
 
+## Estado de prueba de la placa M01
+
+**No hay ninguna prueba física registrada en el paquete.** Las 10 pruebas de `Ensayos.xlsx` figuran como «Pendiente», sin valores, fecha ni responsable, y no hay fotos ni mediciones de una placa armada. TEC podría haberla probado después del 18/12/2026: conviene preguntarles.
+
+| Tipo de control | Estado |
+|---|---|
+| Reglas eléctricas y de diseño (ERC y DRC) | 0 errores según los informes de TEC, con algunas comprobaciones desactivadas |
+| Conexión de los 56 puntos con los drivers | Correcta en el esquema, verificada con el script de TEC |
+| Mapa de puntos a datos | Correcto, verificado con `mapa.py` |
+| Placa fabricada y encendida | **Sin registro** |
+| Corriente, temperatura, brillo y lectura a distancia | **Sin registro** |
+
+El diseño es coherente en los archivos, pero eso no garantiza que funcione bien una vez armado.
+
+### Pruebas sugeridas antes de fabricar las 24
+Armar una sola placa y comprobar, en este orden:
+1. **Componentes:** que las patas de los transistores y la polaridad de los LED coincidan con la placa.
+2. **Sin energía:** continuidad y ausencia de cortos.
+3. **Solo 3,3 V**, con los LED apagados.
+4. **10 V con fuente limitada en corriente:** primero un punto y después los 56 con `Banco.ino`.
+5. **Cambio de banco:** que A se apague antes de que encienda B.
+6. **Plena carga:** corriente, temperatura de U1 y U2, y brillo parejo. Hace falta otro programa, porque `Banco.ino` enciende cada LED solo un 7,5 % del tiempo.
+7. **Al sol y a distancia:** si se lee bien.
+
+Los puntos más delicados son el margen de tensión (cuatro LED en serie con solo 10 V) y el brillo a pleno sol, que el paquete no calcula.
+
 ## Pendientes y riesgos
 1. **No perforar los 12 centros laterales:** quedarían solo 1,4 mm de acero hasta el borde.
 2. **Ensayos:** las 10 pruebas de `Ensayos.xlsx` figuran como «Pendiente».
