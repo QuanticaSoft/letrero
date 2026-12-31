@@ -39,6 +39,26 @@ La comparación con el diseño P20 de este repositorio está en [comparacion-VMS
 ### `04_Muestras`
 - Una letra «Z» para imprimir a tamaño real en A2 o en cuatro A4, más una vista a escala 1:2.
 
+## Manejo de los LED: registros de desplazamiento con barrido 1/2
+
+La placa M01 usa **registros de desplazamiento** con un multiplexado mínimo de 2 bancos. No es una matriz clásica de filas y columnas.
+
+- **Driver:** cada placa tiene dos TLC59282, registros de desplazamiento de 16 bits con latch y salidas de corriente constante. Hacen de registro y de driver de LED a la vez.
+- **Datos:** entran en serie (DATA, SCLK, LAT, BLANK) y pasan de una placa a la siguiente. Hay 4 cadenas de 6 placas, con 192 bits por cadena y por banco.
+- **Bancos:** los 56 puntos de la placa comparten 28 salidas. El banco A cubre las columnas 1 a 4 y el banco B, las columnas 5 a 8.
+- **Conmutación:** dos MOSFET AO3401A alimentan un banco por vez, lo bastante rápido para que el ojo vea los dos encendidos.
+
+El letrero completo es una «matriz» de 48 × 28 puntos solo en el sentido de la imagen, no del cableado eléctrico.
+
+| | Matriz clásica | TEC (M01) | Diseño P20 de este repositorio |
+|---|---|---|---|
+| Driver | Filas y columnas | TLC59282 | TLC5926 |
+| Barrido | 1/8, 1/16, etc. | 1/2 | Estático, sin barrido |
+| Tiempo encendido de cada LED | 12,5 % o menos | Hasta 50 % | Hasta 100 % |
+| Cantidad de drivers | Baja | Media | Alta |
+
+Para leer el letrero a pleno sol conviene poco barrido o ninguno: a igual corriente de pico, el barrido 1/2 da la mitad del brillo medio que un manejo estático. A cambio, necesita la mitad de salidas de driver por placa.
+
 ## Comprobaciones realizadas
 - `mapa.py` pasa su prueba: 1.344 posiciones distintas.
 - `Verificar.py`, ejecutado sobre una copia, confirma las 56 ramas y reproduce `Ramas.csv`.
