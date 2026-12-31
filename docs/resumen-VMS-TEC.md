@@ -59,6 +59,41 @@ El letrero completo es una «matriz» de 48 × 28 puntos solo en el sentido de l
 
 Para leer el letrero a pleno sol conviene poco barrido o ninguno: a igual corriente de pico, el barrido 1/2 da la mitad del brillo medio que un manejo estático. A cambio, necesita la mitad de salidas de driver por placa.
 
+## Modularidad y letras grandes
+
+El diseño es modular: el letrero puede crecer agregando placas, y una letra puede repartirse entre varias.
+
+### Crecer por módulos
+Cada placa suma 8 × 7 puntos (361 × 316 mm con la junta):
+- **A lo ancho:** se agregan placas al final de cada cadena, de J2 a J1. Cada una suma 32 bits por banco.
+- **A lo alto:** se agrega otra fila, que necesita su propia cadena y otra salida de datos del controlador.
+
+| Placas | Puntos | Tamaño aprox. sin marco | LED al máximo (estimado) |
+|---|---|---|---|
+| 6 × 4 (actual) | 48 × 28 | 2,17 × 1,26 m | 113 W |
+| 8 × 4 | 64 × 28 | 2,89 × 1,26 m | 150 W |
+| 6 × 6 | 48 × 42 | 2,17 × 1,90 m | 169 W |
+
+Lo que limita el crecimiento:
+- **Marco:** es de medida fija, así que hay que rediseñarlo y recalcular viento, vuelco y peso en el remolque.
+- **Señales:** SCLK, LAT y BLANK atraviesan las placas sin amplificarse. Para cadenas más largas conviene agregar buffers y ensayarlas.
+- **Energía:** crecen las fuentes, los cables, la batería y el panel.
+- **Software:** `mapa.py` está fijo en 48 × 28 y habría que parametrizarlo.
+- **Fallas:** si una placa corta los datos, pueden fallar también las siguientes de su cadena.
+
+### Letras repartidas entre módulos
+El programa dibuja sobre un solo lienzo de 48 × 28, y `mapa.py` calcula qué placa enciende cada punto. Los bordes entre placas no limitan el dibujo.
+
+| Letra (puntos) | Altura luminosa | Capacidad |
+|---|---|---|
+| 5 × 7 | 0,29 m | 3 líneas × 8 caracteres |
+| 10 × 14 | 0,61 m | 2 líneas × 4 caracteres |
+| 20 × 28 | 1,24 m | 1 línea × 2 caracteres |
+
+- Las letras de 14 filas ocupan dos placas de alto, y las de 28, las cuatro. También entran flechas y símbolos simples.
+- La junta casi no se nota: entre placas el paso es de 46 mm en lugar de 45 mm. Una diferencia de brillo o de tono sí se notaría, por eso conviene usar LED del mismo lote.
+- El diseño P20 de este repositorio (96 × 56) da bordes más suaves en letras grandes y pictogramas, porque tiene cuatro veces más puntos en un área parecida.
+
 ## Comprobaciones realizadas
 - `mapa.py` pasa su prueba: 1.344 posiciones distintas.
 - `Verificar.py`, ejecutado sobre una copia, confirma las 56 ramas y reproduce `Ramas.csv`.
