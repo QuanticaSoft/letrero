@@ -128,6 +128,16 @@ La placa (360 × 315 mm, 2 capas) lleva todo lo necesario para encender sus LED:
 
 La M01 no tiene microcontrolador: solo recibe datos y enciende los puntos que le indican.
 
+**Frente**
+
+![Frente de la placa M01: 224 LED en 56 grupos de 4](../M01_top.png)
+
+**Reverso** (visto desde atrás: J1 queda a la derecha y J2 a la izquierda)
+
+![Reverso de la placa M01: drivers, transistores, conectores y soldaduras de los LED](../M01_bottom.png)
+
+Vistas 3D generadas con KiCad a partir del diseño de TEC; no son fotos. Los colores no son reales: los LED son ámbar y TEC pide frente negro mate.
+
 ### Aparte
 - **Control:** un solo ESP32-S3 maneja las 24 placas; no hay un controlador por módulo. Va abajo, en una caja separada de las baterías, y se encarga de los mensajes, el barrido y el brillo.
 - **Alimentación:** la conversión de los 24 V del banco a 10 V para los LED y 3,3 V para la lógica.
