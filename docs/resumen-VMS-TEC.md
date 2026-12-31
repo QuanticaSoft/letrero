@@ -119,6 +119,34 @@ El diseño P20 de este repositorio tiene 5.376 píxeles (42 módulos de 128) y n
 
 Conviene comprar primero los 224 de una placa, probarla y después pedir el resto en un solo lote, para que el brillo y el tono sean parejos.
 
+## Qué va en la placa M01 y qué va aparte
+
+### En la misma placa M01
+La placa (360 × 315 mm, 2 capas) lleva todo lo necesario para encender sus LED:
+- **Frente:** los 224 LED. Son pasantes: se insertan por delante y se sueldan por detrás.
+- **Reverso:** los dos TLC59282, los MOSFET y transistores que alternan los bancos, el fusible, las resistencias, los capacitores y los conectores J1, J2 y J3.
+
+La M01 no tiene microcontrolador: solo recibe datos y enciende los puntos que le indican.
+
+### Aparte
+- **Control:** un solo ESP32-S3 maneja las 24 placas; no hay un controlador por módulo. Va abajo, en una caja separada de las baterías, y se encarga de los mensajes, el barrido y el brillo.
+- **Alimentación:** la conversión de los 24 V del banco a 10 V para los LED y 3,3 V para la lógica.
+- **Sensor de luz:** arriba, en el letrero.
+- **Receptores de señal:** en el letrero, para el cable largo que sube por el mástil.
+
+```
+ ABAJO                                 LETRERO
+ ESP32-S3 ── datos ──► receptores ──► 4 cadenas de 6 placas M01
+ 24 V ──► conversión ── 10 V / 3,3 V ──► J3 de cada placa
+```
+
+En el paquete de TEC solo la M01 está diseñada. La placa del controlador, la conversión de energía y los receptores del mástil todavía son una propuesta.
+
+### Diferencias con el diseño P20 de este repositorio
+El P20 también lleva los LED y los drivers en la misma placa, pero:
+- Cada módulo recibe 24 V y tiene su propio convertidor.
+- El controlador va dentro del gabinete de la pantalla, y su PCB ya está ruteada, aunque falta revisarla.
+
 ## Comprobaciones realizadas
 - `mapa.py` pasa su prueba: 1.344 posiciones distintas.
 - `Verificar.py`, ejecutado sobre una copia, confirma las 56 ramas y reproduce `Ramas.csv`.
