@@ -94,6 +94,31 @@ El programa dibuja sobre un solo lienzo de 48 × 28, y `mapa.py` calcula qué pl
 - La junta casi no se nota: entre placas el paso es de 46 mm en lugar de 45 mm. Una diferencia de brillo o de tono sí se notaría, por eso conviene usar LED del mismo lote.
 - El diseño P20 de este repositorio (96 × 56) da bordes más suaves en letras grandes y pictogramas, porque tiene cuatro veces más puntos en un área parecida.
 
+## Cantidad de LED
+
+El letrero actual de TEC necesita **5.376 LED**: 24 placas × 56 puntos × 4 LED por punto. Cada placa lleva 224.
+
+| Placas | Puntos | LED | Con 5 % de repuesto |
+|---|---|---|---|
+| 1 (prueba) | 56 | 224 | 236 |
+| 6 × 4 (actual) | 1.344 | **5.376** | 5.645 |
+| 8 × 4 | 1.792 | 7.168 | 7.527 |
+| 6 × 6 | 2.016 | 8.064 | 8.468 |
+
+El 5 % de repuesto es una sugerencia de esta revisión; la lista de materiales de TEC no incluye repuestos.
+
+Las letras grandes no necesitan LED adicionales: usan los que ya están montados y solo cambia cuántos se encienden. Ejemplo con una «Z»:
+
+| Tamaño de la Z | LED encendidos |
+|---|---|
+| 5 × 7 | 60 |
+| 10 × 14 | 240 |
+| 20 × 28 | 960 |
+
+El diseño P20 de este repositorio tiene 5.376 píxeles (42 módulos de 128) y necesita más LED: 10.752 en el prototipo de 2 LED por píxel y 21.504 en la versión de 4. El número 5.376 coincide por casualidad: en TEC son LED y en el P20 son píxeles.
+
+Conviene comprar primero los 224 de una placa, probarla y después pedir el resto en un solo lote, para que el brillo y el tono sean parejos.
+
 ## Comprobaciones realizadas
 - `mapa.py` pasa su prueba: 1.344 posiciones distintas.
 - `Verificar.py`, ejecutado sobre una copia, confirma las 56 ramas y reproduce `Ramas.csv`.
